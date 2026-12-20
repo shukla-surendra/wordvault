@@ -21,12 +21,12 @@ An app for Android and iPhone to revise English words and phrases using spaced r
 
 ## Built-in word database
 
-The app ships with about 5,700 words, phrasal verbs, idioms and phrases taken from your `eng-skills` notes plus `word-sources/my-words.txt`, grouped into decks (My list, Vocabulary, Phrasal verbs, Idioms, Technical English, Business English, Architect lexicon, Communication, Project management, …).
+The app ships with about 6,150 words, phrasal verbs, idioms and phrases taken from your `eng-skills` notes plus `word-sources/my-words.txt`, grouped into decks (My list, Vocabulary, Phrasal verbs, Idioms, Technical English, Business English, Architect lexicon, Communication, Project management, …).
 
 - Words from **My list** and anything you add in the app are introduced first. After that, new words come from a mix of all decks. On Home you can pick which decks new words come from.
 - The phone stores only your progress, the words you add and your edits. The built-in words live inside the app.
 
-Each word shows a pronunciation (`uh-BAN-duhn`; capitals mark the stress) and up to 3 example sentences you can tap to hear. Phrasal verbs can be filtered by topic and by particle (up, out, off…) on the Words screen.
+Each word shows a pronunciation (`uh-BAN-duhn`; capitals mark the stress) and at least 2 example sentences you can tap to hear. Phrasal verbs can be filtered by topic and by particle (up, out, off…) on the Words screen.
 
 - Detailed entries (several meanings, examples for each, and how to use it): `word-sources/enriched/*.txt`. The format is described in `load_enriched` in `scripts/build_word_db.py`.
 - Pronunciation comes from your notes, otherwise from the CMU Pronouncing Dictionary.

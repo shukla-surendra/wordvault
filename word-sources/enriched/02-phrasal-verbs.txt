@@ -314,6 +314,7 @@ use: Useful for machines, feelings and explanations.
 use: "Call it off" means cancel.
 = Cancel: a planned event or action
 - They called off the match because of rain.
+- The wedding was called off at the last minute.
 
 ## Get along
 use: "Get along with someone". British English also says "get on with".
@@ -332,11 +333,13 @@ use: Use for illness, sadness and surprise.
 use: The noun "handover" is common at work.
 = Give control or an object: to another person
 - Please hand over your tasks before you leave.
+- He handed over the keys to the new owner.
 
 ## Hold off
 use: A polite way to ask someone to wait before acting.
 = Delay: to not do something yet
 - Let's hold off on the release until Monday.
+- Hold off buying a new phone until the sale.
 
 ## Keep up
 use: "Keep it up!" is praise: continue doing well.
@@ -356,6 +359,7 @@ use: Very common in American business English.
 use: Business and tech word. The noun is "rollout".
 = Launch gradually: a product or change
 - We're rolling out the update next week.
+- The bank rolled out a new app.
 
 ## Back up
 use: The noun is "backup".
@@ -397,6 +401,7 @@ use: A warm way to promise help: "You can count on me."
 use: Say "run it by me" to ask someone to check an idea.
 = Ask for an opinion: tell someone to get feedback
 - Let me run this by my manager first.
+- Can I run an idea by you?
 
 ## Pass on
 use: Also a gentle way to say someone died.

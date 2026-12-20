@@ -190,3 +190,38 @@ use: Formal word for "blockers". Common in agile team meetings.
 - Slow approvals are our biggest impediment.
 = Speech difficulty: in the phrase "speech impediment"
 - He overcame a speech impediment as a child.
+
+## Chalant
+pron: shuh-LAHNT
+use: Playful slang, mostly online and among friends. It is a joke opposite of "nonchalant", so avoid it in formal writing or meetings; say "enthusiastic" or "invested" there.
+= Caring a lot: caring a lot, paying close attention or openly showing strong emotion
+- I'm not being dramatic, I'm just very chalant about this.
+- He acted cool at first, but he got really chalant when his team started losing.
+
+## Bitterly unfair
+use: A strong phrase. "Bitterly" adds emotion; it also goes with disappointed, cold and regret.
+= Deeply unjust: so unfair that it hurts and causes anger
+- It was bitterly unfair that he lost his job after twenty years.
+- She felt the decision was bitterly unfair to the whole team.
+
+## Grovel
+use: Negative: it means losing your dignity. Common form: "grovel to someone".
+= Beg humbly: to act very sorry or low to get forgiveness or a favour
+- I made a mistake, but I'm not going to grovel.
+- He had to grovel to get his old job back.
+= Crawl on the ground: the literal meaning
+- He grovelled on the floor looking for his keys.
+
+## Circumlocution
+pron: sur-kuhm-loh-KYOO-shuhn
+use: Formal. In daily talk say "beating around the bush".
+= Talking in a roundabout way: many words where a few would do
+- Cut the circumlocution and tell me what happened.
+- Politicians often use circumlocution to avoid a direct answer.
+
+## Conflated
+pron: kuhn-FLEY-tid
+use: Useful in discussions when someone mixes up two ideas. Pattern: conflate A with B.
+= Wrongly treated as one: two different things mixed up as the same
+- You've conflated being busy with being productive.
+- The report conflated two separate incidents.

@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { Modal, ScrollView, Share, Switch, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Btn, C, Card, Chip, confirm, notify, styles } from '@/components/ui';
+import { VoiceSettings } from '@/components/VoiceSettings';
 import { isDue, isMastered, isNew, newAllowance, newPool, todayStats } from '@/lib/srs';
 import { deckCounts, dehydrate, sanitize, useStore } from '@/lib/store';
 import { useNow } from '@/lib/useNow';
@@ -127,6 +128,7 @@ export default function Home() {
               trackColor={{ true: C.primary, false: C.border }}
             />
           </View>
+          <VoiceSettings />
         </Card>
 
         <Card>

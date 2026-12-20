@@ -29,6 +29,8 @@ export type Settings = {
   newPerDay: number;
   meaningFirst: boolean;
   decks: string[] | null; // decks new words come from; null = all
+  voice: string | null; // text-to-speech voice id; null = best available
+  slowSpeech: boolean;
 };
 
 export type Stats = {

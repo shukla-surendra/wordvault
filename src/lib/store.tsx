@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { MY_DECK, SEED, SEED_BY_ID, isSeedId, normalizeTerm, seedId } from './seed';
+import { setSpeechPreferences } from './speak';
 import { applyGrade, dayKey, isNew, todayStats } from './srs';
 import type { AppData, Grade, NewWordInput, Persisted, Progress, Settings, Stats, Word } from './types';
 
@@ -9,7 +10,7 @@ export { normalizeTerm } from './seed';
 const KEY = 'wordvault:v2';
 const OLD_KEY = 'wordvault:v1';
 
-const defaultSettings = (): Settings => ({ newPerDay: 20, meaningFirst: false, decks: null });
+const defaultSettings = (): Settings => ({ newPerDay: 20, meaningFirst: false, decks: null, voice: null, slowSpeech: false });
 const defaultStats = (): Stats => ({ day: dayKey(), newSeenToday: 0, reviewedToday: 0, streak: 0, lastReviewDay: null });
 const emptyPersisted = (): Persisted => ({ version: 2, userWords: [], progress: {}, hidden: [], settings: defaultSettings(), stats: defaultStats() });
 
@@ -150,6 +151,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       .catch((e) => console.warn('Failed to load saved words', e))
       .finally(() => setLoaded(true));
   }, []);
+
+  useEffect(() => {
+    setSpeechPreferences(data.settings.voice, data.settings.slowSpeech);
+  }, [data.settings.voice, data.settings.slowSpeech]);
 
   // Save shortly after changes (grading many cards quickly = one write).
   useEffect(() => {

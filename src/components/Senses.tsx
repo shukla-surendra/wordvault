@@ -9,6 +9,7 @@ export function Senses({ senses, usage }: { senses: Sense[]; usage: string }) {
     <View style={{ width: '100%', gap: 18 }}>
       {senses.map((s, i) => (
         <View key={i} style={{ gap: 8 }}>
+          {(senses.length > 1 || s.label !== '') && (
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
             {senses.length > 1 && (
               <View style={{ width: 22, height: 22, borderRadius: 11, backgroundColor: C.primary, alignItems: 'center', justifyContent: 'center' }}>
@@ -17,6 +18,7 @@ export function Senses({ senses, usage }: { senses: Sense[]; usage: string }) {
             )}
             <Text style={{ fontSize: 12, fontWeight: '800', color: C.primary, letterSpacing: 0.5 }}>{s.label.toUpperCase()}</Text>
           </View>
+          )}
           <Text style={{ fontSize: 17, lineHeight: 24, color: C.text }}>{s.meaning}</Text>
           {s.examples.length > 0 && <Sentences text={s.examples.join('\n')} />}
         </View>

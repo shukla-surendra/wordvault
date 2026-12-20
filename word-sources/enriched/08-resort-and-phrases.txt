@@ -1,0 +1,119 @@
+## resort to war
+use: "Resort to" means choosing something bad because other ways failed. Formal; common in news.
+= Turn to war as a last option: to start fighting because peaceful methods failed
+- The two countries talked for months to avoid resorting to war.
+- No leader should resort to war over a trade dispute.
+
+## resort to force
+= Use violence or physical power as a last option
+- The police resorted to force to clear the road.
+- We should settle this without resorting to force.
+
+## resort to violence
+= Start being violent because other methods seem to have failed
+- The protesters refused to resort to violence.
+- Frustration is no excuse to resort to violence.
+
+## resort to threats
+= Start threatening people when persuasion does not work
+- When arguments failed, he resorted to threats.
+- A good manager never resorts to threats.
+
+## resort to drastic measures
+use: "Drastic" means extreme and sudden.
+= Take extreme action because nothing else has worked
+- The company resorted to drastic measures and froze all hiring.
+- I don't want to resort to drastic measures, but the deadline is close.
+
+## That might be worth trying.
+use: A polite, slightly cautious way to support an idea in a meeting.
+= I think we could test this idea
+- That might be worth trying. Can we test it on one team first?
+- Hmm, that might be worth trying if it doesn't take long.
+
+## This looks like it could work.
+use: Positive but not a full promise.
+= I think this plan has a good chance
+- This looks like it could work. Let's build a small version.
+- I've read your proposal, and this looks like it could work.
+
+## What are your thoughts?
+use: A polite way to invite opinions.
+= What do you think about this?
+- I've shared the design. What are your thoughts?
+- We could delay a week. What are your thoughts?
+
+## This is just what we need.
+use: Strong, enthusiastic agreement.
+= This solves our problem exactly
+- A shared checklist? This is just what we need.
+- This is just what we need before the release.
+
+## That’s a good idea./That’s not a bad idea.
+use: "That's not a bad idea" is mild but positive.
+= I like your suggestion
+- That's a good idea. Let's do it.
+- That's not a bad idea, actually.
+
+## What do you suggest?
+use: Ask this when you want the other person's solution.
+= What do you think we should do?
+- We're behind schedule. What do you suggest?
+- I'm not sure which to choose. What do you suggest?
+
+## Maybe. I’m not sure.
+use: An honest, non-committal reply. Add a reason so it doesn't sound uninterested.
+= It is possible, but I have doubts
+- Maybe. I'm not sure the users want that.
+- Maybe, I'm not sure. Let me check the numbers.
+
+## Let’s look at this again.
+use: Polite way to say something is not ready or may be wrong.
+= We should review this once more
+- Let's look at this again before we send it.
+- The totals don't match. Let's look at this again.
+
+## I think this needs a lot more thought.
+use: A polite way to say an idea is not ready.
+= The idea is not fully worked out yet
+- I like the goal, but I think this needs a lot more thought.
+- Before we decide, I think this needs a lot more thought.
+
+## This idea has potential (possibilities), but it’s not quite there yet.
+use: Encouraging feedback that still asks for changes.
+= It is promising but needs more work
+- This idea has potential, but it's not quite there yet.
+- Good start. It has potential, but it's not quite there yet.
+
+## Quick tip
+= A short piece of useful advice
+- Quick tip: save your work often.
+- Can I give you a quick tip for the interview?
+
+## cold feet
+use: "Get cold feet" is very common before weddings, deals and big steps.
+= Sudden nervousness that makes you want to back out
+- He got cold feet the night before the wedding.
+- The investor got cold feet and left the deal.
+
+## in nutshell
+use: The correct form is "in a nutshell".
+= In a few words; as a short summary
+- In a nutshell, we need more time.
+- That's the plan in a nutshell.
+
+## ad hoc
+= Done for one particular need, without planning in advance
+- We held an ad hoc meeting to fix the bug.
+- Ad hoc requests are slowing the team down.
+
+## Social cues
+= Small signals, such as tone or facial expression, that show what people feel
+- He missed the social cues and kept talking.
+- Children slowly learn to read social cues.
+
+## Off-ramp
+use: Literally a road leaving a highway; in business, a way to leave a plan.
+= A planned way to exit or stop
+- The contract gives us an off-ramp after six months.
+- Build an off-ramp into the project in case it fails.

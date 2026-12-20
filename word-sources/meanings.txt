@@ -1,0 +1,596 @@
+# Clearer meanings that replace the notes' short or unclear ones: term | meaning
+A key addition is… | Introduces one important new item you are adding
+Adding to this… | Adds a point to what was just said, often by you or a colleague
+Additionally… | A neutral, slightly formal "also"
+Along with that… | Adds something that comes together with the previous point
+Also important to highlight… | Adds a point and signals that people should notice it
+Also worth mentioning… | Adds a useful extra point without stressing it
+And more importantly… | Adds a point that matters more than the last one
+Another aspect is… | Introduces a different side of the same topic
+Another point is… | Adds the next argument in a list
+Another thing to mention is… | A casual way to add one more item
+Apart from that… | Adds something besides what was already mentioned
+As well as that… | A friendly "also"
+Besides that… | Adds another reason, often to strengthen an argument
+Beyond that… | Adds something that goes further than what was said
+Building on that… | Develops an earlier idea, often a colleague's
+Complementing this… | Adds something that completes or supports the previous point
+Coupled with that… | Adds a second factor that works together with the first
+Extending that idea… | Takes an idea and applies it further
+Furthermore… | A formal "also", used to strengthen an argument
+In addition… | A standard, polite "also" for speech and writing
+In combination with this… | Adds something that works together with what was mentioned
+I’d also like to mention… | A polite way to bring in another item
+Just to add… | A soft way to add a small detail
+Let me also point out… | Draws attention to one more thing people may have missed
+More crucially… | Adds a point that is even more essential
+Moreover… | A formal "also"; more common in writing
+Not only that… | Adds a point with emphasis, often a pleasant or surprising one
+On a related note… | Moves to a connected but slightly different subject
+On top of that… | Adds another thing, often when problems or benefits pile up
+Plus, we should consider… | Suggests an extra factor for the group to think about
+Plus, we should note… | Adds a fact the group should keep in mind
+That’s one part… | Accepts a point but says there is more to it
+There’s also an angle where… | Introduces a different way of looking at it
+There’s another dimension… | Introduces another factor that changes the picture
+To add to this… | Adds your own input after someone speaks
+To expand on that… | Gives more detail about a point already made
+To take that further… | Pushes an idea one step further
+We also need to factor in… | Reminds people of something the plan must include
+We should overlay this with… | Suggests comparing this with another set of information
+What’s more… | An informal "and also", often with a bonus point
+Before we close… | Signals the last chance for questions or comments
+Before we conclude… | A slightly formal signal that the discussion is ending
+I believe we have consensus… | Checks that the group agrees before moving on
+I think we’re aligned… | Says you believe everyone agrees
+Let’s call this done… | Declares that a topic is finished
+Let’s close the loop… | Means report back or finish the open item
+Let’s finalise this… | Asks to make the final decision or version
+Let’s lock this in… | Asks to confirm a decision so it won't change
+Let’s reconnect on this later… | Suggests continuing the talk at another time
+Let’s take this offline… | Moves a detailed topic out of the meeting
+One final thought… | Introduces a last thought to remember
+One last point… | Signals the final item
+So the next steps are… | Lists what happens after the meeting
+So to conclude… | Introduces your conclusion
+So we agree on… | Confirms the agreement out loud
+To end on a clear note… | Finishes a talk with a simple, strong message
+To wrap this up… | Starts closing the meeting
+We can revisit this tomorrow… | Postpones a topic to the next day
+We’ll circle back… | Promises to return to a topic later
+We’ll follow up shortly… | Promises more information soon
+Alternatively… | Offers another option
+Although… | Introduces a fact that contrasts with the main point
+But at the same time… | Keeps the last point true but adds an opposite concern
+But here’s the catch… | Introduces a hidden problem
+But if you flip it… | Looks at the same fact from the opposite side
+But the challenge is… | Introduces the difficulty with an idea
+But the downside is… | Introduces the disadvantage
+But the trade-off is… | Says what you must give up to get the benefit
+But there’s a flip side… | Introduces the opposite effect of the same thing
+But to look at it differently… | Offers a different, often more positive, view
+Conversely… | Says the opposite situation is also worth noting
+Correct, but operationally… | Accepts a point but raises a practical problem
+Despite that… | Says something happened even though the earlier fact made it unlikely
+Even though… | Introduces a fact that does not stop the main point
+Having said that… | Returns to your opinion after admitting another point
+However… | A standard formal "but"
+In contrast… | Shows a clear difference between two things
+Nevertheless… | A formal "but still"
+Nonetheless… | Means "in spite of that"
+On the other hand… | Introduces the other side of an argument
+Still… | Keeps a doubt or opinion despite what was said
+That being said… | Acknowledges your own point, then limits it
+That’s fair, however… | Politely accepts a point before disagreeing
+That’s true, but… | Agrees it is true, then adds a problem
+That’s valid, yet… | Accepts it is reasonable, then raises a concern
+The reverse is also true… | Says the opposite relationship also holds
+True, but at scale… | Agrees for small cases but warns about large ones
+Valid point, but strategically… | Accepts a point but raises the long-term view
+Whereas… | Compares two different facts in one sentence
+Yet… | A short, formal "but"
+At the heart of this is… | Points to the real centre of the problem
+Critically… | Introduces something extremely important, often a risk
+Crucially… | Marks a detail that everything depends on
+I really want to emphasise… | A clear way to stress a point in speech
+I want to call out… | Draws attention to a person, risk or achievement
+Importantly… | Marks something people must not miss
+Let me highlight this… | Asks people to notice one item
+Let me stress this point… | Says this point deserves extra weight
+Let me underscore this… | Formally stresses a point, often by repeating it
+Let’s give priority to… | Asks the group to do this first
+Let’s not overlook… | Reminds people of something easy to forget
+More importantly… | Says the next point matters most
+Significantly… | Marks a result as large or meaningful
+The key takeaway is… | Names the thing people should remember
+The major point is… | Names the biggest point
+The most important point here is… | Puts one point above all others
+The significance lies in… | Explains why something matters
+This cannot be overstated… | Stresses that the point is extremely important
+This drives most decisions… | Names the factor behind most choices
+This is absolutely central… | Says everything else depends on it
+This is worth repeating… | Repeats a point so nobody forgets it
+This plays a huge role… | Says it has a strong effect
+This underpins everything… | Says it supports everything else
+What matters most is… | Names your top priority
+What’s essential here is… | Names what cannot be left out
+Allow me to illustrate… | Introduces an example to explain yourself
+At a deeper level… | Moves from the surface to the real reason
+Essentially… | Means "basically": gives the core of it
+For better clarity… | Announces a clearer explanation
+Fundamentally… | Means "at the most basic level"
+Here’s the core idea… | Introduces the main idea before details
+Here’s the simple version… | Offers an explanation without jargon
+If I explain it differently… | Tries a second way when the first did not work
+In other words… | Restates something more clearly
+Let me break this down… | Splits an explanation into parts
+Let me rephrase that… | Says the same thing again in better words
+Let me simplify the essence… | Gives the idea in its simplest form
+Let me take you through… | Guides the listener through something in order
+Let me unpack that… | Explains a complicated statement
+Let me walk you through… | Explains step by step, usually while showing it
+Simply put… | Introduces a very plain explanation
+The broader picture is… | Moves from a detail to the wider situation
+The crux is… | Names the most difficult or decisive point
+The idea here is… | Introduces the purpose of a plan
+The point I’m making is… | Clarifies what you are actually arguing
+The reason behind this is… | Gives the cause
+The thought process is… | Shows how you reached a decision
+The underlying point is… | Reveals the real point beneath the details
+To clarify… | Removes a possible misunderstanding
+To explain this further… | Adds detail to an explanation
+To give you more context… | Gives background the listener needs
+To put it another way… | Rephrases with a new image or words
+To put it simply… | Makes a complex thing short and plain
+What I mean is… | Corrects how you may have been understood
+What we’re really saying is… | States the real meaning behind the discussion
+A common case is… | Introduces a situation that happens often
+A good example is… | Introduces a helpful example
+A real-world analogy is… | Compares the idea with everyday life
+A recurring scenario is… | Introduces a situation that keeps repeating
+A typical pattern is… | Describes how things usually go
+As an illustration… | Formally introduces an example
+Consider this situation… | Asks the listener to imagine a specific case
+For example… | The most common way to give an example
+For instance… | Gives one case among several
+Imagine a scenario where… | Asks the listener to picture a possible situation
+Let me give you an example… | Offers an example in conversation
+Let me paint the picture… | Describes a scene so people can see the problem
+Let’s say… | Introduces an imagined case
+Like in the case of… | Refers to a known case to support a point
+Picture this… | A vivid way to start an example
+Such as… | Lists examples of a group just mentioned
+Think of it like… | Introduces a comparison
+This is just like how… | Says two things work in exactly the same way
+This is similar to… | Compares with something alike
+This mirrors… | Says one thing reflects another closely
+This parallels… | Says two things develop in a similar way
+This reminds me of… | Connects to a memory or earlier case
+To demonstrate… | Introduces a demonstration
+To illustrate… | Introduces an example or picture that clarifies
+You can think of it like… | Gives the listener a mental picture
+After that… | Moves to the next step
+After we conclude… | Says what happens once this is finished
+As the next step… | Names what comes next in the plan
+At the end… | Describes the finish
+At the final stage… | Describes the last step
+Before proceeding… | Pauses before going on, often to check agreement
+Eventually… | After some time, finally
+Finally… | Introduces the last step or point
+First… | Starts a list of steps or points
+Following that… | Says what came right after
+In the beginning… | Starts a story from the beginning
+In the meantime… | While waiting for something else
+Initially… | At the start, before things changed
+Later on… | Refers to a time afterwards
+Meanwhile… | At the same time, elsewhere
+Moving forward… | From now on
+Next… | Moves to the following item
+One after another… | Describes things happening in a quick series
+Step by step… | Says to go slowly, one stage at a time
+Subsequently… | A formal "afterwards"
+The sequence goes like this… | Introduces a list of steps in order
+Then… | Gives the next action
+To start with… | Opens with the first item
+To summarise the sequence… | Repeats the order of steps briefly
+Wrapping up… | Signals that you are finishing
+As a result… | Introduces the effect of something
+Because of that… | Gives a reason's effect in everyday speech
+Consequently… | A formal "so"
+Due to this… | Names the cause as "this"; slightly formal
+For this reason… | Links a recommendation to its reason
+Hence… | A short formal "so"; common in writing
+In turn… | Shows one effect leading to the next
+Owing to this… | A formal "because of this"
+So… | The everyday way to move to a result or question
+That causes… | Says something directly produces an effect
+That leads to… | Connects a cause to what follows
+That results in… | Names the final effect
+That triggers… | Says it starts an automatic reaction
+That’s why… | Explains why you did or believe something
+The consequence is… | Names what will happen because of it
+Therefore… | Draws a formal, logical conclusion
+This directly affects… | Says who or what is affected without any step between
+This generates… | Says it creates something, such as data or income
+This gives rise to… | A formal way to say it causes a new situation
+This impacts… | Says it has an effect on something
+This influences… | Says it shapes a result without fully deciding it
+This is the outcome… | Presents a result of earlier work or events
+This naturally produces… | Says an effect follows on its own
+This ultimately means… | States what it finally comes down to
+Which means… | Explains the effect in the same sentence
+Correct me if I’m wrong… | Politely checks a fact before you state or challenge it
+I completely understand, but… | Shows understanding before refusing or disagreeing
+I hear you, but… | Acknowledges a concern before giving another view
+I might be mistaken, but… | Raises a doubt without sounding certain
+I see your point, however… | Accepts someone's view, then offers yours
+If I may add… | Politely asks to add something
+If I may suggest… | Offers advice gently
+If it helps… | Offers something useful without pushing it
+If you don’t mind… | Politely asks permission
+Just to check… | Softens a question to confirm something
+Just to clarify… | Asks or gives a clearer meaning without blame
+Just to make sure we’re aligned… | Confirms a shared understanding
+Let me put it gently… | Warns that criticism is coming, kindly
+Let me suggest a different angle… | Proposes another approach without rejecting theirs
+Maybe we could revisit… | Gently suggests reconsidering a decision
+My suggestion would be… | A tactful way to give advice
+Perhaps we can explore… | Invites others to consider an option
+What if we consider… | Offers an idea as a question
+With all due respect… | Very polite opening to disagreement; can sound formal or sharp
+With your permission… | Asks to be allowed to do something
+Big picture, this means… | Explains what it means at a high level
+If I summarise… | Announces a short recap
+In short… | Gives the result in a few words
+In summary… | Formally sums up
+Overall… | Gives a general judgement
+The bigger message is… | States the larger lesson
+The bottom line is… | States the most important fact, often a hard one
+The conclusion is… | Introduces what you decided or found
+The core takeaway is… | Names the main thing to remember
+The headline is… | Gives the most important news first
+The key message is… | Names what you want people to hear
+The main point is… | States your central argument
+The overarching idea is… | Names the idea that covers everything
+To bring it all together… | Joins several points into one
+To put everything together… | Combines the parts into a full picture
+To sum up… | Gives a short final summary
+To wrap it up… | Signals a brief ending
+What this tells us is… | Draws a lesson from facts
+What we’ve learned is… | Shares the lesson from experience
+The bottleneck occurs when… | Names the condition that makes the slowest part slow
+The dependency chain is tight. | Says many steps depend on each other with little spare time
+The flow breaks at this point… | Points to the step where the process fails
+The system behaves like this because… | Gives the reason for a system's behaviour
+This pattern scales naturally. | Says the design will handle growth without big changes
+I’d lean towards this direction. | States which option you prefer, without insisting
+Let’s make a decision based on impact. | Asks to choose by how much difference it makes
+The trade-off here is clear. | Says the gain and the cost are obvious
+We need to take a call on this. | Says someone must decide now
+We should prioritise based on value. | Asks to do the most useful work first
+I have a different view. | A polite opening to disagree
+I respectfully disagree. | A formal, clear way to disagree
+I see your point, but… | Accepts part of an argument before disagreeing
+That’s valid, however… | Agrees it is reasonable, then objects
+Here’s the core idea. | Introduces the main idea clearly
+Here’s what this really means. | Explains the practical effect
+Let me make this crystal clear. | Announces that you will remove any doubt
+Let’s look at this logically. | Asks people to reason calmly, not emotionally
+Let’s zoom out for a moment. | Asks people to look at the wider picture
+Let’s close this topic. | Ends discussion of one subject
+Let’s lock this in. | Confirms a decision as final
+Thanks, everyone — good session. | A warm way to end a meeting
+We’re aligned on next steps. | Says everyone agrees what to do next
+We’re in good shape here. | Says things are going well
+The risk here is non-trivial. | Says the risk is serious
+This increases operational load. | Warns it creates more work to run the system
+This introduces long-term debt. | Warns it will cost extra work later
+This opens up failure points. | Warns it adds places where things can break
+We may hit scalability limits. | Warns the system may not cope with growth
+Let’s get back to the question. | Brings people back to the original topic
+Let’s keep this focused. | Asks people not to add other subjects
+Let’s not drift off-topic. | Stops the talk moving to unrelated things
+Let’s stay on track. | Asks people to follow the agenda
+We’re going in circles; let’s ground it. | Says the talk is repeating and needs facts
+I think we’re mixing topics. | Says two subjects are being mixed up
+Let’s align on the basics first. | Asks to agree the basics before details
+Let’s park that for now. | Postpones a topic
+Let’s simplify this. | Asks to make a complicated discussion simpler
+Let’s take a step back. | Asks to pause and look again from a distance
+Here’s the recommended route. | Introduces the option you recommend
+Let me outline the alternatives. | Announces that you will list the other options
+The choices in front of us are… | Introduces the available options
+We can approach this in three ways… | Offers three options
+We have two viable paths here. | Says two options can work
+Let me get back to you. | Buys time to find the answer
+Let’s take a deeper look. | Asks to examine something more carefully
+We need to analyse the impact. | Says the effects must be studied first
+We need to investigate further. | Says you need more facts
+We need to validate the assumptions. | Says the guesses behind a plan must be checked
+Basically, point A was where I started, and point B is where I am today. | Describes your starting point and where you are now
+If you’re wondering how I went from point A to point B, it was a mix of effort, guidance, and timing. | Explains what helped you progress
+Let me walk you through how I got from point A to point B. | Introduces the story of your progress
+The steps in between point A and point B are what made the real difference. | Says the journey between start and finish mattered most
+A quick example — "For example, … | Shows how to give a fast example while explaining
+A — Analogy: connect the new idea to something they already know. | Reminds you to link a new idea to a known one
+D — Diagram / picture: describe the shape of it in words ("think of three boxes in a row…"). | Reminds you to describe a picture in words
+E — Example: give one concrete, real case. | Reminds you to give one real case
+P — Plain English: state the actual definition, simply. | Reminds you to define the idea simply
+T — Technical detail: only now add the precise, technical version. | Reminds you to add technical detail last
+The one-line summary — "So in short, X is … | A pattern for ending with one sentence
+What it is — "X is basically a … that … | A pattern for saying what something is
+Why it exists — "We use it because … | A pattern for saying why something is used
+Find an everyday thing that does the same job. | Advice for building an analogy
+Find the core function of your concept in plain words. (What does it do, not what it is?) | Advice: explain the purpose before the details
+Map the parts — say which piece matches which. | Advice: say how each part of the analogy matches
+One idea per sentence. Non-native speakers often try to fit everything into one long sentence and get lost. Break it: say it, stop, then say the next thing. | Speaking advice: keep sentences short
+Start with the subject and verb. English wants who + does what early. Don't stack up long descriptions before the verb. | Speaking advice: say who does what early
+How so | A short, casual way to ask "In what way?" or "Why do you say that?"
+Think of it as | Introduces a helpful way to picture something
+SPI's at 0.9 — we're about 10% behind the planned pace, driven by the access-provisioning delay in week two. | Reports that work is slightly behind plan, using the schedule index
+I strongly believe that… | A strong, confident "I think"
+I’m certain that… | Says you have no doubt
+I’m confident that… | Says you trust this will be true
+I’m convinced that… | Says evidence or experience has persuaded you
+I’m of the view that… | A formal way to give your opinion
+It appears that… | Gives a cautious conclusion from what you see
+It stands to reason that… | Says it follows logically
+It’s clear that… | Says it is obvious
+It’s reasonable to say… | Offers a fair, moderate conclusion
+Logically speaking… | Introduces a conclusion based on reasoning
+From what I see… | Gives a view based on your own observation
+My assessment is that… | A formal way to give your professional judgement
+My observation is that… | Reports something you noticed
+The data indicates that… | Lets the data make the claim
+The evidence suggests that… | Presents a conclusion supported by evidence
+From my perspective… | Marks the opinion as your own viewpoint
+I get the sense that… | Shares an impression gently
+It seems to me that… | A soft way to give an opinion
+My impression is that… | Says this is how it looks to you, not a fact
+The way I see it… | A friendly, personal "I think"
+Shived | Pushed or shoved (an informal, dialect word; say "shoved")
+That’s a good idea but… | A polite way to praise an idea and then raise a problem with it
+Adhere | To stick firmly to a surface, or to follow a rule closely
+Condescending | Treating others as if they are less clever or less important than you
+Curdles | Slowly turns sour or bad, like milk, or like goodwill in a long quarrel
+Apart from that | Besides that; except for that
+Jittery | Nervous and unable to relax
+Accord | Agreement or harmony between people or groups
+Decision log | A running list of important decisions and the reasons for them
+Command presence | A natural air of authority that makes people listen in a crisis
+Observe / Absorb | "Observe" is to notice carefully; "absorb" is to take in and understand fully
+Breach of contract (dispute) | A formal claim that one side failed to do what the contract requires
+Toil budget | A limit on how much repetitive manual work a team accepts before automating it
+Worth its weight in gold | Extremely useful or valuable to you
+Polyglot | A person who knows and can use several languages
+Dependency D2 — the reserved GPU capacity — is at risk of slipping past its needed-by date. Flagging now so it doesn't become a surprise at cutover. | Warning that something you are waiting for may arrive too late
+Ground truth (ML) | The checked, correct answers that a model's output is compared with
+Pry | To ask nosy questions about private matters; also to force something open
+RACI matrix | A chart showing who is Responsible, Accountable, Consulted and Informed for each task
+Executive summary (of a doc) | A short summary at the top of a long document, for busy readers
+Turnaround time | The total time from making a request to getting the result
+Sanctioned | Officially permitted or approved
+Hollow | Empty inside, or without real meaning or value
+Gush / Gushing | To flow out suddenly and strongly; or to praise too enthusiastically
+habitat | The natural home of an animal or plant
+Dormitory | A large shared bedroom, or a student hostel building
+Program | A group of related projects managed together to get a shared benefit
+holler | To shout loudly (informal, especially American)
+Calibrated / calibration | Adjusted to suit the situation, for example how gently or directly you disagree
+reporting verb | A verb used to report what someone said, such as "said", "warned" or "explained"
+Read the room (org-wide) | To judge the mood of a whole organisation before announcing something
+on the contrary | The opposite is true; used to deny what was just said
+Gregarious | Enjoying the company of others; sociable
+Brooks's law | The rule that adding people to a late software project usually makes it later
+As long as | On the condition that; or for the time that something continues
+Hostile witness | A witness who works against the side that called them; anything that argues against your own case
+Living spec | A specification that keeps being updated as the system changes
+Pioneer | The first person to explore or develop something; to lead the way in it
+I don’t think this would + [verb] | A polite pattern for doubting that an idea will succeed
+Calibration session | A meeting where managers compare ratings so that all teams are judged fairly
+Obliterate | To destroy completely
+Ambient | Present all around, without one clear source
+Parochial | Narrow in outlook; limited to your own small area
+Dreaded | Feared; expected with worry
+Likewise | In the same way; also "the same to you"
+Gap-sourced | A word chosen because you needed it in real life and did not have it
+Trouble | Difficulty, problems or worry; as a verb, to bother someone
+Mortification | A feeling of great shame or embarrassment
+Hunting in pairs | Two problems that usually appear together and make each other worse
+Stage presence | The calm, confident way a speaker holds attention in front of people
+I want to respond to that properly — could you help me understand the specific deliverables or dates that concern traces back to? I have the full delivery record and want to compare it against the actual timeline. | A calm reply to vague criticism that asks for specific examples
+Schedule variance (SV) | The amount of work ahead of or behind plan, measured in money
+Canary test | A test of a change on a few users before everyone gets it
+Play the long game | To put long-term success ahead of quick wins
+Exacerbate | To make a problem or bad feeling worse
+Cycle time (engineering) | The time from starting a piece of work until users have it
+Crud | Dirt or a sticky unpleasant substance; also rubbish of low quality (informal)
+Earned Value Management (EVM) | A method that compares work done with time and money spent to judge progress
+Delicate | Easily damaged, or needing careful handling
+Steady-state operations | The normal running of a system after the launch period is over
+Affectionate | Showing love or warmth
+Trajectory | The path or direction in which something is heading
+Megalomaniac | A person obsessed with their own power or importance
+Dialect | One organisation's or region's own version of a language or method
+Stagnation | A period with no growth or progress
+Buck / Bucking | To oppose or resist ("buck the trend"); of a horse, to kick and jump
+Armageddon | A final, total disaster; in religion, the last battle
+Emasculating | Making someone feel weak or less powerful (especially said of a man)
+Bolt-on | Something added on afterwards, not part of the original design
+Inrage (modern use: “enrage”) | To make someone very angry (correct spelling: "enrage")
+Diligent | Careful and hard-working
+Dilated | Made to seem larger or longer than it really is
+uninvited | Not asked for or welcome
+Accentutate | To make something more noticeable (correct spelling: "accentuate")
+verdict | A final judgement, as given by a court or jury
+Decision gate | A planned point where a team decides whether to continue, change or stop
+Analogy | A comparison that explains something by showing how it is like another thing
+Deposition | A formal statement made under oath; also removing a ruler from power
+outsource (fig.) | To get an outside company, or someone else, to do your work or thinking
+Protrusion | Something that sticks out
+Sweet spot | The best point or amount, where everything works well
+Knowledge transfer (departure) | Capturing what a leaving employee knows before they go
+Rampant | Spreading widely and not controlled
+Engorge | To fill something until it swells, or to eat greedily
+Asymmetric visibility | When one side can see or act on information the other cannot
+Coaxing (you meant "coaxing") | Gently persuading someone to do something
+Load-bearing | Essential: if you remove it, everything else fails
+Equilibrium | A stable balance between opposing forces
+Benignant | Kind and gentle (rare, formal)
+Legible | Clear and easy to read or understand
+Transplant | To move something from one place or setting to another so that it keeps working
+Sunk cost fallacy | Continuing something only because you have already spent time or money on it
+This is a platform-wide risk, not something I can own the response to — I'll write it up and bring it to [decision-maker]. | Passing a large risk to someone with the authority to deal with it
+Complacent | Too satisfied with yourself to notice danger or problems
+Sunsetting an interface | Gradually retiring an old interface, with warning to users
+Action points | Tasks agreed in a meeting, each with someone to do it
+Tepid | Slightly warm; or showing little enthusiasm
+Condone | To accept or allow behaviour that is wrong
+Three-point estimating (PERT) | Estimating with best, likely and worst values to get a realistic figure
+At the current burn rate, this trends toward finishing about 15% over the original budget unless we course-correct — here's the specific driver and the option to fix it. | Saying honestly where the cost will end if nothing changes
+Onboarding buddy | A colleague who helps a new person settle in
+It might work. | A phrase for agreeing that something is possible but unproven
+Practice Sentences (Technical & Architectural English) | Sample sentences for explaining technical decisions aloud
+Stodgy | Dull and old-fashioned; of food, very heavy
+Hijack (attention) | To suddenly take control of something, such as your thoughts
+Project charter | The document that officially starts a project and gives the manager authority
+Facade | The front of a building; or a false appearance that hides the truth
+Fused | Joined together into one
+Tap into | To use or benefit from a source, such as knowledge or a market
+Get on | To manage or make progress; also to be friendly with someone
+Contaminate | To spoil something by mixing in something harmful
+A ladder to climb (once) | A series of steps in a career; used of goals you should revisit, not climb once and forget
+EMV (Expected Monetary Value) | The probability of a risk multiplied by its money impact
+in the mail | Already sent or certain to arrive, though you cannot see it yet
+Objection handling | Answering a customer's doubts clearly before they buy
+Intricate | Very detailed and complicated
+Weaponized (timing) | Choosing a moment on purpose so that an ordinary act hurts someone
+Mugging up | Studying hard by memorising, usually just before an exam (Indian and British informal)
+Amputated | Cut off completely
+unbounded | Having no upper limit
+Rolling wave | Planning near work in detail and leaving later work rough until closer
+Spoken English Practice (Use in Meetings) | Sample sentences for speaking in meetings
+Mush | A soft wet mass; also something overly sentimental
+Promiscuity | Having many sexual partners without commitment
+Non-linearly | In a way that grows faster or slower than in a straight line
+What if we + [verb] | A polite pattern for suggesting another option
+Shovel | Lifting or moving material with a spade
+Guise | A false appearance used to hide the truth
+Usurp | Taking power or a position that is not yours
+Estimate vs. commitment | An estimate is a best guess; a commitment is a promise
+A tell | A small unintended sign that shows what someone really feels
+Over-index (on) | To give one factor more importance than it deserves
+Race condition | A bug where the result depends on which of two actions happens first
+Chasm | A very wide gap or difference
+Grudge | A feeling of anger kept for a long time because of a past wrong
+No surprises briefing | Telling leaders bad news early so they are not caught off guard
+Blindsided | Surprised by something you did not see coming
+Competitive moat | A lasting advantage that competitors find hard to copy
+Dazzle | To blind briefly with bright light; to impress greatly
+Dilute | To weaken something by adding to it
+Wearing two outfits | One underlying cause appearing as two different-looking problems
+Reputation assassination | Deliberately destroying someone's good name
+Scarce | Not enough; rare
+EVM (Earned Value Management) | A way of tracking scope, time and cost together
+Unpriced resource | Something valuable, like a colleague's time, that people use as if it were free
+Emanate | To come out from a source, such as a feeling or heat
+Incendiary | Designed to cause fire; or likely to cause anger
+Face value | The value printed on something; taking words "at face value" means literally
+Convergence | The process of coming together towards one point
+Grow out of | To become too big or too old for something
+Cornerstone | A stone at the base of a building; the most important part of something
+Arrogant | Too proud and thinking you are better than others
+Second-order consequence | An effect caused by the first effect of a decision
+Vantage point | The position or point of view from which you see something
+Anchored | Firmly fixed or held steady
+Is this task on the critical path right now, or does it carry float? That changes how urgently I should treat a delay here. | Asking whether a delay in this task would delay the whole project
+Snoop | To look secretly into other people's private things
+Hedge your position | To act to reduce a possible loss
+Adaptable | Able to change to suit new conditions
+Error budget policy | The agreed rule for what happens when the error budget is used up
+Blameless culture | A culture that looks for causes in the system instead of blaming people
+Populous | Having many people living there
+Lead time (procurement) | The time between ordering something and receiving it
+I'll take that offline | A polite way to move a detailed question out of the meeting
+Critical Path Method (CPM) | A way to find the longest chain of tasks, which sets the project's length
+licensed to live | Given official permission to exist
+Idempotent payment request | A payment design where retrying a request never charges twice
+Scold | To speak angrily to someone because they did something wrong
+Deflating (of a framework) | Making something seem less impressive than people think
+Recruit(s) | Brings into use; engages
+Chaos test | Breaking things on purpose to check that a system survives
+Conflict management | Handling disagreements so that they help rather than harm the team
+Ascetic | A person who lives very simply and denies themselves pleasures
+Blast radius (infra) | How much of the infrastructure a single failure would affect
+Risk appetite / tolerance / threshold | How much uncertainty an organisation will accept, and the limit that triggers action
+Lament | To express deep sadness or regret
+Innocuous | Harmless; not offensive
+Perish | To die or be destroyed
+Slumber | Sleep, especially light or peaceful sleep
+Asshole tax | The hidden cost a workplace pays for keeping rude, bullying people
+Flout | To openly ignore a rule or law
+Accrete / accretion | To grow slowly by many small additions
+Orthogonal | Unrelated; independent of each other
+Executive ask | A clear, specific request made to senior leaders
+Sagging | Hanging or bending downwards under weight; losing strength
+Your suggestion sounds good but… | A polite pattern for liking a suggestion but raising a concern
+Superficial | Only on the surface; not deep or serious
+Manoeuvre | A planned, skilful move
+That's roughly a 70% confidence estimate, assuming the data's in the shape the platform team described. | Saying how sure you are and what that depends on
+Load-bearing wall | A part so important that the structure fails without it
+Bikeshed (verb) | To spend too much time arguing about something unimportant
+seam | A visible joint where two parts meet
+Register | How formal or informal your language is
+Pre-read | Material sent before a meeting so people arrive prepared
+Psychological safety across difference | Making sure people from all backgrounds feel equally safe to speak
+dodgy | Suspicious, dishonest or not safe (British informal)
+Cognizance | Knowledge or awareness; "take cognizance of" means take notice of
+The skill inside the skill | A smaller ability that a bigger skill depends on
+Analogous / Parametric / Bottom-up estimating | Three ways to estimate: from a similar project, by a rate, or by adding up each task
+Dereliction | Failure to do your duty; also a neglected, ruined state
+Gap | A space or opening; a difference between two things
+Single-source dependency | Depending on only one supplier with no backup
+Slur | An insulting word or remark; also to speak unclearly
+For all intent and purposes | In every practical way (usual spelling: "for all intents and purposes")
+fall for | To be tricked by something; or to fall in love with someone
+all-clear | A signal that the danger has passed
+Elephant in the room's cousin: skin in the game | Having something personal to lose or gain from the result
+Ballpark figure | An approximate figure
+provenance | Where something came from and its history
+Ambitious | Strongly wanting to succeed
+Punctuate | Interrupting something at intervals
+Sneak Peek | An early look at something before it is officially released
+Brazen | Bold and shameless
+field guide | A short practical guide for recognising things
+Commoditized | Turned into an ordinary product with little difference between sellers
+Uproarious | Very loud, or extremely funny
+Hypothesis | An idea that can be tested but has not yet been proven
+Right-sizing | A soft word for cutting jobs to match business needs
+Starve | To keep something or someone from getting what it needs
+Runway (financial) | How long a company can keep operating before its money runs out
+This is amber, not red — it needs attention this week or it becomes a date risk, but it's not blocking anything yet. | Warning early that something needs attention before it becomes serious
+belligerent | Hostile and ready to fight
+Renaissance | A rebirth or revival; historically, the European revival of art and learning
+Exert | To use force or influence
+It is imperative | It is absolutely necessary and very important
+Single point of failure | One part which, if it fails, stops the whole system or process
+Rest assured | Be confident; you can trust that this will happen
+How about + [“-ing” verb] | A friendly pattern for suggesting something, using a verb ending in -ing
+Maybe we [modal verb] + [verb] | A gentle pattern for making a suggestion
+Milestone on the road | An important point of progress on a longer journey
+Accrue | To build up gradually over time, especially money or benefits
+Assimilate | To fully understand information, or to become part of a group
+Fancy a cuppa | British informal for "Would you like a cup of tea?"
+Squarely | Directly and clearly, with no doubt
+Stumble upon | To find or learn something by chance
+Walk away | To leave a difficult situation or deal
+Fire up | To start a machine or program; also to make someone excited
+Stoicism | Bearing difficulty calmly without complaint; also an ancient Greek philosophy
+Shift-left testing | Testing earlier in development, so problems are found sooner
+Salient | Most noticeable or important
+Lavish | Rich and generous, often more than needed; to give very generously
+Uncanny | Strange and hard to explain, often because it seems too familiar or exact
+Put out | To stop a fire; also to publish, or to annoy or inconvenience someone
+I couldn’t care less | I do not care at all
+Existential | Threatening the very existence of something
+Restraint | Control over yourself; holding back from acting

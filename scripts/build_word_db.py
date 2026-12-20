@@ -26,6 +26,7 @@ MY_WORDS = ROOT / 'word-sources/my-words.txt'
 SENTENCES = ROOT / 'word-sources/sentences.txt'
 CATEGORIES = ROOT / 'word-sources/phrasal-categories.txt'
 ENRICHED = ROOT / 'word-sources/enriched'
+MEANINGS = ROOT / 'word-sources/meanings.txt'
 OUT = ROOT / 'src/data/words.json'
 
 MAX_MEANING = 600
@@ -411,16 +412,42 @@ def load_enriched() -> dict[str, dict]:
             line = raw.strip()
             if line.startswith('## '):
                 entry = out[norm(line[3:])] = {'term': line[3:].strip(), 'usage': '', 'senses': []}
+            elif line.count(' | ') >= 3 and line[0] not in '-=#' and not line.startswith(('use:', 'pron:')):
+                # Compact one-line entry: term | meaning | sentence | sentence
+                term, meaning, *examples = [p.strip() for p in line.split(' | ')]
+                out[norm(term)] = {'term': term, 'usage': '', 'senses': [{'label': '', 'meaning': meaning, 'examples': examples}]}
+                entry = None
             elif entry is None or not line:
                 continue
+            elif line.startswith('pron:'):  # for words the dictionary doesn't know
+                entry['pron'] = line[5:].strip()
             elif line.startswith('use:'):
                 entry['usage'] = line[4:].strip()
             elif line.startswith('= '):
-                label, _, meaning = line[2:].partition(': ')
+                label, sep, meaning = line[2:].partition(': ')
+                if not sep:  # "= just the explanation", no label
+                    label, meaning = '', label
                 entry['senses'].append({'label': label.strip(), 'meaning': meaning.strip()[:1].upper() + meaning.strip()[1:], 'examples': []})
             elif line.startswith('- ') and entry['senses']:
                 entry['senses'][-1]['examples'].append(line[2:].strip())
     return out
+
+
+def apply_meanings(words: list[dict]) -> None:
+    """Clearer meanings from word-sources/meanings.txt; the notes' Hindi gloss is kept."""
+    better = {}
+    if MEANINGS.exists():
+        for line in MEANINGS.read_text(encoding='utf-8').splitlines():
+            if ' | ' in line and not line.startswith('#'):
+                term, meaning = line.split(' | ', 1)
+                better[norm(term)] = meaning.strip()
+    for w in words:
+        m = better.pop(norm(w['term']), None)
+        if m:
+            hindi = re.search(r'[\u0900-\u097F][\u0900-\u097F\u200c\u200d ]{1,30}', w['meaning'])
+            w['meaning'] = f'{m} ({hindi.group(0).strip()})' if hindi else m
+    if better:
+        print('! meanings with no matching word:', ', '.join(list(better)[:10]))
 
 
 def apply_enriched(words: list[dict]) -> None:
@@ -429,8 +456,12 @@ def apply_enriched(words: list[dict]) -> None:
         w['senses'], w['usage'] = [], ''
         e = rich.pop(norm(w['term']), None)
         if e and e['senses']:
+            w['pron'] = e.get('pron') or w['pron']
             w['senses'], w['usage'] = e['senses'], e['usage']
             # Plain-text versions for the word list, search and editing.
+            hindi = re.search(r'[\u0900-\u097F][\u0900-\u097F\u200c\u200d ]{1,30}', w['meaning'])
+            if hindi:  # keep the notes' Hindi gloss next to the English explanation
+                e['senses'][0]['meaning'] += f' ({hindi.group(0).strip()})'
             w['meaning'] = ' • '.join(s['meaning'] for s in e['senses'])
             w['example'] = '\n'.join(x for s in e['senses'] for x in s['examples'])
     if rich:
@@ -460,6 +491,16 @@ def describe_section(meaning: str) -> str:
     m = re.match(r'^(.+?)\s+—\s+Alternatives to ["“](.+?)["”]$', meaning)
     if m:
         return f'Say this instead of “{m.group(2)}” ({m.group(1).lower().removesuffix(" statements")} tone).'
+    m = re.match(r'^(.+?)\s+—\s+Senior-Level Meeting Phrases$', meaning)
+    if m:
+        return f'A meeting phrase for {m.group(1).lower()}.'
+    m = re.match(r'^General — Tutorial: (.+)$', meaning)
+    if m:
+        return f'A tip for {m.group(1)[0].lower()}{m.group(1)[1:]}.'
+    if meaning == 'General — How I got from point A to point B':
+        return 'A sentence for telling the story of how you progressed from where you started to where you are now.'
+    if meaning == 'Explaining SPI':
+        return 'A way to report schedule progress using SPI (Schedule Performance Index).'
     return meaning
 
 
@@ -467,7 +508,7 @@ def describe_section(meaning: str) -> str:
 NOT_WORDS = {
     'miscellaneous notes (uncategorized)', 'praising an essay (examiner feedback phrases)', 'small english improvement',
     'describing a person positively (alternatives to "nice")', 'best strategy on governance', 'opinion/views',
-    'what are you so bouncy about ?',
+    'what are you so bouncy about ?', 'conflated, conflate', 'conflate',
 }
 
 
@@ -521,6 +562,7 @@ def main() -> None:
     final = [{k: w[k] for k in ('term', 'meaning', 'example', 'pron', 'category', 'deck')} | {'particle': ''} for w in words.values()]
     add_categories(final)
     final = [w for w in final if norm(w['term']) not in NOT_WORDS]
+    apply_meanings(final)
     apply_enriched(final)
     # The app introduces new words in file order: my list, then the enriched entries, then a stable mix.
     mine = [w for w in final if w['deck'] == 'My list']
