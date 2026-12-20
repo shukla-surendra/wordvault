@@ -1,0 +1,25 @@
+# My own words. One per line: "word or phrase: meaning | optional example".
+# Lines starting with # are ignored. Rebuild with: npm run build-words
+
+Get someone through: To help someone survive or manage a difficult situation, task, or period of time.
+Take it in: To pause to absorb, process, or fully understand information, an experience, or a sight.
+Lame: Weak, unconvincing, or dull (e.g., a lame excuse); historically, physically disabled or unable to walk easily.
+One way or another: By whatever means necessary; somehow or in some fashion.
+Get one's feet wet: To start learning or experiencing something new in a cautious or introductory way.
+Call out: To publicly draw attention to, criticize, or challenge someone's bad behavior or an error.
+Watch out: To remain alert or be careful of potential danger or obstacles.
+Ensure: To make certain that an outcome, event, or condition will happen.
+Rudimentary: Basic, fundamental, or in an early, undeveloped stage.
+Lag behind: To move, progress, or develop more slowly than others.
+Surface (verb): To become apparent, visible, or known after being hidden or unnoticed.
+Out of the way: Completed, dealt with, or situated far from main routes or areas.
+Make out: To discern, comprehend, or see/hear something with difficulty.
+Take upon oneself: To accept responsibility for a task or action without being asked.
+Lift and shift: Moving an application or workload from one environment (e.g., on-premise) to another (e.g., cloud) with minimal redesign.
+Predominantly: Mainly; for the most part; mostly.
+Get through: To complete, finish, or handle a set amount of work or tasks.
+Crunched: Pressed for time, resources, or under heavy pressure/stress.
+Spread too thin: Trying to do too many things at once, resulting in none of them being done effectively.
+Best way forward: The most suitable or recommended course of action to proceed with.
+Substantiated: Supported or proven with evidence, facts, or proof.
+Impediments: Obstacles or hurdles that hinder or slow down progress.
