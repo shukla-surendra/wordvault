@@ -1,10 +1,11 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import * as Speech from 'expo-speech';
 import { useMemo, useState } from 'react';
-import { FlatList, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { FlatList, Modal, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Btn, C, Chip, Field, Pill, confirm, styles } from '@/components/ui';
+import { WordDetail } from '@/components/WordDetail';
+import { C, Chip, Pill, styles } from '@/components/ui';
 import { dueLabel, isDue, statusOf, type WordStatus } from '@/lib/srs';
+import { speak } from '@/lib/speak';
 import { deckCounts, useStore } from '@/lib/store';
 import { useNow } from '@/lib/useNow';
 import type { Word } from '@/lib/types';
@@ -19,51 +20,21 @@ const FILTERS: { key: Filter; label: string }[] = [
 ];
 const STATUS_COLOR: Record<WordStatus, string> = { new: C.new, learning: C.hard, mastered: C.good };
 
-function WordEditor({ word, onClose }: { word: Word; onClose: () => void }) {
-  const { updateWord, deleteWord, resetWord } = useStore();
-  const [term, setTerm] = useState(word.term);
-  const [meaning, setMeaning] = useState(word.meaning);
-  const [example, setExample] = useState(word.example);
+/** How many words have each non-empty value of `key`, most common first. */
+function countBy(words: Word[], key: 'category' | 'particle'): [string, number][] {
+  const m = new Map<string, number>();
+  for (const w of words) if (w[key]) m.set(w[key], (m.get(w[key]) ?? 0) + 1);
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+}
 
-  const save = () => {
-    updateWord(word.id, { term, meaning, example });
-    onClose();
-  };
-  const remove = async () => {
-    if (await confirm('Delete word?', `"${word.term}" will be removed.`, 'Delete')) {
-      deleteWord(word.id);
-      onClose();
-    }
-  };
-  const reset = async () => {
-    if (await confirm('Reset progress?', `"${word.term}" will be treated as a new word again.`, 'Reset')) {
-      resetWord(word.id);
-      onClose();
-    }
-  };
-
+function ChipRow({ label, items, value, onChange }: { label: string; items: [string, number][]; value: string | null; onChange: (v: string | null) => void }) {
   return (
-    <SafeAreaView style={styles.screen}>
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-        <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
-          <View style={[styles.row, { justifyContent: 'space-between', marginBottom: 16 }]}>
-            <Text style={styles.h1}>Edit word</Text>
-            <Btn title="Cancel" variant="outline" onPress={onClose} style={{ paddingVertical: 8 }} />
-          </View>
-          <Field label="Word or phrase" value={term} onChangeText={setTerm} autoCapitalize="none" />
-          <Field label="Meaning" value={meaning} onChangeText={setMeaning} multiline />
-          <Field label="Example sentence" value={example} onChangeText={setExample} multiline />
-          <Text style={[styles.sub, { marginBottom: 16, fontSize: 13 }]}>
-            Status: {statusOf(word)} · next review {dueLabel(word)} · forgotten {word.lapses}×
-          </Text>
-          <Btn title="Save" onPress={save} disabled={!term.trim()} style={{ marginBottom: 10 }} />
-          <View style={[styles.row, { gap: 10 }]}>
-            <Btn title="Reset progress" variant="soft" onPress={reset} style={{ flex: 1 }} />
-            <Btn title="Delete" variant="danger" onPress={remove} style={{ flex: 1 }} />
-          </View>
-        </ScrollView>
-      </KeyboardAvoidingView>
-    </SafeAreaView>
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginBottom: 10, flexGrow: 0 }}>
+      <Chip label={`Any ${label.toLowerCase()}`} active={!value} onPress={() => onChange(null)} />
+      {items.map(([v, n]) => (
+        <Chip key={v} label={`${v} · ${n}`} active={value === v} onPress={() => onChange(value === v ? null : v)} />
+      ))}
+    </ScrollView>
   );
 }
 
@@ -73,6 +44,11 @@ export default function Words() {
   const [filter, setFilter] = useState<Filter>('all');
   const [deck, setDeck] = useState<string | null>(null);
   const decks = useMemo(() => deckCounts(data.words), [data.words]);
+  const [topic, setTopic] = useState<string | null>(null);
+  const [particle, setParticle] = useState<string | null>(null);
+  const phrasal = deck === 'Phrasal verbs';
+  const topics = useMemo(() => countBy(data.words, 'category'), [data.words]);
+  const particles = useMemo(() => countBy(data.words, 'particle'), [data.words]);
   const [editing, setEditing] = useState<Word | null>(null);
 
   const [now] = useNow();
@@ -81,12 +57,14 @@ export default function Words() {
     return data.words
       .filter((w) => {
         if (deck && w.deck !== deck) return false;
+        if (phrasal && topic && w.category !== topic) return false;
+        if (phrasal && particle && w.particle !== particle) return false;
         if (filter === 'due' && !isDue(w, now)) return false;
         if (filter !== 'all' && filter !== 'due' && statusOf(w) !== filter) return false;
         return !q || w.term.toLowerCase().includes(q) || w.meaning.toLowerCase().includes(q);
       })
       .sort((a, b) => b.createdAt - a.createdAt);
-  }, [data.words, query, filter, deck, now]);
+  }, [data.words, query, filter, deck, phrasal, topic, particle, now]);
 
   return (
     <SafeAreaView style={styles.screen} edges={['top']}>
@@ -120,6 +98,12 @@ export default function Words() {
             <Chip key={d} label={`${d} · ${n}`} active={deck === d} onPress={() => setDeck(deck === d ? null : d)} />
           ))}
         </ScrollView>
+        {phrasal && (
+          <>
+            <ChipRow label="Topic" items={topics} value={topic} onChange={setTopic} />
+            <ChipRow label="Particle" items={particles} value={particle} onChange={setParticle} />
+          </>
+        )}
         <Text style={[styles.sub, { fontSize: 12, marginBottom: 8 }]}>
           {list.length} {list.length === 1 ? 'word' : 'words'}
         </Text>
@@ -147,12 +131,13 @@ export default function Words() {
               <View style={styles.row}>
                 <View style={{ flex: 1 }}>
                   <Text style={{ fontSize: 17, fontWeight: '700', color: C.text }}>{item.term}</Text>
+                  {item.pron ? <Text style={{ fontSize: 13, color: C.faint, marginTop: 1 }}>{item.pron}</Text> : null}
                   <Text style={[styles.sub, { marginTop: 2 }]} numberOfLines={2}>
                     {item.meaning || 'No meaning yet — tap to add'}
                   </Text>
                 </View>
                 <Pressable
-                  onPress={() => Speech.speak(item.term, { language: 'en-US', rate: 0.9 })}
+                  onPress={() => speak(item.term)}
                   hitSlop={10}
                   style={{ paddingLeft: 12 }}
                   accessibilityLabel={`Pronounce ${item.term}`}
@@ -163,7 +148,8 @@ export default function Words() {
               <View style={[styles.row, { marginTop: 8, gap: 8 }]}>
                 <Pill label={status} color={STATUS_COLOR[status]} />
                 <Text style={{ fontSize: 12, color: C.faint, flexShrink: 1 }} numberOfLines={1}>
-                  {item.deck} · {dueLabel(item, now)}
+                  {item.category || item.deck} · {dueLabel(item, now)}
+                  {item.reviews > 0 ? ` · ${item.reviews}× reviewed` : ''}
                 </Text>
               </View>
             </Pressable>
@@ -172,7 +158,7 @@ export default function Words() {
       />
 
       <Modal visible={editing !== null} animationType="slide" presentationStyle="pageSheet" onRequestClose={() => setEditing(null)}>
-        {editing && <WordEditor key={editing.id} word={editing} onClose={() => setEditing(null)} />}
+        {editing && <WordDetail key={editing.id} id={editing.id} onClose={() => setEditing(null)} />}
       </Modal>
     </SafeAreaView>
   );

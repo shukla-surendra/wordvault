@@ -1,0 +1,107 @@
+# Extra example sentences for words the notes don't cover. Format: term | sentence | sentence
+Get someone through | Her friends got her through a really hard year. | Coffee is the only thing getting me through this week. | That checklist got me through my first production release.
+Take it in | I needed a moment to take it all in. | He read the email twice, trying to take it in. | Just stand here and take in the view.
+Lame | That's a lame excuse for missing the deadline. | The ending of the movie was pretty lame. | I know it sounds lame, but I just forgot.
+One way or another | We'll fix this one way or another. | One way or another, the report has to go out today. | Don't worry, I'll get there one way or another.
+Get one's feet wet | I joined as a volunteer to get my feet wet in event planning.
+Call out | I want to call out one risk before we move on.
+Watch out | Watch out for the wet floor. | You should watch out for hidden costs. | Watch out, there's a car coming!
+Ensure | Please ensure the door is locked before you leave. | We added tests to ensure nothing breaks. | How can we ensure everyone gets the update?
+Rudimentary | I only have a rudimentary knowledge of French. | The first version had a rudimentary search feature. | Their tools were rudimentary but effective.
+Lag behind | Our documentation tends to lag behind the code. | He started to lag behind the rest of the group. | Sales are lagging behind last year's numbers.
+Surface (verb) | The problem only surfaced after the release. | Some old concerns surfaced during the meeting. | New details are likely to surface this week.
+Out of the way | Let's get the boring tasks out of the way first. | Now that the exam is out of the way, I can relax. | They live in a village that is a bit out of the way.
+Make out | I couldn't make out what he was saying. | Can you make out the sign from here? | It was so dark I could barely make out the path.
+Take upon oneself | She took it upon herself to organise the files. | He took it upon himself to train the new joiner. | I took it upon myself to follow up with the client.
+Lift and shift | Lift and shift is quick, but it rarely saves money on its own.
+Predominantly | The team is predominantly made up of engineers.
+Get through | I have a lot of emails to get through this morning.
+Crunched | We're a bit crunched for time this sprint. | I'd love to help, but I'm crunched until Friday. | The team got crunched by two deadlines in one week.
+Spread too thin | I'm spread too thin to take on another project. | With three clients at once, we were spread too thin. | Don't spread yourself too thin.
+Best way forward | What do you think is the best way forward? | The best way forward is to run a small pilot. | Let's agree on the best way forward before Friday.
+Substantiated | None of those claims have been substantiated. | We need a substantiated estimate, not a guess. | The complaint was substantiated by the logs.
+Impediments | Are there any impediments blocking your work? | Slow approvals are one of our biggest impediments. | We cleared the impediments before the sprint started.
+Sponge up | Children sponge up new words very quickly. | I tried to sponge up as much as I could from my mentor.
+Cave in | The roof caved in after the heavy snow. | He finally caved in and agreed to their terms.
+reflect on” and “reflect upon | I took some time to reflect on the feedback. | The report asks us to reflect upon our mistakes.
+Cut down on | I'm trying to cut down on sugar. | We need to cut down on unnecessary meetings.
+call upon | I may call upon you to explain the design. | The chair called upon the members to vote.
+Far from over | The work is far from over. | This debate is far from over.
+Lay off | The company had to lay off fifty people. | Lay off him, he's doing his best.
+Dive into | Let's dive into the details. | She dived into the new project with real energy.
+Goof around | Stop goofing around and finish your homework. | We were just goofing around after work.
+tumble down | The old wall tumbled down in the storm. | The boxes came tumbling down from the shelf.
+Blend them together | Add the fruit and milk, then blend them together. | Take both ideas and blend them together.
+Go through the motions | He's just going through the motions at work these days. | Don't just go through the motions; really practise.
+Go Over | Let's go over the plan once more. | Can you go over my draft before I send it?
+Sound like a broken record | I know I sound like a broken record, but please save your work. | He sounds like a broken record about the budget.
+Drifted off | I drifted off halfway through the film. | She drifted off while reading in bed.
+Put out | Firefighters put out the blaze within an hour. | The company put out a statement yesterday.
+head over | Let's head over to the cafeteria. | I'll head over to your desk in five minutes.
+Walk around | We walked around the old market all afternoon. | I like to walk around while I think.
+Have a leg up | Knowing the codebase gives her a leg up. | Bilingual candidates have a leg up in this role.
+Lay Down | Lay down your pen when you finish. | The policy lays down clear rules for everyone.
+Surprised | I was surprised by how quickly they replied. | Don't be surprised if the plan changes.
+Really coming along | Your English is really coming along. | The new dashboard is really coming along.
+Hangs off | Everything hangs off that one database. | A small key chain hangs off his bag.
+Goof up | I goofed up and sent the wrong file. | Everyone goofs up once in a while.
+Stand out | Her presentation really stood out. | Use an example to make your point stand out.
+Caught off guard | His question caught me off guard. | We were caught off guard by the sudden traffic spike.
+Think through | Let's think through the risks before we commit. | I need more time to think it through.
+I'm over him | It took a year, but I'm finally over him. | She says she's over him now.
+Mugging up | I was mugging up for the exam all night. | Mugging up answers won't help you understand them.
+Self fulfilling prophecy | Expecting to fail can become a self-fulfilling prophecy. | Panic buying created a self-fulfilling prophecy of shortages.
+Jigsaw puzzle | We spent the evening doing a jigsaw puzzle. | Debugging this was like solving a jigsaw puzzle.
+SKIMMED (THROUGH) | I only skimmed through the report. | She skimmed through the notes before the call.
+pipe dream | Retiring at thirty is a pipe dream for most people. | What seemed like a pipe dream is now our product.
+Turn Upside Down | I turned the room upside down looking for my keys. | The news turned our plans upside down.
+Hold back | I had to hold back my laughter. | Don't hold back if you have a concern.
+Taken aback | I was taken aback by his blunt reply. | She looked taken aback for a moment.
+I’m over it | We argued yesterday, but I'm over it now. | Honestly, I'm over it. Let's move on.
+Ratchet up | The client ratcheted up the pressure. | They ratcheted up security after the incident.
+Sum up | To sum up, we need more time and one more engineer. | Can you sum up the meeting in two lines?
+Over the finish line | One last push will get this over the finish line. | She helped us get the release over the finish line.
+chickens come home to roost | We skipped testing for months, and now the chickens have come home to roost.
+Crashing a wedding | They were caught crashing a wedding just for the food. | Crashing a wedding sounds fun until someone asks your name.
+Burning the candle at both ends | She's been burning the candle at both ends to finish on time. | You can't keep burning the candle at both ends.
+Bury | Don't bury the main point at the end of your email. | The dog likes to bury bones in the garden.
+dodgy | That website looks a bit dodgy. | We had a dodgy connection during the call.
+Strategize | Let's meet tomorrow to strategize. | We need to strategize before the client review.
+Hell-bent | He is hell-bent on finishing it tonight. | She seemed hell-bent on proving them wrong.
+In a funk | I've been in a funk all week. | A long walk helps when I'm in a funk.
+Brainchild | The app was her brainchild. | This process is the brainchild of our lead.
+cut corner | We can't cut corners on security. | They cut corners to save money and paid for it later.
+Finger crossed | Fingers crossed the build passes this time. | I have an interview tomorrow, fingers crossed.
+Sneak Peek | Here's a sneak peek of the new design. | They gave us a sneak peek before the launch.
+state of the art | The lab has state-of-the-art equipment. | Their monitoring system is state of the art.
+Deserve an asterisk | That record deserves an asterisk, since the rules were different. | Our success deserves an asterisk: we had extra help.
+Unfold | Let's see how events unfold. | The story began to unfold slowly.
+Muddled | His explanation left me muddled. | The requirements are a bit muddled.
+Fly under the radar | Small bugs often fly under the radar. | He prefers to fly under the radar at work.
+Drawing a parallel | She drew a parallel between cooking and coding. | Drawing a parallel with daily life makes ideas easier to grasp.
+Out of no where | The question came out of nowhere. | A car appeared out of nowhere.
+Tepid | The idea got a tepid response. | My tea has gone tepid.
+Trouble | Sorry to trouble you, but could you check this? | I'm having trouble logging in.
+nuances | It takes time to learn the nuances of a language. | The summary misses some important nuances.
+put me on edge | The long silence put me on edge. | Surprise meetings put me on edge.
+The final nail in the coffin | Losing that client was the final nail in the coffin. | The price hike was the final nail in the coffin for the old plan.
+Abysmal | The network speed was abysmal. | Attendance has been abysmal this month.
+Hysterical | The joke was absolutely hysterical. | There's no need to get hysterical about it.
+Squinted | He squinted at the tiny text on the screen. | She squinted against the bright sun.
+You just hit the tip of the iceberg | You've just hit the tip of the iceberg; there's much more to fix.
+conceptualize | It helps to conceptualize the system as a pipeline. | I find it hard to conceptualize such large numbers.
+Insinuated | She insinuated that I had made the mistake. | Are you insinuating that we hid something?
+Let that sink in | We doubled our users in a week. Let that sink in. | Give them a moment to let that sink in.
+Gap | There's a gap between the plan and reality. | This course helped me close the gap in my knowledge.
+Seemingly | A seemingly small change broke the build. | He solved it with seemingly no effort.
+nowhere to be seen | The manual was nowhere to be seen. | When the work started, he was nowhere to be seen.
+you're preaching to the converted | I agree that testing matters; you're preaching to the converted.
+Sophisticated | They use a sophisticated fraud detection system. | She has sophisticated taste in music.
+Apparently | Apparently, the meeting has been moved. | He's apparently very good at chess.
+spurn | She spurned their offer. | It's unwise to spurn honest advice.
+Get | I don't get the joke. | Can you get me a copy of that?
+Scold | My mother used to scold me for coming home late. | Don't scold him; it was an accident.
+Chipping away / Chip away | We're chipping away at the backlog. | Constant delays chipped away at their trust.
+Overlook | It's easy to overlook small details. | I'll overlook it this once.
+Cusp of change | The industry is on the cusp of change.
+breakthrough | The team finally made a breakthrough. | This could be a major breakthrough in treatment.

@@ -1,11 +1,13 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import * as Speech from 'expo-speech';
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Senses } from '@/components/Senses';
+import { Sentences } from '@/components/Sentences';
 import { Btn, C, Card, styles } from '@/components/ui';
 import { buildQueue, formatInterval, isDue, isNew, newAllowance, newPool, nextState, randomSample } from '@/lib/srs';
+import { speak } from '@/lib/speak';
 import { useStore } from '@/lib/store';
 import { useNow } from '@/lib/useNow';
 import type { Grade, Word } from '@/lib/types';
@@ -19,21 +21,18 @@ const GRADES: { grade: Grade; label: string; color: string }[] = [
   { grade: 3, label: 'Easy', color: C.easy },
 ];
 
-const speak = (text: string) => {
-  Speech.stop();
-  Speech.speak(text, { language: 'en-US', rate: 0.9 });
-};
-
 function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; revealed: boolean; meaningFirst: boolean; onReveal: () => void }) {
-  const front = meaningFirst ? word.meaning || '(no meaning yet)' : word.term;
+  const front = meaningFirst ? word.senses[0]?.meaning || word.meaning || '(no meaning yet)' : word.term;
   const back = meaningFirst ? word.term : word.meaning;
   const showTermSpeaker = !meaningFirst || revealed;
   return (
-    <Pressable onPress={onReveal} style={{ flex: 1 }}>
-      <Card style={{ flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24, minHeight: 320 }}>
+    <ScrollView style={{ flex: 1 }} contentContainerStyle={{ flexGrow: 1 }}>
+    <Pressable onPress={onReveal} style={{ flexGrow: 1 }}>
+      <Card style={{ flexGrow: 1, justifyContent: 'center', alignItems: 'center', padding: 20, paddingTop: 44, minHeight: 320 }}>
         <Text style={{ position: 'absolute', top: 14, left: 16, color: C.faint, fontWeight: '700', fontSize: 12 }}>
           {isNew(word) ? <Text style={{ color: C.new }}>NEW · </Text> : null}
           {word.deck.toUpperCase()}
+          {word.reviews > 0 ? ` · ${word.reviews}× REVIEWED` : ''}
         </Text>
         {showTermSpeaker && (
           <Pressable onPress={() => speak(word.term)} hitSlop={12} style={{ position: 'absolute', top: 12, right: 14 }} accessibilityLabel="Pronounce">
@@ -41,26 +40,43 @@ function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; rev
           </Pressable>
         )}
         <Text style={{ fontSize: meaningFirst ? 22 : 32, fontWeight: '800', color: C.text, textAlign: 'center' }}>{front}</Text>
+        {showTermSpeaker && !meaningFirst && word.pron ? (
+          <Text style={{ fontSize: 16, color: C.sub, marginTop: 8, textAlign: 'center' }}>{word.pron}</Text>
+        ) : null}
         {revealed ? (
           <View style={{ marginTop: 22, alignItems: 'center', width: '100%' }}>
             <View style={{ height: 1, backgroundColor: C.border, width: '60%', marginBottom: 22 }} />
-            <Text style={{ fontSize: meaningFirst ? 30 : 20, fontWeight: meaningFirst ? '800' : '500', color: C.text, textAlign: 'center' }}>
-              {back || <Text style={{ color: C.faint, fontStyle: 'italic' }}>No meaning added yet — edit it in Words.</Text>}
-            </Text>
-            {word.example ? (
-              <Text style={{ fontSize: 16, color: C.sub, fontStyle: 'italic', textAlign: 'center', marginTop: 14 }}>“{word.example}”</Text>
-            ) : null}
+            {word.senses.length > 0 ? (
+              <>
+                {meaningFirst && <Text style={{ fontSize: 30, fontWeight: '800', color: C.text, textAlign: 'center' }}>{word.term}</Text>}
+                {meaningFirst && word.pron ? <Text style={{ fontSize: 16, color: C.sub, marginTop: 8, marginBottom: 14 }}>{word.pron}</Text> : null}
+                <Senses senses={word.senses} usage={word.usage} />
+              </>
+            ) : (
+              <>
+                <Text style={{ fontSize: meaningFirst ? 30 : 20, fontWeight: meaningFirst ? '800' : '500', color: C.text, textAlign: 'center' }}>
+                  {back || <Text style={{ color: C.faint, fontStyle: 'italic' }}>No meaning added yet — edit it in Words.</Text>}
+                </Text>
+                {meaningFirst && word.pron ? <Text style={{ fontSize: 16, color: C.sub, marginTop: 8 }}>{word.pron}</Text> : null}
+                {word.example ? (
+                  <View style={{ marginTop: 18, width: '100%' }}>
+                    <Sentences text={word.example} />
+                  </View>
+                ) : null}
+              </>
+            )}
           </View>
         ) : (
           <Text style={{ color: C.faint, marginTop: 28 }}>Think of the {meaningFirst ? 'word' : 'meaning'}, then tap to check</Text>
         )}
       </Card>
     </Pressable>
+    </ScrollView>
   );
 }
 
 export default function Review() {
-  const { data, gradeWord } = useStore();
+  const { data, gradeWord, countPractice } = useStore();
   const { words, settings } = data;
   const [session, setSession] = useState<Session | null>(null);
   const [revealed, setRevealed] = useState(false);
@@ -84,6 +100,7 @@ export default function Review() {
   const answer = (grade: Grade) => {
     if (!session || !current) return;
     if (session.mode === 'study') gradeWord(current.id, grade);
+    else countPractice(current.id);
     setRevealed(false);
     setSession((s) => {
       if (!s) return s;

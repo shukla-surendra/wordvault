@@ -1,0 +1,192 @@
+## Get someone through
+use: Very common when talking about hard times. Pattern: get + person + through + the difficult thing.
+= Help survive a hard time: to support someone until a difficult period is over
+- My family got me through a very tough year.
+- Music got her through the long nights in hospital.
+= Help manage a task: to guide someone until they finish or pass something
+- These notes will get you through the exam.
+- A senior engineer got me through my first on-call week.
+
+## Take it in
+use: Say it when something is big, surprising or full of detail. "Take it all in" means notice everything.
+= Understand information: to absorb and process what you hear or read
+- That's a lot of news. Give me a minute to take it in.
+- I explained the design, but I don't think he took it in.
+= Enjoy a sight or moment: to stop and really notice what is around you
+- We sat on the hill and took it all in.
+- Don't just take photos; take it in.
+= Make clothing tighter: to make a dress or trousers smaller
+- The jacket is loose, so I'll ask the tailor to take it in.
+
+## Lame
+use: Informal. Use it about excuses, jokes and ideas. Avoid using it about people: it can offend.
+= Weak or unconvincing: an excuse or argument that is not believable
+- "The dog ate my homework" is a lame excuse.
+- He gave some lame reason for missing the meeting.
+= Boring or unimpressive: slang for something disappointing
+- The party was so lame that we left early.
+- That joke was pretty lame.
+= Unable to walk well: the older, literal meaning, now mostly used for animals
+- The horse went lame after the race.
+
+## One way or another
+use: Shows determination, or says something will happen even if you don't know how.
+= By whatever means: you will make it happen somehow
+- We'll ship this on Friday, one way or another.
+- One way or another, I'm going to learn English well.
+= In some form: true in some way, even if not the same way
+- Everyone is affected one way or another.
+- One way or another, the truth will come out.
+
+## Get one's feet wet
+use: Friendly, informal. Good for new jobs, hobbies and tools. Change "one's" to my, your, his, her, their.
+= Start something new gently: to try a little before fully committing
+- I took a small task first to get my feet wet.
+- Join a short course to get your feet wet with coding.
+
+## Call out
+use: In meetings, "I want to call out..." means "I want to point out...". "Call someone out" is stronger and means challenge them.
+= Point something out: to draw attention to an important point or risk
+- I want to call out one risk before we start.
+- She called out the delay in her weekly update.
+= Criticise openly: to challenge someone's bad behaviour or mistake
+- He called me out for interrupting people.
+- Don't be afraid to call out unfair treatment.
+= Shout: to say something loudly
+- Call out my name when you arrive.
+- Someone called out for help.
+
+## Watch out
+use: A quick warning in speech. Add "for" to name the danger.
+= Warning: be careful right now
+- Watch out! There's a car coming.
+- Watch out, the floor is wet.
+= Stay alert for something: keep checking for a possible problem
+- Watch out for hidden charges on the bill.
+- Watch out for that error when you restart the service.
+
+## Ensure
+use: More formal than "make sure". Common in emails and documents; in casual speech say "make sure".
+= Make certain: to guarantee that something happens
+- Please ensure the door is locked when you leave.
+- We added tests to ensure nothing breaks.
+
+## Rudimentary
+use: Formal word for "very basic". Use it for knowledge, tools and first versions.
+= Very basic knowledge or skill: only the first level
+- I have a rudimentary knowledge of Spanish.
+- With only rudimentary training, he managed well.
+= Simple or not fully developed: an early, rough form
+- The first version had a rudimentary search.
+- They built a rudimentary shelter from branches.
+
+## Lag behind
+use: Use for progress, speed or numbers that are slower than others or than the plan.
+= Move more slowly: to be physically behind a group
+- The little boy lagged behind his parents.
+- Keep up; don't lag behind.
+= Progress more slowly: to be less advanced than others or than expected
+- Our documentation lags behind the code.
+- Sales are lagging behind last year's.
+
+## Surface (verb)
+use: Use when a problem, fact or feeling becomes visible after being hidden.
+= Become known: to appear or be discovered
+- The bug only surfaced after the release.
+- New details surfaced during the meeting.
+= Bring something to attention: to raise an issue so others see it
+- Please surface any blockers early.
+- The dashboard surfaces the most important errors.
+= Come up from water: to rise to the top
+- The diver surfaced after two minutes.
+
+## Out of the way
+use: "Get something out of the way" means finish it first so it stops worrying you.
+= Finished: a task is done
+- Let's get the boring work out of the way first.
+- With the exams out of the way, I can relax.
+= Far from main places: remote
+- We found a small café that's a bit out of the way.
+= Not blocking: moved so it doesn't get in the way
+- Move your bag out of the way, please.
+
+## Make out
+use: Mostly "can't make out" when something is hard to see, hear or understand.
+= See or hear with difficulty: to just manage to perceive something
+- I couldn't make out what he said.
+- Can you make out the sign from here?
+= Understand someone: to work out what a person or thing is like
+- I can't make him out at all.
+= Claim something: to say something is true when it may not be
+- He made out that he was busy.
+- It's not as hard as people make out.
+
+## Take upon oneself
+use: Usually "took it upon myself to...". It means nobody asked. It can be praise or a mild complaint.
+= Accept a task without being asked: to decide on your own to do it
+- She took it upon herself to organise the files.
+- I took it upon myself to update the guide.
+= Do something that was not your place: used as a complaint
+- He took it upon himself to cancel our booking.
+
+## Lift and shift
+use: Tech and business jargon, mostly about moving to the cloud. Works as a noun or a verb.
+= Move without redesign: to move a system as it is to a new place
+- We did a lift and shift first and improved it later.
+- You can't just lift and shift this old application.
+
+## Predominantly
+use: Formal word for "mostly". In daily speech, "mainly" or "mostly" sounds more natural.
+= Mostly: for the largest part
+- The team is predominantly made up of engineers.
+- The area is predominantly residential.
+
+## Get through
+use: One of the most useful phrasal verbs. The meaning depends on what comes after "through".
+= Finish work: to complete an amount of something
+- I have a lot of emails to get through today.
+- We got through the whole agenda.
+= Survive a hard time: to manage until it ends
+- I don't know how I got through that week.
+- With your help, we'll get through this.
+= Reach by phone: to connect a call
+- I tried calling but couldn't get through.
+= Make someone understand: use "get through to"
+- I can't get through to him; he won't listen.
+
+## Crunched
+use: Informal office English. "Crunched for time" is the most common form. "Crunch numbers" means calculate.
+= Under pressure: short of time or resources
+- We're really crunched for time this week.
+- The team is crunched until the release.
+= Calculated or processed: from "crunch numbers"
+- I crunched the numbers and we can afford it.
+= Crushed noisily: broken with a sharp sound
+- Dry leaves crunched under our feet.
+
+## Spread too thin
+use: Say "I'm spread too thin" to politely explain why you can't take on more.
+= Doing too much at once: your time and energy are divided over too many things
+- I can't take another project; I'm spread too thin.
+- Don't spread yourself too thin.
+- With three clients, the team was spread too thin.
+
+## Best way forward
+use: A polished phrase for meetings when asking for or suggesting a plan.
+= The most suitable next step: what we should do from here
+- What do you think is the best way forward?
+- The best way forward is to run a small test first.
+
+## Substantiated
+use: Formal. Common about claims, complaints and research. The opposite is "unsubstantiated".
+= Proven with evidence: supported by facts
+- None of those claims have been substantiated.
+- The complaint was substantiated by the logs.
+
+## Impediments
+use: Formal word for "blockers". Common in agile team meetings.
+= Obstacles: things that slow or stop progress
+- Are there any impediments to your work?
+- Slow approvals are our biggest impediment.
+= Speech difficulty: in the phrase "speech impediment"
+- He overcame a speech impediment as a child.

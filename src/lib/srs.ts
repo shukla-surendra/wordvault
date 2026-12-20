@@ -59,7 +59,7 @@ export function nextState(w: SrsState, grade: Grade): SrsState {
 export function applyGrade(w: Word, grade: Grade, now = Date.now()): Word {
   const s = nextState(w, grade);
   const due = s.interval === 0 ? now : addDays(now, s.interval);
-  return { ...w, ...s, due, lastReviewed: now };
+  return { ...w, ...s, due, lastReviewed: now, reviews: w.reviews + 1 };
 }
 
 export function formatInterval(days: number): string {

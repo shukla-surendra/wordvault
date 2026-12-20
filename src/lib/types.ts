@@ -1,8 +1,15 @@
+export type Sense = { label: string; meaning: string; examples: string[] };
+
 export type Word = {
   id: string;
   term: string;
   meaning: string;
-  example: string;
+  example: string; // example sentences, one per line
+  pron: string; // e.g. "uh-BAN-duhn"; '' if unknown
+  category: string; // topic, phrasal verbs only
+  particle: string; // "up", "off"…, phrasal verbs only
+  senses: Sense[]; // detailed meanings, for enriched words only
+  usage: string; // when and how to say it
   deck: string; // e.g. "Vocabulary", "Idioms", "My list"
   createdAt: number; // also decides the order new words are introduced
   // Spaced-repetition state
@@ -11,6 +18,7 @@ export type Word = {
   ease: number; // growth factor for the interval
   reps: number; // successful reviews in a row
   lapses: number; // times forgotten
+  reviews: number; // times you went through this card (reviews + practice)
   lastReviewed: number | null; // null = never studied ("new")
 };
 
@@ -38,8 +46,8 @@ export type AppData = {
   stats: Stats;
 };
 
-/** [interval, ease, reps, lapses, due, lastReviewed] */
-export type Progress = [number, number, number, number, number, number];
+/** [interval, ease, reps, lapses, due, lastReviewed, reviews] (reviews missing in older saves) */
+export type Progress = [number, number, number, number, number, number, number?];
 
 /**
  * What is saved on the phone (and exported as a backup). Built-in words are not stored,

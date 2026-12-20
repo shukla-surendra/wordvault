@@ -18,12 +18,18 @@ import re
 import sys
 from pathlib import Path
 
+from pronounce import pronounce
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_NOTES = Path.home() / 'projects/2026/platform-lab/eng-skills'
 MY_WORDS = ROOT / 'word-sources/my-words.txt'
+SENTENCES = ROOT / 'word-sources/sentences.txt'
+CATEGORIES = ROOT / 'word-sources/phrasal-categories.txt'
+ENRICHED = ROOT / 'word-sources/enriched'
 OUT = ROOT / 'src/data/words.json'
 
-MAX_MEANING = 260
+MAX_MEANING = 600
+MAX_EXAMPLES = 3
 MAX_EXAMPLE = 200
 MAX_TERM = 60  # headings longer than this are section titles
 MAX_PHRASE = 260  # table rows can hold whole sentences worth learning
@@ -134,8 +140,9 @@ def strip_lead_in(term: str, meaning: str) -> str:
 
 # ---------------------------------------------------------- heading entries
 def meaning_from_body(term: str, lines: list[str]) -> tuple[str, str, str]:
-    """Returns (meaning, example, hindi)."""
-    meaning, example, hindi, intro = '', '', '', ''
+    """Returns (meaning, example sentences, hindi)."""
+    meaning, hindi, intro = '', '', ''
+    examples: list[str] = []
     bullets: list[str] = []
     want_meaning_next = False
     for raw in lines:
@@ -174,8 +181,8 @@ def meaning_from_body(term: str, lines: list[str]) -> tuple[str, str, str]:
             continue
         m = re.match(r'^(?:example|e\.g\.|usage)s?\s*[:\-–]\s*(.*)$', line, re.I)
         if m:
-            if not example and m.group(1):
-                example = m.group(1)
+            if m.group(1):
+                examples.append(m.group(1))
             continue
         if want_meaning_next and not meaning:
             meaning = line
@@ -191,8 +198,7 @@ def meaning_from_body(term: str, lines: list[str]) -> tuple[str, str, str]:
                 intro = intro or line.rstrip(': ')
             continue
         if is_quote:
-            if not example:
-                example = line
+            examples.append(line)
             continue
         if line.endswith(':'):
             intro = intro or line.rstrip(': ')
@@ -215,7 +221,12 @@ def meaning_from_body(term: str, lines: list[str]) -> tuple[str, str, str]:
     )
     if meaning and meaning[0].islower():
         meaning = meaning[0].upper() + meaning[1:]
-    return meaning, example, hindi
+    # Any quoted full sentence in the entry counts, including numbered and arrowed lists.
+    for raw in lines:
+        line = clean(raw).strip()
+        if re.match(r'^["“].{14,}[.?!]["”]?$', line) and not EXPLAINS.search(line):
+            examples.append(line)
+    return meaning, examples, hindi
 
 
 def parse_heading_file(text: str, level: int, deck: str, rel: str) -> list[dict]:
@@ -229,10 +240,16 @@ def parse_heading_file(text: str, level: int, deck: str, rel: str) -> list[dict]
         term = tidy_term(cur)
         if bad_term(term, heading=True):
             return
-        meaning, example, hindi = meaning_from_body(term, body)
+        meaning, examples, hindi = meaning_from_body(term, body)
+        pron = ''
+        for line in body:
+            m = re.match(r'^\s*\*?pronunciation\s*:\*?\s*(.+)$', line, re.I)
+            if m:
+                pron = clean(m.group(1)).strip('/ ')
+                break
         has_note = any('no definition' in l for l in body)
         is_phrase = term[-1:] in '.?!…'  # e.g. "What do you suggest?" listed without text
-        if not meaning and not example and not has_note and not is_phrase:
+        if not meaning and not examples and not has_note and not is_phrase:
             return  # a section heading, not a word
         if hindi and hindi not in meaning:
             meaning = f'{meaning} ({hindi})'
@@ -240,7 +257,8 @@ def parse_heading_file(text: str, level: int, deck: str, rel: str) -> list[dict]
             {
                 'term': term,
                 'meaning': shorten(meaning, MAX_MEANING),
-                'example': shorten(strip_quotes(example), MAX_EXAMPLE),
+                'examples': [shorten(strip_quotes(e), MAX_EXAMPLE) for e in examples],
+                'pron': pron,
                 'deck': deck,
                 'src': rel,
             }
@@ -307,7 +325,7 @@ def parse_tables(text: str, deck: str, rel: str) -> list[dict]:
                                 {
                                     'term': term,
                                     'meaning': shorten(meaning[:1].upper() + meaning[1:], MAX_MEANING),
-                                    'example': shorten(strip_quotes(example), MAX_EXAMPLE),
+                                    'examples': [shorten(strip_quotes(example), MAX_EXAMPLE)],
                                     'deck': deck,
                                     'src': rel,
                                 }
@@ -329,11 +347,11 @@ def parse_my_words(path: Path) -> list[dict]:
             continue
         m = re.match(r'^(.+?)\s*(?::|=|\t|\s[-–—]\s)\s*(.+)$', line)
         if not m:
-            out.append({'term': line, 'meaning': '', 'example': '', 'deck': 'My list', 'src': path.name})
+            out.append({'term': line, 'meaning': '', 'examples': [], 'deck': 'My list', 'src': path.name})
             continue
         term, rest = m.group(1).strip(), m.group(2).strip()
         meaning, _, example = rest.partition(' | ')
-        out.append({'term': term, 'meaning': meaning.strip(), 'example': example.strip(), 'deck': 'My list', 'src': path.name})
+        out.append({'term': term, 'meaning': meaning.strip(), 'examples': [e.strip() for e in example.split(' | ') if e.strip()], 'deck': 'My list', 'src': path.name})
     return out
 
 
@@ -352,6 +370,105 @@ def keep(w: dict) -> bool:
     # Words without a meaning are kept (the app lets you add it); junk meanings are not.
     m = w['meaning']
     return not m or (len(m) >= 4 and not m.endswith(':'))
+
+
+def load_extra_sentences() -> dict[str, list[str]]:
+    """word-sources/sentences.txt: "term | sentence | sentence" for words the notes don't cover."""
+    out: dict[str, list[str]] = {}
+    if SENTENCES.exists():
+        for line in SENTENCES.read_text(encoding='utf-8').splitlines():
+            if line.strip() and not line.startswith('#'):
+                term, *sentences = [p.strip() for p in line.split(' | ')]
+                out.setdefault(norm(term), []).extend(sentences)
+    return out
+
+
+PARTICLES = {'up', 'out', 'off', 'on', 'in', 'down', 'over', 'back', 'away', 'through', 'around', 'into', 'for', 'with', 'about', 'ahead'}
+
+
+def particle_of(term: str) -> str:
+    """The particle of a phrasal verb ("call off" -> "off"), '' if it doesn't look like one."""
+    words = re.findall(r"[a-z']+", term.lower().replace('’', "'"))
+    if not 2 <= len(words) <= 4 or words[0] in {'a', 'an', 'the', 'be', 'have', 'i', "i'm", 'it', 'on', 'in', 'all', 'out', 'off'}:
+        return ''
+    return words[1] if words[1] in PARTICLES else ''
+
+
+def load_enriched() -> dict[str, dict]:
+    """Hand-written rich entries, which replace the notes' meaning and sentences:
+
+        ## Call out
+        use: When and how people use it in daily speech.
+        = Meaning label: the explanation
+        - An example sentence.
+        = Another meaning: …
+        - …
+    """
+    out: dict[str, dict] = {}
+    for path in sorted(ENRICHED.glob('*.txt')):
+        entry = None
+        for raw in path.read_text(encoding='utf-8').splitlines():
+            line = raw.strip()
+            if line.startswith('## '):
+                entry = out[norm(line[3:])] = {'term': line[3:].strip(), 'usage': '', 'senses': []}
+            elif entry is None or not line:
+                continue
+            elif line.startswith('use:'):
+                entry['usage'] = line[4:].strip()
+            elif line.startswith('= '):
+                label, _, meaning = line[2:].partition(': ')
+                entry['senses'].append({'label': label.strip(), 'meaning': meaning.strip()[:1].upper() + meaning.strip()[1:], 'examples': []})
+            elif line.startswith('- ') and entry['senses']:
+                entry['senses'][-1]['examples'].append(line[2:].strip())
+    return out
+
+
+def apply_enriched(words: list[dict]) -> None:
+    rich = load_enriched()
+    for w in words:
+        w['senses'], w['usage'] = [], ''
+        e = rich.pop(norm(w['term']), None)
+        if e and e['senses']:
+            w['senses'], w['usage'] = e['senses'], e['usage']
+            # Plain-text versions for the word list, search and editing.
+            w['meaning'] = ' • '.join(s['meaning'] for s in e['senses'])
+            w['example'] = '\n'.join(x for s in e['senses'] for x in s['examples'])
+    if rich:
+        print('! enriched entries with no matching word:', ', '.join(e['term'] for e in rich.values()))
+
+
+def add_categories(words: list[dict]) -> None:
+    """Topic for each phrasal-verb entry, from word-sources/phrasal-categories.txt."""
+    topics = {}
+    if CATEGORIES.exists():
+        for line in CATEGORIES.read_text(encoding='utf-8').splitlines():
+            if '\t' in line:
+                term, topic = line.split('\t', 1)
+                topics[norm(term)] = topic.strip()
+    for w in words:
+        if w['deck'] == 'Phrasal verbs':
+            w['category'] = topics.get(norm(w['term']), 'Uncategorised')
+            if w['category'] != 'Idioms & expressions':
+                w['particle'] = particle_of(w['term'])
+
+
+def describe_section(meaning: str) -> str:
+    """Phrase banks use the section title as the "meaning"; say what the phrase is for."""
+    m = re.match(r'^(?:[A-Z]\.\s*)?(.+?)\s+—\s+Connecting Phrases\b.*$', meaning)
+    if m:
+        return f'A linking phrase for {m.group(1).lower()}, to keep your speech flowing.'
+    m = re.match(r'^(.+?)\s+—\s+Alternatives to ["“](.+?)["”]$', meaning)
+    if m:
+        return f'Say this instead of “{m.group(2)}” ({m.group(1).lower().removesuffix(" statements")} tone).'
+    return meaning
+
+
+# Headings in the notes that were picked up as entries, and duplicate spellings.
+NOT_WORDS = {
+    'miscellaneous notes (uncategorized)', 'praising an essay (examiner feedback phrases)', 'small english improvement',
+    'describing a person positively (alternatives to "nice")', 'best strategy on governance', 'opinion/views',
+    'what are you so bouncy about ?',
+}
 
 
 def norm(t: str) -> str:
@@ -377,26 +494,39 @@ def main() -> None:
         print(f'! notes folder not found: {notes} (using my-words.txt only)')
 
     for w in collected:
-        w['example'] = good_example(w['term'], w['example'])
+        w['examples'] = [e for e in (good_example(w['term'], x) for x in w['examples']) if e]
+    for w in collected:
+        m = w['meaning'].lstrip(':;,–— ')
+        w['meaning'] = m[:1].upper() + m[1:]
+        w['meaning'] = describe_section(w['meaning'])
     collected = [w for w in collected if keep(w)]
+    extra = load_extra_sentences()
 
     words: dict[str, dict] = {}
     for w in collected:
         key = norm(w['term'])
-        if key in words:
-            kept = words[key]
-            if not kept['meaning'] and w['meaning']:  # fill gaps from later sources
-                kept['meaning'] = w['meaning']
-            if not kept['example'] and w['example']:
-                kept['example'] = w['example']
-            continue
-        words[key] = w
+        kept = words.setdefault(key, {**w, 'examples': [], 'pron': ''})
+        kept['meaning'] = kept['meaning'] or w['meaning']  # fill gaps from later sources
+        kept['pron'] = kept['pron'] or w.get('pron', '')
+        kept['examples'] += w['examples']
 
-    final = [{k: w[k] for k in ('term', 'meaning', 'example', 'deck')} for w in words.values()]
-    # The app introduces new words in file order: my list first, then a stable mix of every deck.
+    for key, w in words.items():
+        seen_ex: dict[str, str] = {}
+        for e in w['examples'] + extra.get(key, []):
+            seen_ex.setdefault(re.sub(r'\W', '', e.lower()), e)
+        w['example'] = '\n'.join(list(seen_ex.values())[:MAX_EXAMPLES])
+        w['pron'] = w['pron'] or pronounce(w['term'])
+        w['category'] = ''
+
+    final = [{k: w[k] for k in ('term', 'meaning', 'example', 'pron', 'category', 'deck')} | {'particle': ''} for w in words.values()]
+    add_categories(final)
+    final = [w for w in final if norm(w['term']) not in NOT_WORDS]
+    apply_enriched(final)
+    # The app introduces new words in file order: my list, then the enriched entries, then a stable mix.
     mine = [w for w in final if w['deck'] == 'My list']
     rest = [w for w in final if w['deck'] != 'My list']
     random.Random(42).shuffle(rest)
+    rest.sort(key=lambda w: not w['senses'])
     final = mine + rest
     digest = hashlib.sha1(json.dumps(final, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -408,7 +538,10 @@ def main() -> None:
     print(f'{len(final)} unique words ({len(collected) - len(final)} duplicates merged) -> {OUT.relative_to(ROOT)}')
     for deck, n in sorted(counts.items(), key=lambda x: -x[1]):
         print(f'  {deck:<20} {n}')
-    print(f'  without example: {sum(1 for w in final if not w["example"])}')
+    print(f'  enriched entries: {sum(1 for w in final if w["senses"])}')
+    print(f'  without pronunciation: {sum(1 for w in final if not w["pron"])}')
+    n = [len(w['example'].split('\n')) if w['example'] else 0 for w in final]
+    print('  sentences per word 0/1/2/3:', [n.count(i) for i in range(4)])
 
 
 if __name__ == '__main__':

@@ -1,0 +1,903 @@
+# "term<TAB>topic" for the Phrasal verbs deck. Edit freely, then: npm run build-words
+A bit off	Everyday actions
+A Blast from the Past	Idioms & expressions
+A household staple	Idioms & expressions
+Abide by	Everyday actions
+Act on	Work & projects
+Act upon	Work & projects
+Add on	Everyday actions
+After Ego (Alter Ego)	Idioms & expressions
+Against the law	Idioms & expressions
+Agreed upon	Meetings & communication
+Aha moment	Idioms & expressions
+Aim for	Emotions & feelings
+Ain’t gonna fly	Idioms & expressions
+Align with	Thinking, learning & deciding
+All of a sudden	Idioms & expressions
+All Over	Idioms & expressions
+All over the place	Idioms & expressions
+all the way up	Idioms & expressions
+Allow for	Progress, change & results
+Almost Through/ Almost there	Idioms & expressions
+Amp up	Work & projects
+Amusement park	Idioms & expressions
+Anchor on	Everyday actions
+any doubt whatsoever	Idioms & expressions
+Argue against	Meetings & communication
+Argue for	Meetings & communication
+As Far as Someone or Something Is Concerned	Idioms & expressions
+As long as	Idioms & expressions
+Ask around	Meetings & communication
+At the back on one’s head	Idioms & expressions
+Attain one’s dream	Idioms & expressions
+Audit through	Tech & systems
+Average out	Progress, change & results
+Back in the day	Idioms & expressions
+Back out	Everyday actions
+Back Over	Everyday actions
+Backdoor Bragging	Idioms & expressions
+Backfill in	Work & projects
+Badge of honor	Idioms & expressions
+Balance out	Progress, change & results
+bang on	Idioms & expressions
+Bark up the wrong tree	Idioms & expressions
+Baseball cap	Idioms & expressions
+Bat Your Eye at Someone	Idioms & expressions
+Batch up	Tech & systems
+Batter Down	Conflict & criticism
+Be concerned with	Relationships & people
+Be engraved in one’s mind	Thinking, learning & deciding
+Be full of it	Idioms & expressions
+Be hard on someone	Emotions & feelings
+Be ingrained in someone	Relationships & people
+Be into someone	Emotions & feelings
+Be into something	Emotions & feelings
+Be itching to	Emotions & feelings
+Be off	Thinking, learning & deciding
+Be on the go	Everyday actions
+Be on the lookout for	Thinking, learning & deciding
+Be One’s Thing	Idioms & expressions
+Be Prone To	Idioms & expressions
+Be shook	Emotions & feelings
+Be someone’s type	Idioms & expressions
+Be stuck in a rut	Everyday actions
+Be up to somebody	Thinking, learning & deciding
+Bead of Dew	Idioms & expressions
+Bear in mind	Meetings & communication
+Beating the Drum	Idioms & expressions
+better off	Idioms & expressions
+blast into	Thinking, learning & deciding
+Blast Radius	Idioms & expressions
+Blatantly clear	Idioms & expressions
+Blend in	Progress, change & results
+Blend them together	Everyday actions
+Block off	Tech & systems
+blow away	Everyday actions
+Blow out	Conflict & criticism
+Blurt out	Meetings & communication
+Bob’s your uncle	Idioms & expressions
+Boil down to	Thinking, learning & deciding
+Boot up	Tech & systems
+Bottom Line	Idioms & expressions
+bounce around	Meetings & communication
+Bounce off	Meetings & communication
+bowl over	Everyday actions
+Branch Off	Progress, change & results
+Branch out	Progress, change & results
+bread and butter	Idioms & expressions
+Break down	Everyday actions
+Break down for	Everyday actions
+Break into	Everyday actions
+Break into(in) vs break through	Tech & systems
+Break off	Everyday actions
+Break out	Thinking, learning & deciding
+Break up	Progress, change & results
+Bridge across	Meetings & communication
+Bring about	Progress, change & results
+Bring down	Progress, change & results
+Bring in	Progress, change & results
+Bring out	Relationships & people
+Bring Over	Relationships & people
+Bring together	Relationships & people
+Bring up	Meetings & communication
+Buffer up	Work & projects
+Bug out	Conflict & criticism
+Bug you	Conflict & criticism
+Build around	Progress, change & results
+Build in	Work & projects
+Build On	Progress, change & results
+Build out	Work & projects
+Bump into	Tech & systems
+burden thrust upon someone	Idioms & expressions
+By leaps and bounds	Idioms & expressions
+Call for	Progress, change & results
+Call off	Emotions & feelings
+Call on	Progress, change & results
+call upon	Progress, change & results
+Calm down	Emotions & feelings
+Can of worms	Idioms & expressions
+carrot and stick	Idioms & expressions
+Carry on	Progress, change & results
+Carry out	Work & projects
+Carry over	Progress, change & results
+Carve in stone	Idioms & expressions
+Carve out	Work & projects
+Case in point	Idioms & expressions
+Cash in	Progress, change & results
+Cast off	Everyday actions
+Catch up	Progress, change & results
+Catch up (with)	Meetings & communication
+Catch up on	Everyday actions
+Cater to	Relationships & people
+Cater to someone	Relationships & people
+Caught off guard	Emotions & feelings
+Cave in	Progress, change & results
+Chair lift	Idioms & expressions
+Chalk out	Progress, change & results
+Change one’s mind	Thinking, learning & deciding
+Chat amicably	Everyday actions
+Check against	Tech & systems
+Check in	Meetings & communication
+Check in on	Meetings & communication
+Check off	Work & projects
+Check out	Everyday actions
+Cheer up	Emotions & feelings
+Chicken out	Meetings & communication
+chime in	Meetings & communication
+Chip In	Work & projects
+Chipping away | Chip away	Progress, change & results
+choke back	Emotions & feelings
+Churn Out	Work & projects
+circle back	Meetings & communication
+Circle back to	Meetings & communication
+Clap back	Conflict & criticism
+Clean out	Everyday actions
+clean up	Idioms & expressions
+Clean up one’s act	Progress, change & results
+Climb aboard	Everyday actions
+Cling to	Work & projects
+Close down	Progress, change & results
+Close out	Work & projects
+Code up	Tech & systems
+come across	Thinking, learning & deciding
+Come along	Progress, change & results
+Come Around	Thinking, learning & deciding
+Come by	Progress, change & results
+Come down	Everyday actions
+Come in	Everyday actions
+Come into the world	Everyday actions
+come on	Everyday actions
+Come on over	Relationships & people
+Come through/Came through	Progress, change & results
+Come to mind	Meetings & communication
+Come up	Meetings & communication
+Commit to	Work & projects
+Concentrated or Disperse	Progress, change & results
+Converge on	Meetings & communication
+Cook up	Progress, change & results
+Cope With	Thinking, learning & deciding
+Copy over	Tech & systems
+Count on	Relationships & people
+cozying up	Relationships & people
+crack up	Emotions & feelings
+Creep in	Conflict & criticism
+Creep out	Emotions & feelings
+Crony capitalism	Idioms & expressions
+Cut across	Progress, change & results
+Cut back	Thinking, learning & deciding
+Cut down	Tech & systems
+Cut down on	Conflict & criticism
+Cut off	Tech & systems
+Cut over	Work & projects
+Cut short	Tech & systems
+day in and day out	Idioms & expressions
+Dedicate oneself to	Work & projects
+Devious glances	Idioms & expressions
+Dial down	Relationships & people
+Dial in	Emotions & feelings
+Dial up	Tech & systems
+Did not see that coming	Idioms & expressions
+Die Down	Progress, change & results
+Dip into	Everyday actions
+Disheveled | dishevel	Idioms & expressions
+Dive into	Thinking, learning & deciding
+Dolled up	Everyday actions
+double down	Progress, change & results
+Draw out	Thinking, learning & deciding
+Drift away	Emotions & feelings
+Drift off	Everyday actions
+Drifted apart	Meetings & communication
+Drifted off	Conflict & criticism
+Drifted off to sleep	Tech & systems
+Drill down	Tech & systems
+Drill into	Everyday actions
+Drop By	Progress, change & results
+Drop off	Thinking, learning & deciding
+Drop out (of)	Everyday actions
+Ease off	Progress, change & results
+Easier said than done	Idioms & expressions
+Eating Up	Progress, change & results
+Edge out	Work & projects
+Effect Change	Work & projects
+Elaborate on	Meetings & communication
+Embody It	Thinking, learning & deciding
+Employment Rate	Idioms & expressions
+End up	Everyday actions
+Enemy within	Idioms & expressions
+Enlighten the senses	Idioms & expressions
+Epic level	Idioms & expressions
+Establish oneself	Work & projects
+Even out	Idioms & expressions
+Everything but the kitchen sink	Idioms & expressions
+Expand on	Meetings & communication
+Explain away	Thinking, learning & deciding
+Face value	Idioms & expressions
+Factor in	Conflict & criticism
+Fail back	Tech & systems
+Fail miserably	Everyday actions
+Fail over	Tech & systems
+Fall / Fell Apart	Progress, change & results
+Fall back on	Progress, change & results
+fall for	Relationships & people
+Falling out	Relationships & people
+Fancy a cuppa	Idioms & expressions
+Far from over	Progress, change & results
+Feed in	Tech & systems
+Fend off	Thinking, learning & deciding
+Fiddle Around	Everyday actions
+Figure out	Thinking, learning & deciding
+Fill in	Everyday actions
+Fill out	Everyday actions
+Fill up	Thinking, learning & deciding
+Filter out	Tech & systems
+Find One’s Bearing	Work & projects
+Find out	Thinking, learning & deciding
+Fire off	Thinking, learning & deciding
+Fire up	Tech & systems
+Fix up	Everyday actions
+Fixate On	Everyday actions
+Flag up	Meetings & communication
+Flip a switch	Work & projects
+Flow through	Tech & systems
+Flush out	Tech & systems
+Follow through	Work & projects
+Follow up	Meetings & communication
+Fool around	Idioms & expressions
+For a Living	Idioms & expressions
+For all intent and purposes	Idioms & expressions
+Forging and Brewing	Idioms & expressions
+Freeze up	Work & projects
+Fresh out of	Everyday actions
+From scratch	Idioms & expressions
+From this point on	Idioms & expressions
+Full potential	Idioms & expressions
+Game Changer	Idioms & expressions
+Game of Cat and Mouse	Idioms & expressions
+Gear up	Progress, change & results
+get across	Work & projects
+Get ahead	Progress, change & results
+Get along	Relationships & people
+get around	Progress, change & results
+get away	Everyday actions
+Get back to	Thinking, learning & deciding
+Get into	Relationships & people
+Get off on something	Emotions & feelings
+Get Off Work	Work & projects
+Get on	Progress, change & results
+Get on with	Work & projects
+Get one’s hands dirty	Work & projects
+Get one’s point across	Meetings & communication
+get out	Everyday actions
+get over	Emotions & feelings
+Get someone down	Emotions & feelings
+Get word	Meetings & communication
+Give a Cue	Meetings & communication
+Give a shit	Idioms & expressions
+Give away	Conflict & criticism
+Give in	Progress, change & results
+Give out	Relationships & people
+Give someone the benefit of the doubt	Relationships & people
+Give something a try	Progress, change & results
+Give up	Progress, change & results
+glory in	Emotions & feelings
+Gloss Over	Thinking, learning & deciding
+Go ahead	Meetings & communication
+Go ahead with	Work & projects
+Go around	Progress, change & results
+Go away	Progress, change & results
+Go back	Progress, change & results
+Go down	Progress, change & results
+Go full circle	Idioms & expressions
+Go on	Progress, change & results
+Go out	Thinking, learning & deciding
+Go Over	Thinking, learning & deciding
+Go Through	Thinking, learning & deciding
+Go through the motions	Idioms & expressions
+Go Up	Progress, change & results
+Go With the Flow	Thinking, learning & deciding
+Goof around	Everyday actions
+Goof up	Thinking, learning & deciding
+Got off	Everyday actions
+Grab a bite	Everyday actions
+Grand finale	Idioms & expressions
+Grinded against	Everyday actions
+Grow into	Progress, change & results
+Grow out of	Progress, change & results
+Habit stacking	Idioms & expressions
+Halfway Through	Idioms & expressions
+Hand in	Work & projects
+Hand off	Work & projects
+Hand out	Work & projects
+Hand over	Work & projects
+Hands-off request	Idioms & expressions
+Hang on	Idioms & expressions
+Hang out	Everyday actions
+Hang Out With	Everyday actions
+Hangs off	Tech & systems
+Have a crush on someone	Relationships & people
+Have a leg up	Thinking, learning & deciding
+Have a lot on one’s plate	Everyday actions
+Have a thing for someone	Relationships & people
+Have been through a lot	Idioms & expressions
+Have Cash on You	Thinking, learning & deciding
+have it [done]	Meetings & communication
+Have it out	Idioms & expressions
+Have someone’s back	Relationships & people
+Have something in mind	Everyday actions
+Have what it takes	Thinking, learning & deciding
+Head down/Heads down	Work & projects
+Head off	Thinking, learning & deciding
+Head on	Everyday actions
+head over	Idioms & expressions
+Heads up	Idioms & expressions
+Hear me out	Meetings & communication
+Herculean task	Idioms & expressions
+Highlight reel	Idioms & expressions
+Hit rock bottom	Idioms & expressions
+hit up	Everyday actions
+Hold back	Thinking, learning & deciding
+Hold off	Work & projects
+Hold on	Emotions & feelings
+Hold out	Everyday actions
+Hold up	Everyday actions
+Hold/Held Up	Conflict & criticism
+Hone in	Emotions & feelings
+Hook on	Conflict & criticism
+Hook Up	Relationships & people
+Hop On Board	Relationships & people
+Hop out	Thinking, learning & deciding
+How dare you	Relationships & people
+Huffed adorably	Idioms & expressions
+Hustle and Bustle	Idioms & expressions
+I couldn’t care less	Idioms & expressions
+I don’t know shit	Idioms & expressions
+I woke up gasping for air	Idioms & expressions
+I'm cross with you	Idioms & expressions
+I'm over him	Idioms & expressions
+I'm so turned on	Idioms & expressions
+If you got it, flaunt it	Idioms & expressions
+Imperceptibly || imperceptible	Idioms & expressions
+In Hindsight	Thinking, learning & deciding
+In stock	Idioms & expressions
+in the distance	Idioms & expressions
+In tune with	Thinking, learning & deciding
+Insight into	Thinking, learning & deciding
+Intertwined with mine	Idioms & expressions
+Invest in	Work & projects
+Irately biting his ear off	Idioms & expressions
+Iron out	Tech & systems
+Isolate out	Tech & systems
+It is imperative	Idioms & expressions
+It pays to	Idioms & expressions
+It's a half measure	Idioms & expressions
+Iterate on	Tech & systems
+It’s a thing	Idioms & expressions
+It’s no use (doing something)	Idioms & expressions
+I’m over it	Idioms & expressions
+Jerk around	Conflict & criticism
+Jigsaw puzzle	Idioms & expressions
+Join up	Work & projects
+Jump at an opportunity	Thinking, learning & deciding
+Jump in	Progress, change & results
+Jump on	Everyday actions
+Jump on the bandwagon	Progress, change & results
+Jump over	Emotions & feelings
+Keep an eye out for	Everyday actions
+Keep One’s Eye Peeled	Everyday actions
+Keep out	Thinking, learning & deciding
+Keep someone honest	Thinking, learning & deciding
+Keep up	Everyday actions
+Key in	Work & projects
+Kick in	Thinking, learning & deciding
+Kick off	Work & projects
+Kill one’s darlings	Idioms & expressions
+Kill two birds with one stone	Idioms & expressions
+Lagging behind	Progress, change & results
+lash out	Emotions & feelings
+Lay aside	Conflict & criticism
+Lay behind	Progress, change & results
+Lay bricks	Everyday actions
+Lay Down	Conflict & criticism
+Lay eyes on	Progress, change & results
+Lay off	Work & projects
+lay off someone	Work & projects
+lay off something	Conflict & criticism
+Lay out	Conflict & criticism
+lay someone off	Work & projects
+Lean into	Thinking, learning & deciding
+Lean on	Thinking, learning & deciding
+Lean toward	Thinking, learning & deciding
+Leaning or Clinging	Progress, change & results
+Leaped up	Progress, change & results
+Leave it off	Progress, change & results
+Left and right	Idioms & expressions
+Left off	Progress, change & results
+Left out	Progress, change & results
+Let Alone	Emotions & feelings
+let out	Emotions & feelings
+Let Someone In	Relationships & people
+Let the cat out of the bag	Idioms & expressions
+Level up	Progress, change & results
+Life Won’t Spare You	Idioms & expressions
+line up	Everyday actions
+listen up	Meetings & communication
+Little by Little	Idioms & expressions
+Load up	Work & projects
+Lock down	Everyday actions
+Lock in	Tech & systems
+Log out	Tech & systems
+Look ahead	Thinking, learning & deciding
+Look into	Thinking, learning & deciding
+Look on	Progress, change & results
+Look out for	Thinking, learning & deciding
+Look over	Thinking, learning & deciding
+Look This Over and Sign This	Idioms & expressions
+Look Through	Thinking, learning & deciding
+Look up	Thinking, learning & deciding
+Loop back	Meetings & communication
+loop in	Meetings & communication
+Looped in	Meetings & communication
+loosen up	Emotions & feelings
+Lose Touch With	Relationships & people
+lurking behind	Progress, change & results
+Make a 180 Degree Turn	Progress, change & results
+Make an impression on	Tech & systems
+Make berth	Idioms & expressions
+Make It	Thinking, learning & deciding
+Make Oneself Useful	Idioms & expressions
+Make up	Relationships & people
+Mammal	Idioms & expressions
+Map out	Tech & systems
+Map over	Tech & systems
+Mark down	Work & projects
+Mark of Somebody	Idioms & expressions
+Mark out	Work & projects
+Mash up	Progress, change & results
+Measure up	Progress, change & results
+Mellow out	Thinking, learning & deciding
+Merge in	Tech & systems
+Messed up	Progress, change & results
+Mix up	Thinking, learning & deciding
+Modable (Moldable)	Idioms & expressions
+Model after	Thinking, learning & deciding
+Moment of Truth	Idioms & expressions
+Mood Swings	Idioms & expressions
+Mote of dust	Idioms & expressions
+Move ahead	Progress, change & results
+Move Around	Progress, change & results
+Move forward	Work & projects
+Move Over	Meetings & communication
+moving forward	Work & projects
+Mugging up	Idioms & expressions
+Mull over	Thinking, learning & deciding
+Mutton chops	Idioms & expressions
+Narrow down	Thinking, learning & deciding
+Nasty Scar	Idioms & expressions
+Neat trick	Idioms & expressions
+Needle back	Meetings & communication
+Night and day	Idioms & expressions
+Nip it in the bud	Idioms & expressions
+No Hard Feelings	Idioms & expressions
+No problem	Idioms & expressions
+Note down	Work & projects
+Nudge forward	Thinking, learning & deciding
+Occur to someone	Thinking, learning & deciding
+Off guard	Idioms & expressions
+off the top of one's head	Idioms & expressions
+On and on	Idioms & expressions
+On Him	Idioms & expressions
+On purpose	Idioms & expressions
+One’s lot in life	Idioms & expressions
+One’s Place	Idioms & expressions
+Open up	Relationships & people
+Opportune moment	Idioms & expressions
+Opt out	Progress, change & results
+Optimize for	Tech & systems
+Out of nowhere	Idioms & expressions
+Out of the gate	Idioms & expressions
+Overly rich	Idioms & expressions
+overspill” and “spill over	Idioms & expressions
+Own up	Thinking, learning & deciding
+paint the picture	Meetings & communication
+Paint the town red	Idioms & expressions
+Pan out	Progress, change & results
+Paradigm shift	Idioms & expressions
+Pass on	Meetings & communication
+Pass through	Progress, change & results
+Patch in	Tech & systems
+Patch over	Tech & systems
+Patch up	Progress, change & results
+Pave the Way	Idioms & expressions
+Pay homage	Idioms & expressions
+Pay off	Progress, change & results
+Pay up	Progress, change & results
+Pent up	Emotions & feelings
+Perked up	Meetings & communication
+Personal best	Idioms & expressions
+Phase in	Progress, change & results
+Phase out	Tech & systems
+Physical Meaning — Attached or Hanging From Something	Idioms & expressions
+Pick up	Progress, change & results
+Pick up on	Thinking, learning & deciding
+Pin down	Conflict & criticism
+pipe dream	Idioms & expressions
+Pique Curiosity	Progress, change & results
+Pivot away	Emotions & feelings
+Plan ahead	Work & projects
+Play around	Thinking, learning & deciding
+Plowed ahead	Progress, change & results
+Plug in	Tech & systems
+Point out	Meetings & communication
+Point to	Meetings & communication
+Point towards	Meetings & communication
+Pop into one’s head	Everyday actions
+Pop up	Thinking, learning & deciding
+Potty mouth	Idioms & expressions
+Pound into	Progress, change & results
+Practice makes perfect	Idioms & expressions
+Practice what you preach	Idioms & expressions
+Press on	Progress, change & results
+Prima Donna	Idioms & expressions
+Pull (something) off	Work & projects
+Pull a 180	Conflict & criticism
+Pull down	Progress, change & results
+Pull in	Work & projects
+Pull oneself up by one’s bootstraps	Idioms & expressions
+Pull out	Conflict & criticism
+Pull over	Work & projects
+Pull together	Work & projects
+Pull Up	Thinking, learning & deciding
+Pulled up	Progress, change & results
+Pulls up	Progress, change & results
+Pumped up	Progress, change & results
+Punch a hole	Emotions & feelings
+Push back	Meetings & communication
+Push back on	Meetings & communication
+Push out	Work & projects
+Push through	Work & projects
+put across	Meetings & communication
+Put down	Progress, change & results
+Put forward	Meetings & communication
+Put off	Thinking, learning & deciding
+Put on	Thinking, learning & deciding
+Put one's finger on the pulse of	Thinking, learning & deciding
+Put One’s Business in the Street	Idioms & expressions
+Put one’s money where one’s mouth is	Idioms & expressions
+Put out	Conflict & criticism
+Put out/off	Progress, change & results
+Put through	Work & projects
+Put together	Work & projects
+Put two and two together	Meetings & communication
+Put Up	Work & projects
+Put up a fight	Conflict & criticism
+Put up with slackness	Relationships & people
+Queue up	Work & projects
+Quiet down	Progress, change & results
+Quit it	Conflict & criticism
+R & R	Idioms & expressions
+Rake up	Meetings & communication
+Ramp up	Work & projects
+Rapid Fire	Idioms & expressions
+Rat race	Idioms & expressions
+Ratchet up	Thinking, learning & deciding
+Ratting on	Relationships & people
+Reach out	Meetings & communication
+Reach out to	Meetings & communication
+Read out	Work & projects
+Really coming along	Idioms & expressions
+Reason out	Thinking, learning & deciding
+Reason through	Thinking, learning & deciding
+Reflect on	Meetings & communication
+reflect on” and “reflect upon	Idioms & expressions
+Resonate With	Conflict & criticism
+responsibility thrust upon us	Idioms & expressions
+Rest assured	Idioms & expressions
+Retry on	Tech & systems
+Revert back	Tech & systems
+Rewind	Progress, change & results
+Rip apart	Conflict & criticism
+Road Rage	Idioms & expressions
+role thrust upon	Idioms & expressions
+Roll back	Tech & systems
+Roll off	Work & projects
+Roll out	Work & projects
+Roll over	Work & projects
+Roll up	Everyday actions
+Roll up one’s sleeves	Work & projects
+Roller coaster	Idioms & expressions
+Rolling up	Work & projects
+Root out	Tech & systems
+Route through	Tech & systems
+Rub off	Progress, change & results
+Rubbed me the wrong way	Emotions & feelings
+Rule of Thumb	Idioms & expressions
+Rule out	Thinking, learning & deciding
+Run by	Meetings & communication
+Run Down	Thinking, learning & deciding
+Run into	Work & projects
+Run Out For	Everyday actions
+Run Over	Conflict & criticism
+Run past	Meetings & communication
+Run past someone	Meetings & communication
+Run through	Emotions & feelings
+Run with something	Meetings & communication
+Salad Dressing	Idioms & expressions
+Save up (for)	Progress, change & results
+Scale back	Work & projects
+Scale down	Work & projects
+Scale in	Tech & systems
+Scale out	Tech & systems
+Scale up	Tech & systems
+Scrape by	Thinking, learning & deciding
+Scrape up	Tech & systems
+Scratch your own itch	Idioms & expressions
+Self fulfilling prophecy	Idioms & expressions
+Self-Inflicted Wound	Idioms & expressions
+Sell me out	Conflict & criticism
+Sell out	Relationships & people
+Serenity Prayer	Idioms & expressions
+Serve up	Progress, change & results
+Set Aside	Work & projects
+Set it and forget it	Idioms & expressions
+Set off	Thinking, learning & deciding
+Set out	Work & projects
+Set up	Work & projects
+Settle in	Progress, change & results
+Settle on	Work & projects
+Shake up	Thinking, learning & deciding
+Sharpen One’s Ears	Everyday actions
+shed light on	Thinking, learning & deciding
+Shimmied out	Tech & systems
+Shop around	Progress, change & results
+Shove up	Thinking, learning & deciding
+Show Off	Progress, change & results
+Show up	Conflict & criticism
+Shrieked indignantly	Idioms & expressions
+Shut down	Work & projects
+Shut off	Tech & systems
+Shut up	Relationships & people
+Sign language	Idioms & expressions
+Sign off	Work & projects
+Sign off on	Work & projects
+Sign up	Tech & systems
+Simple Technical Example	Idioms & expressions
+Single out	Progress, change & results
+Sit in	Meetings & communication
+Size out	Progress, change & results
+Sizzle out	Emotions & feelings
+skim through	Thinking, learning & deciding
+SKIMMED (THROUGH)	Meetings & communication
+Skirted past	Progress, change & results
+Slip in	Progress, change & results
+Slipped off	Thinking, learning & deciding
+Slumped down	Progress, change & results
+Slumped Over	Progress, change & results
+Small English Improvement	Idioms & expressions
+Sneak out	Progress, change & results
+Sneak up on	Conflict & criticism
+Sneaking around	Work & projects
+Snowball Effect	Idioms & expressions
+Snuggle up	Progress, change & results
+Snuggled closer	Progress, change & results
+So be it	Idioms & expressions
+Soak up some sun	Progress, change & results
+Something was clogging my throat	Idioms & expressions
+Sort out	Thinking, learning & deciding
+Sort through	Emotions & feelings
+Sound like a broken record	Idioms & expressions
+Space out	Emotions & feelings
+Spark of	Thinking, learning & deciding
+Speak up	Meetings & communication
+Speak volumes	Meetings & communication
+Sped down	Thinking, learning & deciding
+Speed up	Progress, change & results
+Spin down	Tech & systems
+Spin up	Tech & systems
+Spiral down	Conflict & criticism
+Spit in someone’s face	Emotions & feelings
+Split up	Idioms & expressions
+Spoken English Practice (Use in Meetings)	Idioms & expressions
+Sponge up	Relationships & people
+Spot on	Progress, change & results
+Spread out	Progress, change & results
+Sprinkle them in	Meetings & communication
+Stamp out	Conflict & criticism
+Stand in	Work & projects
+Stand in for	Work & projects
+Stand out	Thinking, learning & deciding
+start off	Meetings & communication
+Start off (start (something) off)	Meetings & communication
+steeper/steep learning curve	Idioms & expressions
+Step back	Meetings & communication
+Step down	Work & projects
+Step in	Work & projects
+Step through	Progress, change & results
+Step up	Work & projects
+Sticking point	Idioms & expressions
+Stinky response	Idioms & expressions
+Stomping around	Conflict & criticism
+Stream in	Tech & systems
+Stream out	Tech & systems
+Stress Out	Progress, change & results
+Strew across	Emotions & feelings
+Strewn || strew || strewed || strewn / strewed	Idioms & expressions
+Strike a chord	Idioms & expressions
+Strike up a conversation	Meetings & communication
+Stumble across	Progress, change & results
+Stumble into	Emotions & feelings
+Stumble upon	Emotions & feelings
+Sugar Rush	Idioms & expressions
+Sum up	Emotions & feelings
+Surprised	Progress, change & results
+Swap in	Tech & systems
+Swap out	Tech & systems
+Switch over	Meetings & communication
+Sync down	Tech & systems
+Sync out	Tech & systems
+Sync up	Meetings & communication
+Synonymous With	Progress, change & results
+Take a step back	Progress, change & results
+Take away	Emotions & feelings
+Take hold of	Relationships & people
+Take It Slow	Emotions & feelings
+Take note of something	Progress, change & results
+Take off	Progress, change & results
+Take on	Work & projects
+Take out to dinner	Thinking, learning & deciding
+Take over	Work & projects
+Take someone down	Relationships & people
+Take someone’s word for it	Meetings & communication
+Take the Leap	Relationships & people
+Take up	Work & projects
+Taken aback	Emotions & feelings
+Tale as old as time	Idioms & expressions
+Talk over	Meetings & communication
+Talk through	Meetings & communication
+Talk to vs Talk with	Meetings & communication
+Tap into	Progress, change & results
+taper off	Meetings & communication
+Team up	Work & projects
+Tear down	Emotions & feelings
+Tempest [Noun]	Idioms & expressions
+Test out	Progress, change & results
+Test the waters	Conflict & criticism
+The hours dragged on	Idioms & expressions
+The limelight	Idioms & expressions
+The real deal	Idioms & expressions
+Think for oneself	Thinking, learning & deciding
+Think outside of box	Thinking, learning & deciding
+Think through	Thinking, learning & deciding
+This just in	Idioms & expressions
+Thrift shop	Idioms & expressions
+Throw In	Conflict & criticism
+Throw off	Progress, change & results
+Throw someone off	Conflict & criticism
+Tick off	Conflict & criticism
+Tickle One’s Curiosity	Conflict & criticism
+Tie back to	Emotions & feelings
+Tie in	Relationships & people
+Tie together	Meetings & communication
+Tier down	Conflict & criticism
+Tier up	Tech & systems
+Ties back	Tech & systems
+Tip of the Iceberg	Idioms & expressions
+TL;DR” means “Too Long; Didn’t Read.	Idioms & expressions
+To each their own	Idioms & expressions
+To go out with someone	Relationships & people
+To make time for something (by adjusting other activities)	Work & projects
+To put away	Meetings & communication
+Toggle between	Tech & systems
+Touch point	Meetings & communication
+Touch upon	Meetings & communication
+Tousle vs Unkempt	Progress, change & results
+Tousled || Tousle	Progress, change & results
+Track down	Work & projects
+Trade off	Work & projects
+Trailed off	Thinking, learning & deciding
+Train up	Work & projects
+Traipsing out	Relationships & people
+Trigger off	Relationships & people
+Trim off	Progress, change & results
+Trudged / trudge	Conflict & criticism
+Truth hurts	Idioms & expressions
+Try out	Thinking, learning & deciding
+tumble down	Progress, change & results
+Tune out	Progress, change & results
+Tune up	Conflict & criticism
+Turn Around	Emotions & feelings
+Turn Down	Emotions & feelings
+Turn On	Relationships & people
+Turn one’s back	Relationships & people
+Turn Out	Relationships & people
+Turn Over	Progress, change & results
+Turn the Tide (in Battlefield)	Idioms & expressions
+Turn Upside Down	Thinking, learning & deciding
+Turning point	Idioms & expressions
+Two slides of the same coin	Idioms & expressions
+Ulterior motive	Idioms & expressions
+Undue pressure	Idioms & expressions
+Unique selling point	Idioms & expressions
+Update on	Meetings & communication
+Upgrade to	Tech & systems
+Upload into	Tech & systems
+Urge on	Progress, change & results
+Use up	Progress, change & results
+Vary out	Work & projects
+Vote on	Meetings & communication
+Vouch for	Meetings & communication
+Waded into	Progress, change & results
+Wait out	Progress, change & results
+Walk and talk	Meetings & communication
+Walk around	Thinking, learning & deciding
+Walk away	Progress, change & results
+Walk through	Progress, change & results
+Walked past me	Progress, change & results
+Warm up	Progress, change & results
+Warm up to	Progress, change & results
+was not the thing yet	Idioms & expressions
+wash up	Everyday actions
+Watered down	Conflict & criticism
+Way too	Idioms & expressions
+We have other things to do.	Idioms & expressions
+Wean off	Progress, change & results
+Weaned off	Progress, change & results
+Weed out	Work & projects
+Weigh In	Meetings & communication
+weigh on	Emotions & feelings
+Weigh up	Thinking, learning & deciding
+What are you so bouncy about ?	Idioms & expressions
+What’re you up to	Idioms & expressions
+Where rubber meets the road	Idioms & expressions
+Whether This Is the End of the Road	Idioms & expressions
+whip up	Progress, change & results
+Who to turn to	Meetings & communication
+Wind down	Thinking, learning & deciding
+Wind up	Tech & systems
+Wipe out	Progress, change & results
+Wire up	Tech & systems
+With the end in mind	Everyday actions
+Without fail	Thinking, learning & deciding
+Work around	Work & projects
+Work on	Work & projects
+Work Oneself to the Bone	Work & projects
+Work out	Work & projects
+Work up	Thinking, learning & deciding
+Wrap Up	Work & projects
+Write off	Progress, change & results
+Write out	Work & projects
+Write up	Work & projects
+Wrong someone	Idioms & expressions
+yank out	Thinking, learning & deciding
+Yanked up	Progress, change & results
+Yard sale	Idioms & expressions
+Yield to	Progress, change & results
+You Stay as Long as It Takes	Idioms & expressions
+You want a piece of me?	Idioms & expressions
+Your Call	Idioms & expressions
+Zero in on	Thinking, learning & deciding
+Zero Sum Game	Idioms & expressions
+Zoom in	Tech & systems
+Zoom in on	Tech & systems
+Zoom out	Tech & systems
+Zoom out from	Tech & systems
+🔹 Other Contexts Where It’s Used	Idioms & expressions

@@ -26,6 +26,13 @@ The app ships with about 5,700 words, phrasal verbs, idioms and phrases taken fr
 - Words from **My list** and anything you add in the app are introduced first. After that, new words come from a mix of all decks. On Home you can pick which decks new words come from.
 - The phone stores only your progress, the words you add and your edits. The built-in words live inside the app.
 
+Each word shows a pronunciation (`uh-BAN-duhn`; capitals mark the stress) and up to 3 example sentences you can tap to hear. Phrasal verbs can be filtered by topic and by particle (up, out, off…) on the Words screen.
+
+- Detailed entries (several meanings, examples for each, and how to use it): `word-sources/enriched/*.txt`. The format is described in `load_enriched` in `scripts/build_word_db.py`.
+- Pronunciation comes from your notes, otherwise from the CMU Pronouncing Dictionary.
+- Extra sentences: `word-sources/sentences.txt`
+- Phrasal verb topics: `word-sources/phrasal-categories.txt`
+
 To rebuild after your notes change (add words to `word-sources/my-words.txt` or edit the notes):
 
 ```bash

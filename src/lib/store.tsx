@@ -15,7 +15,7 @@ const emptyPersisted = (): Persisted => ({ version: 2, userWords: [], progress: 
 
 const makeId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 
-const FRESH = { interval: 0, ease: 2.5, reps: 0, lapses: 0, lastReviewed: null } as const;
+const FRESH = { interval: 0, ease: 2.5, reps: 0, lapses: 0, reviews: 0, lastReviewed: null } as const;
 
 function makeWord(input: NewWordInput, createdAt: number, id = makeId()): Word {
   return {
@@ -23,6 +23,11 @@ function makeWord(input: NewWordInput, createdAt: number, id = makeId()): Word {
     term: input.term.trim(),
     meaning: (input.meaning ?? '').trim(),
     example: (input.example ?? '').trim(),
+    pron: '',
+    category: '',
+    particle: '',
+    senses: [],
+    usage: '',
     deck: input.deck || MY_DECK,
     createdAt,
     due: createdAt,
@@ -30,8 +35,17 @@ function makeWord(input: NewWordInput, createdAt: number, id = makeId()): Word {
   };
 }
 
-const pack = (w: Word): Progress => [w.interval, w.ease, w.reps, w.lapses, w.due, w.lastReviewed ?? 0];
-const unpack = ([interval, ease, reps, lapses, due, last]: Progress) => ({ interval, ease, reps, lapses, due, lastReviewed: last || null });
+const pack = (w: Word): Progress => [w.interval, w.ease, w.reps, w.lapses, w.due, w.lastReviewed ?? 0, w.reviews];
+const unpack = ([interval, ease, reps, lapses, due, last, reviews]: Progress) => ({
+  interval,
+  ease,
+  reps,
+  lapses,
+  due,
+  lastReviewed: last || null,
+  // Saves from before the counter existed: estimate from the review history.
+  reviews: reviews ?? (last ? Math.max(1, reps + lapses) : 0),
+});
 
 /** Built-in words + the user's own words and progress -> the list the app works with. */
 function hydrate(p: Persisted): AppData {
@@ -39,13 +53,20 @@ function hydrate(p: Persisted): AppData {
   const userIds = new Set(user.map((w) => w.id));
   const userTerms = new Set(user.map((w) => normalizeTerm(w.term)));
   const hidden = new Set(p.hidden);
-  const words = [...user];
+  // Edited built-in words keep the database's pronunciation and categories.
+  const words = user.map((w) => {
+    const s = SEED_BY_ID.get(w.id);
+    if (!s || s.term !== w.term) return { ...w, senses: [], usage: '' };
+    // The detailed meanings only apply while the user hasn't rewritten the text.
+    const sameText = w.meaning === s.meaning && w.example === s.example;
+    return { ...w, pron: s.pron, category: s.category, particle: s.particle, usage: s.usage, senses: sameText ? s.senses : [] };
+  });
   SEED.forEach((e, i) => {
     const id = seedId(e.term);
     if (hidden.has(id) || userIds.has(id) || userTerms.has(normalizeTerm(e.term))) return;
     const pr = p.progress[id];
     // createdAt = position in the database, so new words come in the database's order.
-    words.push({ id, term: e.term, meaning: e.meaning, example: e.example, deck: e.deck, createdAt: i, due: i, ...FRESH, ...(pr ? unpack(pr) : {}) });
+    words.push({ ...e, id, createdAt: i, due: i, ...FRESH, ...(pr ? unpack(pr) : {}) });
   });
   return { words, settings: p.settings, stats: p.stats };
 }
@@ -60,7 +81,7 @@ export function dehydrate(d: AppData): Persisted {
     const s = isSeedId(w.id) ? SEED_BY_ID.get(w.id) : undefined;
     const unchanged = s && s.term === w.term && s.meaning === w.meaning && s.example === w.example && s.deck === w.deck;
     if (!unchanged) userWords.push(w);
-    else if (w.lastReviewed !== null) progress[w.id] = pack(w);
+    else if (w.lastReviewed !== null || w.reviews > 0) progress[w.id] = pack(w);
   }
   const hidden = [...SEED_BY_ID.keys()].filter((id) => !present.has(id));
   return { version: 2, userWords, progress, hidden, settings: d.settings, stats: d.stats };
@@ -75,7 +96,13 @@ export function sanitize(raw: unknown): Persisted | null {
   const now = Date.now();
   const userWords = list
     .filter((w) => w && typeof w.term === 'string' && w.term.trim())
-    .map((w, i) => ({ ...makeWord(w, now + i), ...w, id: w.id || makeId(), deck: w.deck || MY_DECK }));
+    .map((w, i) => ({
+      ...makeWord(w, now + i),
+      ...w,
+      id: w.id || makeId(),
+      deck: w.deck || MY_DECK,
+      reviews: w.reviews ?? (w.lastReviewed ? Math.max(1, (w.reps ?? 0) + (w.lapses ?? 0)) : 0),
+    }));
   return {
     version: 2,
     userWords,
@@ -101,6 +128,7 @@ type Store = {
   deleteWord: (id: string) => void;
   resetWord: (id: string) => void;
   gradeWord: (id: string, grade: Grade) => void;
+  countPractice: (id: string) => void;
   updateSettings: (patch: Partial<Settings>) => void;
   replaceAll: (data: Persisted) => void;
 };
@@ -158,9 +186,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const updateWord: Store['updateWord'] = useCallback((id, patch) => {
     mapWord(id, (w) => ({
       ...w,
-      ...(patch.term !== undefined && patch.term.trim() ? { term: patch.term.trim() } : {}),
+      ...(patch.term !== undefined && patch.term.trim() && patch.term.trim() !== w.term ? { term: patch.term.trim(), pron: '' } : {}),
       ...(patch.meaning !== undefined ? { meaning: patch.meaning.trim() } : {}),
       ...(patch.example !== undefined ? { example: patch.example.trim() } : {}),
+      // Rewritten text replaces the detailed meanings.
+      ...((patch.meaning !== undefined && patch.meaning.trim() !== w.meaning) || (patch.example !== undefined && patch.example.trim() !== w.example)
+        ? { senses: [] }
+        : {}),
     }));
   }, []);
 
@@ -194,6 +226,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
+  /** Practice mode: count the review without changing the schedule. */
+  const countPractice = useCallback((id: string) => {
+    mapWord(id, (w) => ({ ...w, reviews: w.reviews + 1 }));
+  }, []);
+
   const updateSettings = useCallback((patch: Partial<Settings>) => {
     setData((d) => ({ ...d, settings: { ...d.settings, ...patch } }));
   }, []);
@@ -201,8 +238,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const replaceAll = useCallback((p: Persisted) => setData(hydrate(p)), []);
 
   const value = useMemo(
-    () => ({ data, loaded, addWords, updateWord, deleteWord, resetWord, gradeWord, updateSettings, replaceAll }),
-    [data, loaded, addWords, updateWord, deleteWord, resetWord, gradeWord, updateSettings, replaceAll],
+    () => ({ data, loaded, addWords, updateWord, deleteWord, resetWord, gradeWord, countPractice, updateSettings, replaceAll }),
+    [data, loaded, addWords, updateWord, deleteWord, resetWord, gradeWord, countPractice, updateSettings, replaceAll],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
