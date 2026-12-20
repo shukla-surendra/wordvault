@@ -31,6 +31,7 @@ export type Settings = {
   decks: string[] | null; // decks new words come from; null = all
   voice: string | null; // text-to-speech voice id; null = best available
   slowSpeech: boolean;
+  theme: 'system' | 'light' | 'dark';
 };
 
 export type Stats = {

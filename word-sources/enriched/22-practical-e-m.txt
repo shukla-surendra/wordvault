@@ -1,0 +1,73 @@
+Eager | Keen and excited to do something | use: eager to + verb. Positive in interviews. | I'm eager to learn about the new platform. | She was eager to help.
+Elegant | Graceful; (of a solution) simple and clever | use: a compliment for designs and code. | That's an elegant solution. | She looked elegant in a simple dress.
+Elude | To escape or be hard to find or understand | use: "the reason eludes me" = I can't work it out or recall it. | His name eludes me right now. | The cause of the bug still eludes us.
+Elusive | Hard to find, catch or achieve | use: an elusive bug, goal, person. | We finally caught that elusive bug. | Work-life balance can be elusive.
+Empathetic | Able to understand others' feelings | use: a key soft-skill word. | A good manager is empathetic. | Try to be empathetic when giving feedback.
+Endurance | Ability to continue through difficulty | use: physical or mental endurance. | The trek tested our endurance. | Long incidents need patience and endurance.
+Enormity | How great or serious something is | use: usually for serious things: the enormity of the task. | Then the enormity of the mistake hit me. | We underestimated the enormity of the migration.
+Entail | To involve something necessary | use: "What does it entail?" is very useful about a task or job. | What does the role entail? | Moving house entails a lot of planning.
+Erratic | Irregular and unpredictable | use: erratic behaviour, performance. | The service has been erratic since Monday. | His sleep pattern is erratic.
+Espouse | To publicly support an idea | use: formal: espouse a view, values. | The company espouses openness. | He espouses values he doesn't practise.
+Essence | The most important quality | use: "in essence" = basically; "time is of the essence" = urgent. | In essence, we need more time. | Please hurry; time is of the essence.
+Euphemism | A softer word for something unpleasant | use: "X is a euphemism for Y". | "Right-sizing" is often a euphemism for layoffs. | "Passed away" is a euphemism for "died".
+Exacerbate | To make something worse | use: exacerbate a problem. Formal; very common at work. | Adding more meetings exacerbated the delay. | Stress can exacerbate health problems.
+Exasperated | Very annoyed after losing patience | use: an exasperated sigh; exasperated with. | I was exasperated after the third failed build. | "Not again," she said, exasperated.
+Exert | To use force, influence or effort | use: exert pressure / influence; exert yourself. | Clients exert a lot of pressure near deadlines. | Don't exert yourself after surgery.
+Exposure | Experience of something; being open to risk | use: "get exposure to" = gain experience. Great in interviews. | I want more exposure to system design. | The bug increased our risk exposure.
+Extrapolate | To estimate from known facts | use: extrapolate from data to a bigger picture. | We can't extrapolate from three users. | Extrapolating from last month, we'll exceed the budget.
+Facade | A false outer appearance; the front of a building | use: a calm facade = looking calm while not. | Behind the confident facade, he was nervous. | The old facade of the building was restored.
+Facet | One side or part of something | use: every facet of; many facets. | Communication affects every facet of the job. | That's just one facet of the problem.
+Far-fetched | Hard to believe | use: "That sounds far-fetched" politely doubts a story. | His excuse sounded far-fetched. | It's not as far-fetched as it sounds.
+Fickle | Changing your mind or loyalty often | use: fickle customers, weather. | Online audiences are fickle. | The weather here is fickle.
+Fidget | To keep moving because of nerves or boredom | use: stop fidgeting; fidget with something. | Try not to fidget during the interview. | He kept fidgeting with his pen.
+Flatter | To praise too much to please someone | use: "I'm flattered" politely accepts a compliment. | I'm flattered that you asked me. | Don't try to flatter me; tell me the truth.
+Flawless | Perfect, with no mistakes | use: praise for performance. | The demo was flawless. | She speaks flawless French.
+Flee | To run away from danger | use: past is "fled"; used in news. | Thousands fled the floods. | The thief fled when the alarm rang.
+Former | Having been before; the first of two | use: my former manager; "the former ... the latter". | My former manager taught me a lot. | Of tea and coffee, I prefer the former.
+Frank | Honest and direct | use: "To be frank..." before an honest opinion. | To be frank, the plan isn't realistic. | We had a frank discussion.
+Frenetic | Very fast and busy, almost wild | use: frenetic pace, week, activity. | It's been a frenetic week. | The team worked at a frenetic pace.
+Fulfilling | Giving a deep sense of satisfaction | use: fulfilling work, job, life. | Mentoring juniors is very fulfilling. | I want a career that feels fulfilling.
+Gaslight | To make someone doubt their own memory or judgement | use: informal psychology word; a serious accusation. | Stop gaslighting me; I remember what you said. | He tried to gaslight the team about the deadline.
+Gimmick | A trick to get attention, with little real value | use: "just a gimmick" dismisses a feature. | Is AI here useful or just a gimmick? | The free gift was a sales gimmick.
+Gist | The main point | use: "get the gist" = understand the main idea. | I missed the start; give me the gist. | I got the gist, but not the details.
+Glean | To collect information bit by bit | use: glean information from. | I gleaned a lot from his code reviews. | What we could glean from the logs was limited.
+Grit | Determination to keep going | use: show grit; a favourite interview quality. | Learning a language takes grit. | Her grit got the project through.
+Grudge | Anger you keep for a long time | use: hold a grudge against; "no grudges". | I don't hold grudges. | He still has a grudge against his old boss.
+Grumpy | In a bad mood | use: casual and gentle. | I'm grumpy before my morning tea. | Don't mind him; he's just grumpy today.
+Hamper | To make progress difficult | use: formal: hampered by. | Poor network hampered our work. | Rain hampered the rescue.
+Hedge | To protect against risk; to avoid a clear answer | use: hedge your bets; stop hedging. | We hedged our bets by using two suppliers. | Stop hedging and tell me yes or no.
+Hefty | Large (of a cost or size) | use: a hefty bill, fine, salary. | We got a hefty cloud bill. | There's a hefty fine for late payment.
+Hesitant | Unsure and slow to act | use: hesitant to + verb; polite way to show doubt. | I'm hesitant to deploy on a Friday. | Don't be hesitant to ask.
+Hinge | To depend completely on | use: hinge on + the deciding thing. | Everything hinges on the client's approval. | Success hinges on good communication.
+Hostile | Unfriendly and aggressive | use: hostile environment, questions. | The questions turned hostile. | He was not hostile, just direct.
+Huddle | A short, informal team meeting | use: "Let's have a quick huddle." | Let's have a quick huddle before the demo. | We huddled around her screen.
+Imminent | About to happen very soon | use: often for bad events: imminent deadline, danger. | A decision is imminent. | With the deadline imminent, we cut scope.
+Impending | About to happen, usually worrying | use: before a noun: impending deadline, release. | The impending audit has everyone busy. | I had a sense of impending doom.
+Impetus | The force that gets something started | use: give/provide the impetus to. | The outage gave us the impetus to add monitoring. | Her comment was the impetus for this change.
+Implement | To put a plan into action | use: implement a feature, policy, change. | We implemented the new process last month. | It's easy to suggest, harder to implement.
+Imply | To suggest without saying directly | use: "Are you implying that...?" The listener "infers". | Are you implying that I didn't test it? | His tone implied that he disagreed.
+Impromptu | Not planned in advance | use: an impromptu meeting, speech. | We had an impromptu call to fix it. | He gave an impromptu toast.
+Inadvertently | By accident, without noticing | use: formal, gentle way to admit a mistake. | I inadvertently deleted the file. | We may have inadvertently caused the delay.
+Incisive | Sharp and clear in thinking | use: praise: incisive question, analysis. | That was an incisive question. | Her feedback is brief but incisive.
+Inconsistency | Things not matching or not staying the same | use: "I noticed an inconsistency..." points out an error politely. | I noticed an inconsistency in the numbers. | Inconsistency is worse than slowness.
+Indispensable | So important you cannot do without it | use: indispensable to / for. | Good logs are indispensable for debugging. | She has become indispensable to the team.
+Insidious | Harmful in a slow, hidden way | use: insidious problem, habit. | Technical debt is insidious. | Self-doubt can be insidious.
+Insinuate | To suggest something bad indirectly | use: "Are you insinuating...?" sounds offended. | What exactly are you insinuating? | He insinuated that we had hidden the error.
+Intricate | Very detailed and complicated | use: intricate design, details; less negative than "convoluted". | The design has intricate details. | The billing rules are intricate.
+Intuitive | Easy to use without being taught | use: praise for interfaces. | The new menu is very intuitive. | It isn't intuitive; users get lost.
+Invariably | Every time, without exception | use: a smarter "always", often with a complaint. | He invariably arrives late. | Rushed releases invariably cause bugs.
+Irony | When the result is the opposite of what you expect | use: "The irony is that..." | The irony is that the backup tool crashed. | It's ironic that the meeting about meetings ran late.
+Itinerary | A travel plan | use: share your itinerary. | I've emailed you the itinerary. | Our itinerary includes two days in Jaipur.
+Jittery | Nervous and shaky | use: informal: "I'm a bit jittery". | I'm a bit jittery before the interview. | Too much coffee makes me jittery.
+Lament | To express regret or sadness | use: formal: lament the lack of. | He lamented the lack of time. | We can lament the past or fix it.
+Latent | Present but not yet visible | use: a latent bug, talent, risk. | The upgrade exposed a latent bug. | She has latent leadership talent.
+Limbo | An uncertain state of waiting | use: "in limbo" about projects and decisions. | The project is in limbo until funding arrives. | My visa application is still in limbo.
+Looming | Coming soon and causing worry | use: a looming deadline, crisis. | With the deadline looming, we worked late. | A price rise is looming.
+Makeshift | Temporary and made from what is available | use: a makeshift solution, desk. | We built a makeshift fix for the weekend. | I used a box as a makeshift table.
+Mandate | An official order or authority | use: have a mandate to; "it's mandated" = required. | I have a mandate to reduce costs. | Security training is mandated for everyone.
+Meticulous | Extremely careful about details | use: praise: meticulous notes, planning. | She keeps meticulous notes. | He is meticulous about testing.
+Milestone | An important stage of progress | use: reach / hit a milestone. | We hit a major milestone today. | Speaking for five minutes was a milestone for me.
+Mimic | To copy someone or something | use: past is "mimicked". | Try to mimic the speaker's rhythm. | The test environment mimics production.
+Mingle | To move around and talk to people | use: party and networking word. | I find it hard to mingle at conferences. | Go and mingle; meet the other team.
+Monotonous | Boring because it never changes | use: monotonous work, voice. | Automate the monotonous tasks. | A monotonous voice puts listeners to sleep.
+Muddled | Confused and unclear | use: "I got muddled" admits confusion kindly. | Sorry, I got muddled. Let me start again. | The requirements are muddled.

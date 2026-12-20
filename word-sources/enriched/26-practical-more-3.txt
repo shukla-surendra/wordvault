@@ -1,0 +1,60 @@
+Indescribable | Too great to describe | use: feelings and views. | The view was indescribable. | The relief was indescribable.
+Infamous | Famous for something bad | use: not the same as "not famous". | That road is infamous for accidents. | Our infamous Friday bug is back.
+Infiltrate | To enter secretly | use: security and spy stories. | Hackers infiltrated the network. | A fake account infiltrated the group.
+Inflict | To cause pain or harm | use: inflict damage on. | The storm inflicted heavy damage. | Don't inflict that long report on them.
+Innocuous | Harmless | use: "a seemingly innocuous change". | It looked like an innocuous comment. | An innocuous change broke the build.
+Innuendo | A hidden, often rude, suggestion | use: criticise hints instead of direct speech. | Stop the innuendo and say it directly. | The article was full of innuendo.
+Inundate | To overwhelm with a large amount | use: "inundated with" emails, requests. | We're inundated with requests. | The village was inundated by floods.
+Inventive | Good at creating new ideas | use: praise for solutions. | That's an inventive solution. | She's very inventive with a small budget.
+Investigate | To look into carefully | use: "look into" is the casual form. | We're investigating the issue. | Police are investigating the theft.
+Irresponsible | Not taking proper care | use: strong criticism. | It would be irresponsible to skip testing. | Leaving the key there was irresponsible.
+Jest | A joke | use: "half in jest" = partly joking. | He said it half in jest. | Many a true word is spoken in jest.
+Kernel | The central part | use: "a kernel of truth". | There's a kernel of truth in that. | The kernel of the idea is simple.
+Kickoff | The start of an activity | use: kickoff meeting. | The kickoff is on Monday. | Let's kick off with introductions.
+Lash | To strike or attack with words | use: usually "lash out at". | He lashed out at the team. | Rain lashed the windows.
+Lavish | Rich and generous, often too much | use: lavish praise, wedding. | They threw a lavish party. | He lavished praise on the team.
+Likewise | In the same way | use: a neat reply: "Nice to meet you." "Likewise." | Likewise, I enjoyed working with you. | Test the app and likewise the API.
+Longing | A strong wish | use: a longing for home. | I have a longing for home food. | She looked at the hills with longing.
+Lustre | Shine; attraction | use: "lose its lustre" = stop being exciting. | The job has lost its lustre. | The pearls have a soft lustre.
+Manipulator | Someone who controls others unfairly | use: a serious criticism. | He's a skilled manipulator. | Don't let a manipulator rush you.
+Mantle | A role or duty passed on | use: "take up the mantle". | She took up the mantle of team lead. | Who will take up the mantle now?
+matter-of-fact | Calm and without emotion | use: "in a matter-of-fact way". | He gave the news in a matter-of-fact way. | Her tone was matter-of-fact.
+Melancholy | A quiet sadness | use: more literary than "sad". | A melancholy song played. | Rainy days make me melancholy.
+Mellow | Soft, calm and pleasant | use: people, music, light. | He's become mellow with age. | I like mellow music while working.
+Melodramatic | Too dramatic | use: gentle teasing: "Don't be melodramatic." | Don't be melodramatic; it's only a delay. | His reaction was a bit melodramatic.
+Miffed | A little annoyed | use: informal and light. | She was miffed that nobody told her. | I was a bit miffed about the change.
+Mockery | Making fun of; something absurdly bad | use: "make a mockery of". | It makes a mockery of the process. | His mockery hurt her.
+Moot | No longer relevant | use: "a moot point". | That's a moot point now. | The question became moot after the change.
+Narrative | A story; a way of explaining events | use: "control the narrative". | We need a clear narrative for the board. | The data doesn't support that narrative.
+Necessity | Something you must have | use: "Necessity is the mother of invention." | Backups are a necessity. | Is this a necessity or a nice-to-have?
+Nerve-wracking | Very stressful | use: interviews, demos, exams. | The demo was nerve-wracking. | Waiting for results is nerve-wracking.
+Nip | To stop early, or bite lightly | use: "nip it in the bud". | Let's nip this problem in the bud. | The puppy nipped my finger.
+Nitty-gritty | The practical details | use: "get down to the nitty-gritty". | Let's get into the nitty-gritty. | He handles the nitty-gritty of the release.
+Nonchalant | Calm and not seeming to care | use: "non-shuh-LAHNT". | He was nonchalant about the deadline. | She gave a nonchalant shrug.
+Notorious | Famous for something bad | use: notorious for + thing. | This library is notorious for breaking changes. | He is notorious for being late.
+Nudge | A gentle push or reminder | use: "just a gentle nudge" in emails. | Just a gentle nudge about my last message. | He gave me a nudge to apply.
+Obliterate | To destroy completely | use: strong; often dramatic. | The update obliterated my settings. | The storm obliterated the village.
+Odds | The chance of something | use: "the odds are that"; "against all odds". | The odds are that it's a config error. | Against all odds, we finished on time.
+Off-putting | Unpleasant enough to discourage you | use: about tone, smell, design. | The long form is off-putting. | His manner was a bit off-putting.
+Offsetting | Balancing one thing against another | use: offset costs, losses. | Savings are offsetting the new costs. | Good docs offset the learning time.
+Orientation | Introduction for new people | use: orientation day. | Orientation is on Monday. | The orientation covered the basics.
+on the contrary | The opposite is true | use: rejects what was just said. | I'm not upset; on the contrary, I'm pleased. | On the contrary, the data shows growth.
+Outstanding question | A question still not answered | use: meeting notes. | One outstanding question is the cost. | Do we have any outstanding questions?
+Overturn | To reverse a decision; to tip over | use: overturn a ruling or decision. | The decision was overturned. | New data overturned our theory.
+Palate | Your sense of taste | use: "palate" is not "palette" (colours). | This dish suits my palate. | He has a refined palate.
+Paradoxically | Surprisingly, although it seems contradictory | use: starts a surprising truth. | Paradoxically, resting helped me do more. | Paradoxically, more choice can slow us down.
+Paranoid | Worried that others are against you | use: casual: "Am I being paranoid?" | Am I being paranoid, or is that odd? | He's paranoid about losing data.
+Passionate | Having strong feelings | use: overused in interviews; give an example. | I'm passionate about clean data. | She spoke in a passionate voice.
+Peer | A person at your level | use: peer review, peer feedback. | Ask a peer to review it. | My peers gave useful feedback.
+Pensive | Thinking seriously | use: describes a mood or look. | He looked pensive. | She sat by the window in a pensive mood.
+Pent-up | Held inside for a long time | use: pent-up anger, demand. | There's pent-up demand for this. | A run releases pent-up stress.
+Persecute | To treat cruelly and unfairly | use: not "prosecute", which is taking to court. | They were persecuted for their beliefs. | No one should be persecuted.
+Phenomenon | Something that happens or is observed | use: plural is "phenomena". | It's a common phenomenon. | These phenomena are well studied.
+Pioneer | A first person in a field | use: "a pioneer in"; also a verb. | She was a pioneer in the field. | Our team pioneered this approach.
+Potential | Possible ability | use: "has potential"; "potential risk". | This idea has real potential. | Let's list the potential risks.
+Practical | Useful in real situations | use: opposite of theoretical. | Give me a practical example. | It's not practical to test by hand.
+Precision | Being exact | use: with precision. | Choose words with precision. | The timing needs precision.
+Presume | To suppose something is true | use: "I presume" asks politely. | I presume you've met. | Don't presume; ask.
+Prospect | A chance of future success; a possible customer | use: "career prospects". | The job has good prospects. | We met a new prospect today.
+Provocative | Meant to cause a strong reaction | use: a provocative question starts debate. | He asked a provocative question. | The title is deliberately provocative.
+Pry | To ask about private things | use: "I don't mean to pry, but..." | I don't mean to pry, but are you all right? | Stop prying into my affairs.

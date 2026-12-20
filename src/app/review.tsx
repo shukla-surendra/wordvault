@@ -1,11 +1,12 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Pressable, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Senses } from '@/components/Senses';
 import { Sentences } from '@/components/Sentences';
-import { Btn, C, Card, styles } from '@/components/ui';
+import { Btn, Card, Text } from '@/components/ui';
+import { F, useTheme, type Palette } from '@/lib/theme';
 import { buildQueue, formatInterval, isDue, isNew, newAllowance, newPool, nextState, randomSample } from '@/lib/srs';
 import { speak } from '@/lib/speak';
 import { useStore } from '@/lib/store';
@@ -14,32 +15,33 @@ import type { Grade, Word } from '@/lib/types';
 
 type Session = { queue: string[]; mode: 'study' | 'practice'; done: number; total: number };
 
-const GRADES: { grade: Grade; label: string; color: string }[] = [
-  { grade: 0, label: 'Again', color: C.again },
-  { grade: 1, label: 'Hard', color: C.hard },
-  { grade: 2, label: 'Good', color: C.good },
-  { grade: 3, label: 'Easy', color: C.easy },
+const GRADES: { grade: Grade; label: string; color: keyof Palette }[] = [
+  { grade: 0, label: 'Again', color: 'again' },
+  { grade: 1, label: 'Hard', color: 'hard' },
+  { grade: 2, label: 'Good', color: 'good' },
+  { grade: 3, label: 'Easy', color: 'easy' },
 ];
 
 function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; revealed: boolean; meaningFirst: boolean; onReveal: () => void }) {
   const front = meaningFirst ? word.senses[0]?.meaning || word.meaning || '(no meaning yet)' : word.term;
   const back = meaningFirst ? word.term : word.meaning;
   const showTermSpeaker = !meaningFirst || revealed;
+  const { c: C } = useTheme();
   return (
     <ScrollView style={{ flex: 1 }} contentContainerStyle={{ flexGrow: 1 }}>
     <Pressable onPress={onReveal} style={{ flexGrow: 1 }}>
       <Card style={{ flexGrow: 1, justifyContent: 'center', alignItems: 'center', padding: 20, paddingTop: 44, minHeight: 320 }}>
-        <Text style={{ position: 'absolute', top: 14, left: 16, color: C.faint, fontWeight: '700', fontSize: 12 }}>
+        <Text style={{ position: 'absolute', top: 16, left: 18, right: 56, color: C.faint, fontWeight: '800', fontSize: 11, letterSpacing: 1 }}>
           {isNew(word) ? <Text style={{ color: C.new }}>NEW · </Text> : null}
           {word.deck.toUpperCase()}
           {word.reviews > 0 ? ` · ${word.reviews}× REVIEWED` : ''}
         </Text>
         {showTermSpeaker && (
           <Pressable onPress={() => speak(word.term)} hitSlop={12} style={{ position: 'absolute', top: 12, right: 14 }} accessibilityLabel="Pronounce">
-            <Ionicons name="volume-high" size={26} color={C.primary} />
+            <Ionicons name="volume-high" size={26} color={C.tint} />
           </Pressable>
         )}
-        <Text style={{ fontSize: meaningFirst ? 22 : 32, fontWeight: '800', color: C.text, textAlign: 'center' }}>{front}</Text>
+        <Text style={{ fontFamily: meaningFirst ? F.body : F.display, fontSize: meaningFirst ? 21 : 38, lineHeight: meaningFirst ? 30 : 46, fontWeight: meaningFirst ? '600' : '700', color: C.text, textAlign: 'center' }}>{front}</Text>
         {showTermSpeaker && !meaningFirst && word.pron ? (
           <Text style={{ fontSize: 16, color: C.sub, marginTop: 8, textAlign: 'center' }}>{word.pron}</Text>
         ) : null}
@@ -48,13 +50,13 @@ function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; rev
             <View style={{ height: 1, backgroundColor: C.border, width: '60%', marginBottom: 22 }} />
             {word.senses.length > 0 ? (
               <>
-                {meaningFirst && <Text style={{ fontSize: 30, fontWeight: '800', color: C.text, textAlign: 'center' }}>{word.term}</Text>}
+                {meaningFirst && <Text style={{ fontFamily: F.display, fontSize: 34, lineHeight: 42, fontWeight: '700', color: C.text, textAlign: 'center' }}>{word.term}</Text>}
                 {meaningFirst && word.pron ? <Text style={{ fontSize: 16, color: C.sub, marginTop: 8, marginBottom: 14 }}>{word.pron}</Text> : null}
                 <Senses senses={word.senses} usage={word.usage} />
               </>
             ) : (
               <>
-                <Text style={{ fontSize: meaningFirst ? 30 : 20, fontWeight: meaningFirst ? '800' : '500', color: C.text, textAlign: 'center' }}>
+                <Text style={{ fontFamily: meaningFirst ? F.display : F.body, fontSize: meaningFirst ? 32 : 20, lineHeight: meaningFirst ? 40 : 28, fontWeight: meaningFirst ? '700' : '500', color: C.text, textAlign: 'center' }}>
                   {back || <Text style={{ color: C.faint, fontStyle: 'italic' }}>No meaning added yet — edit it in Words.</Text>}
                 </Text>
                 {meaningFirst && word.pron ? <Text style={{ fontSize: 16, color: C.sub, marginTop: 8 }}>{word.pron}</Text> : null}
@@ -67,7 +69,7 @@ function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; rev
             )}
           </View>
         ) : (
-          <Text style={{ color: C.faint, marginTop: 28 }}>Think of the {meaningFirst ? 'word' : 'meaning'}, then tap to check</Text>
+          <Text style={{ color: C.faint, marginTop: 28, fontWeight: '500' }}>Think of the {meaningFirst ? 'word' : 'meaning'}, then tap to check</Text>
         )}
       </Card>
     </Pressable>
@@ -76,6 +78,7 @@ function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; rev
 }
 
 export default function Review() {
+  const { c: C, s: styles } = useTheme();
   const { data, gradeWord, countPractice } = useStore();
   const { words, settings } = data;
   const [session, setSession] = useState<Session | null>(null);
@@ -136,7 +139,7 @@ export default function Review() {
                   key={grade}
                   title={label}
                   subtitle={grade === 0 ? 'again soon' : formatInterval(nextState(current, grade).interval)}
-                  color={color}
+                  color={C[color] as string}
                   onPress={() => answer(grade)}
                   style={{ flex: 1, paddingHorizontal: 4 }}
                 />
@@ -165,7 +168,7 @@ export default function Review() {
 
         {finished && (
           <Card style={{ alignItems: 'center' }}>
-            <Text style={{ fontSize: 44 }}>🎉</Text>
+            <Ionicons name="trophy" size={44} color={C.hard} />
             <Text style={[styles.h2, { marginTop: 6 }]}>Session complete</Text>
             <Text style={styles.sub}>You went through {session.total} words.</Text>
           </Card>

@@ -19,6 +19,7 @@ import sys
 from pathlib import Path
 
 from pronounce import pronounce
+from sentences import polish, uses
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_NOTES = Path.home() / 'projects/2026/platform-lab/eng-skills'
@@ -27,6 +28,7 @@ SENTENCES = ROOT / 'word-sources/sentences.txt'
 CATEGORIES = ROOT / 'word-sources/phrasal-categories.txt'
 ENRICHED = ROOT / 'word-sources/enriched'
 MEANINGS = ROOT / 'word-sources/meanings.txt'
+TIPS = ROOT / 'word-sources/tips'
 OUT = ROOT / 'src/data/words.json'
 
 MAX_MEANING = 600
@@ -415,7 +417,10 @@ def load_enriched() -> dict[str, dict]:
             elif line.count(' | ') >= 3 and line[0] not in '-=#' and not line.startswith(('use:', 'pron:')):
                 # Compact one-line entry: term | meaning | sentence | sentence
                 term, meaning, *examples = [p.strip() for p in line.split(' | ')]
-                out[norm(term)] = {'term': term, 'usage': '', 'senses': [{'label': '', 'meaning': meaning, 'examples': examples}]}
+                usage = ''
+                if examples and examples[0].startswith('use:'):
+                    usage, examples = examples[0][4:].strip(), examples[1:]
+                out[norm(term)] = {'term': term, 'usage': usage, 'senses': [{'label': '', 'meaning': meaning, 'examples': examples}]}
                 entry = None
             elif entry is None or not line:
                 continue
@@ -433,6 +438,10 @@ def load_enriched() -> dict[str, dict]:
     return out
 
 
+# Entries whose Hindi gloss in the notes means something else.
+WRONG_HINDI = {'consecration', 'moot'}
+
+
 def apply_meanings(words: list[dict]) -> None:
     """Clearer meanings from word-sources/meanings.txt; the notes' Hindi gloss is kept."""
     better = {}
@@ -445,7 +454,7 @@ def apply_meanings(words: list[dict]) -> None:
         m = better.pop(norm(w['term']), None)
         if m:
             hindi = re.search(r'[\u0900-\u097F][\u0900-\u097F\u200c\u200d ]{1,30}', w['meaning'])
-            w['meaning'] = f'{m} ({hindi.group(0).strip()})' if hindi else m
+            w['meaning'] = f'{m} ({hindi.group(0).strip()})' if hindi and norm(w['term']) not in WRONG_HINDI else m
     if better:
         print('! meanings with no matching word:', ', '.join(list(better)[:10]))
 
@@ -460,12 +469,30 @@ def apply_enriched(words: list[dict]) -> None:
             w['senses'], w['usage'] = e['senses'], e['usage']
             # Plain-text versions for the word list, search and editing.
             hindi = re.search(r'[\u0900-\u097F][\u0900-\u097F\u200c\u200d ]{1,30}', w['meaning'])
-            if hindi:  # keep the notes' Hindi gloss next to the English explanation
+            if hindi and norm(w['term']) not in WRONG_HINDI:  # keep the notes' Hindi gloss
                 e['senses'][0]['meaning'] += f' ({hindi.group(0).strip()})'
             w['meaning'] = ' • '.join(s['meaning'] for s in e['senses'])
             w['example'] = '\n'.join(x for s in e['senses'] for x in s['examples'])
     if rich:
         print('! enriched entries with no matching word:', ', '.join(e['term'] for e in rich.values()))
+
+
+def apply_tips(words: list[dict]) -> None:
+    """word-sources/tips/*.txt: "term | how to use it", for words without a detailed entry."""
+    tips = {}
+    for path in sorted(TIPS.glob('*.txt')):
+        for line in path.read_text(encoding='utf-8').splitlines():
+            if ' | ' in line and not line.startswith('#'):
+                term, tip = line.rsplit(' | ', 1)
+                tips[norm(term)] = tip.strip()
+    for w in words:
+        tip = tips.pop(norm(w['term']), None)
+        if tip and not w['senses']:
+            examples = [e for e in w['example'].split('\n') if e]
+            w['senses'] = [{'label': '', 'meaning': w['meaning'], 'examples': examples}]
+            w['usage'] = tip
+    if tips:
+        print('! tips with no matching word:', ', '.join(list(tips)[:10]))
 
 
 def add_categories(words: list[dict]) -> None:
@@ -509,6 +536,8 @@ NOT_WORDS = {
     'miscellaneous notes (uncategorized)', 'praising an essay (examiner feedback phrases)', 'small english improvement',
     'describing a person positively (alternatives to "nice")', 'best strategy on governance', 'opinion/views',
     'what are you so bouncy about ?', 'conflated, conflate', 'conflate',
+    'interesting sentences (vocabulary in context)', 'practice sentences (technical & architectural english)',
+    'spoken english practice (use in meetings)',
 }
 
 
@@ -554,8 +583,12 @@ def main() -> None:
     for key, w in words.items():
         seen_ex: dict[str, str] = {}
         for e in w['examples'] + extra.get(key, []):
-            seen_ex.setdefault(re.sub(r'\W', '', e.lower()), e)
-        w['example'] = '\n'.join(list(seen_ex.values())[:MAX_EXAMPLES])
+            e = polish(e)
+            if e:
+                seen_ex.setdefault(re.sub(r'\W', '', e.lower()), e)
+        # Sentences that actually use the word come first.
+        ranked = sorted(seen_ex.values(), key=lambda e: not uses(w['term'], e))
+        w['example'] = '\n'.join(ranked[:MAX_EXAMPLES])
         w['pron'] = w['pron'] or pronounce(w['term'])
         w['category'] = ''
 
@@ -564,6 +597,7 @@ def main() -> None:
     final = [w for w in final if norm(w['term']) not in NOT_WORDS]
     apply_meanings(final)
     apply_enriched(final)
+    apply_tips(final)
     # The app introduces new words in file order: my list, then the enriched entries, then a stable mix.
     mine = [w for w in final if w['deck'] == 'My list']
     rest = [w for w in final if w['deck'] != 'My list']

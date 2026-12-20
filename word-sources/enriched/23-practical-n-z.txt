@@ -1,0 +1,83 @@
+Nascent | Just beginning to develop | use: formal: a nascent idea, industry. | The project is still at a nascent stage. | It's a nascent technology with big promise.
+Nebulous | Vague and unclear | use: politely criticise unclear goals. | "Improve quality" is too nebulous. | The requirements are still nebulous.
+Niche | A small special area that suits someone | use: find your niche; a niche product. | She found her niche in data quality. | It's a niche tool that few people need.
+Nimble | Quick to move or adapt | use: praise for small teams. | A small team can be more nimble. | We need to stay nimble as plans change.
+Non-starter | An idea with no chance of being accepted | use: blunt business word. | Rewriting everything is a non-starter. | Without budget approval, it's a non-starter.
+Nuance | A small but important difference | use: "There's a nuance here" adds precision in discussion. | There's a nuance you might be missing. | Email often loses nuance.
+Obsolete | No longer used because it is out of date | use: become obsolete. | That library is now obsolete. | Some skills become obsolete quickly.
+Omission | Something left out | use: a polite way to mention a gap. | One omission in the report is the cost. | Sorry, that omission was mine.
+One-off | Something that happens only once | use: "Was it a one-off?" | It was a one-off error. | This is a one-off payment, not monthly.
+Ordeal | A very unpleasant experience | use: "quite an ordeal" about stressful events. | Getting the visa was quite an ordeal. | After that ordeal, I needed rest.
+Outlay | Money spent at the start | use: initial outlay. | The initial outlay is high, but it pays back. | Solar panels need a large outlay.
+Overhaul | A complete check and repair | use: overhaul a system; a major overhaul. | The onboarding process needs an overhaul. | We overhauled the whole dashboard.
+Oversee | To watch over and manage work | use: "I oversee..." sounds senior on a CV. | I oversee three data pipelines. | Who will oversee the migration?
+Overshadow | To make something seem less important | use: passive is common: overshadowed by. | The outage overshadowed a good launch. | Don't let one mistake overshadow your progress.
+Oversight | A mistake from not noticing; also supervision | use: "an oversight on my part" admits a mistake politely. | Sorry, that was an oversight on my part. | The project needs better oversight.
+Palpable | So strong you can almost feel it | use: tension or excitement was palpable. | The tension in the room was palpable. | There was palpable relief when it worked.
+Parity | Equality between two things | use: feature parity, pay parity. | The mobile app needs parity with the web. | The union asked for pay parity.
+Patronizing | Speaking as if others are stupid | use: similar to "condescending". | Please don't be patronizing. | His explanation came across as patronizing.
+Persevere | To keep trying despite difficulty | use: persevere with / in. | English is hard at first; persevere. | She persevered until the test passed.
+Persistent | Continuing without stopping or giving up | use: positive for people, negative for problems. | Be persistent but polite when following up. | We have a persistent memory leak.
+Pervasive | Spread everywhere | use: usually for problems or attitudes. | A culture of blame was pervasive. | Smartphones have become pervasive.
+Pivot | To change direction or strategy | use: pivot to; common in business. | The company pivoted to cloud services. | Let me pivot to the next topic.
+Plight | A very difficult situation | use: the plight of + people. Formal. | The film shows the plight of farmers. | No one noticed the plight of the night team.
+Plummet | To fall very fast | use: prices, sales, morale plummet. | Sales plummeted after the price rise. | Morale plummeted during the layoffs.
+Poised | Ready to do something; calm and confident | use: poised to + verb. | The team is poised to deliver. | She remained poised under pressure.
+Precursor | Something that comes before and leads to another | use: a precursor to. | Small errors were a precursor to the outage. | The pilot is a precursor to a full rollout.
+Predatory | Taking unfair advantage of others | use: predatory pricing, lending. | They were accused of predatory pricing. | Beware of predatory loan apps.
+Presumably | I suppose this is true | use: a polite way to state an assumption. | Presumably you've already tried restarting it? | They'll presumably send the invoice later.
+Pretext | A false reason hiding the real one | use: on/under the pretext of. | He left on the pretext of a phone call. | The audit was just a pretext.
+Proactive | Acting before problems happen | use: a favourite review and interview word. | Please be proactive about risks. | I proactively informed the client.
+Proliferation | A rapid increase in number | use: the proliferation of. | The proliferation of tools is confusing. | We're seeing a proliferation of small services.
+Prompt | Quick, without delay | use: "Thanks for your prompt reply" in emails. | Thank you for your prompt response. | We need prompt action on this.
+Proponent | A supporter of an idea | use: a strong proponent of. Opposite: opponent. | I'm a proponent of writing things down. | She was the main proponent of the change.
+Prowess | Great skill | use: technical prowess; a bit formal. | He showed real technical prowess. | Her prowess in debate is well known.
+Rationale | The reasons behind a decision | use: "What's the rationale?" is excellent in meetings. | What's the rationale behind this change? | Please include the rationale in the document.
+Rant | A long angry complaint | use: "Sorry for the rant." | Sorry for the rant; it's been a long day. | He ranted about the traffic for ten minutes.
+Rebuff | To reject sharply | use: formal: rebuff an offer. | They rebuffed our proposal. | Her offer of help was rebuffed.
+Reciprocate | To give back the same kindness or action | use: "I'd like to reciprocate." | Thanks for your help; I'd love to reciprocate. | Trust is reciprocated when you show it first.
+Reckon | To think or estimate (informal British) | use: "I reckon" = I think. | I reckon we'll finish by Friday. | What do you reckon?
+Refute | To prove something wrong | use: refute a claim with evidence; not just "deny". | The data refutes that claim. | He couldn't refute her argument.
+Relevant | Connected to the topic | use: relevant to; "Is that relevant here?" | Please share only relevant details. | How is this relevant to the problem?
+Reliable | Able to be trusted to work | use: about people, tools, data. | She is the most reliable person on the team. | We need a more reliable network.
+Renege | To break a promise or agreement | use: renege on a deal. Formal. | The vendor reneged on the agreement. | I won't renege on my word.
+Replenish | To fill up again | use: replenish stock, energy. | A walk helps me replenish my energy. | We need to replenish supplies.
+Resentful | Feeling angry about unfair treatment | use: resentful of / about. | He grew resentful of the extra work. | Unfair credit makes people resentful.
+Resourceful | Good at finding ways to solve problems | use: strong praise in reviews. | She's very resourceful when tools fail. | Be resourceful before you ask for help.
+Restless | Unable to relax or stay still | use: feel restless. | I feel restless if I sit all day. | The audience grew restless.
+Retraction | Taking back a statement | use: issue a retraction. | The paper issued a retraction. | I owe you a retraction; I was wrong.
+Revelation | A surprising new fact | use: "It was a revelation" = a pleasant surprise. | Learning about shortcuts was a revelation. | The revelation shocked the team.
+Rhetoric | Persuasive language, often without substance | use: "just rhetoric" means empty talk. | We need action, not rhetoric. | His speech was full of rhetoric.
+Scapegoat | A person unfairly blamed | use: make someone a scapegoat. | The intern was made a scapegoat. | Find the cause, not a scapegoat.
+Scrupulous | Very careful and honest | use: scrupulous about details. | She is scrupulous about data privacy. | Keep scrupulous records.
+Seemingly | As it appears, though maybe not true | use: seemingly small, simple. | A seemingly small change broke it. | He solved it with seemingly no effort.
+Shelved | Put aside for now | use: the project was shelved. | The feature was shelved until next year. | We shelved the idea due to cost.
+Shrewd | Clever and good at judging situations | use: a shrewd move, investor. | That was a shrewd decision. | She's a shrewd negotiator.
+Sloppy | Careless | use: criticise work, not the person. | The report has some sloppy errors. | Sorry, that was sloppy of me.
+Snag | A small unexpected problem | use: "We've hit a snag" is very natural at work. | We've hit a snag with the login. | It went through without a snag.
+Spearhead | To lead a project or effort | use: great CV verb. | I spearheaded the migration project. | Who will spearhead this initiative?
+Splurge | To spend a lot on a treat | use: informal: splurge on. | I splurged on a good chair. | Let's splurge for once.
+Spurious | False or not real | use: technical: spurious alerts, errors. | We are getting spurious alerts. | The claim is spurious.
+Stagnation | A period with no growth | use: career stagnation. | I changed jobs to avoid stagnation. | The economy is in stagnation.
+Staggering | Shockingly large | use: a staggering amount, number. | The cost is staggering. | A staggering 80% never open the report.
+Standstill | A complete stop | use: come to a standstill. | Work came to a standstill during the outage. | Traffic was at a standstill.
+Stint | A period of doing a job or activity | use: a stint at / in. | I did a two-year stint at a startup. | After a short stint in sales, he returned to tech.
+Strive | To try very hard | use: strive to / for; formal. | We strive to reply within a day. | Strive for clarity, not big words.
+Stubborn | Refusing to change your mind | use: also for problems that won't go away. | He's too stubborn to ask for help. | This stubborn bug took three days.
+Substantial | Large or important | use: a smarter "a lot of". | We made substantial progress. | It needs a substantial amount of work.
+Substantiate | To support with proof | use: substantiate a claim. | Can you substantiate that with data? | The complaint was never substantiated.
+Subtle | Small and not obvious | use: the "b" is silent: "SUT-ul". | There's a subtle difference between the two. | His hint was so subtle I missed it.
+Superficial | Only on the surface; not deep | use: superficial knowledge, changes. | I only have a superficial knowledge of it. | The review was too superficial.
+Synergy | Extra benefit from working together | use: business jargon; use sparingly. | There's good synergy between the two teams. | The merger promised synergy but delivered little.
+Tepid | Not enthusiastic; slightly warm | use: a tepid response. | The idea got a tepid response. | The tea has gone tepid.
+Tipping Point | The moment when small changes cause a big one | use: reach a tipping point. | We've reached a tipping point with these delays. | That complaint was the tipping point.
+Traction | Progress or growing acceptance | use: gain / get traction. | The idea is finally gaining traction. | Our app hasn't got much traction yet.
+Trade-off | Giving up one thing to gain another | use: a trade-off between A and B. | There's a trade-off between speed and quality. | Every design has trade-offs.
+Unfazed | Not bothered or worried | use: informal praise for calmness. | She was unfazed by the tough questions. | He carried on, completely unfazed.
+Unorthodox | Unusual; not the normal way | use: a polite word for a strange method. | It's an unorthodox approach, but it works. | His teaching style is unorthodox.
+Upbeat | Cheerful and positive | use: an upbeat mood, message. | Keep the update honest but upbeat. | She sounded upbeat about the results.
+Vague | Not clear or exact | use: "That's a bit vague" asks politely for detail. | Your answer was a bit vague. | I have a vague memory of it.
+Venture | A new business or risky activity; to dare | use: a joint venture; "if I may venture a guess". | It was his first business venture. | If I may venture a guess, it's the cache.
+Vicinity | The area nearby | use: "in the vicinity of" also means "about" for numbers. | Is there a café in the vicinity? | The cost is in the vicinity of ten lakh.
+Wane | To become gradually weaker | use: interest, support wanes. | Interest in the tool is waning. | His enthusiasm never waned.
+Withstand | To survive or resist something difficult | use: withstand pressure, load. | The system can withstand heavy traffic. | Can your argument withstand questions?

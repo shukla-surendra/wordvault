@@ -1,9 +1,10 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useMemo, useState } from 'react';
-import { FlatList, Modal, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { FlatList, Modal, Pressable, ScrollView, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { WordDetail } from '@/components/WordDetail';
-import { C, Chip, Pill, styles } from '@/components/ui';
+import { Chip, Pill, Text } from '@/components/ui';
+import { F, useTheme } from '@/lib/theme';
 import { dueLabel, isDue, statusOf, type WordStatus } from '@/lib/srs';
 import { speak } from '@/lib/speak';
 import { deckCounts, useStore } from '@/lib/store';
@@ -18,7 +19,6 @@ const FILTERS: { key: Filter; label: string }[] = [
   { key: 'learning', label: 'Learning' },
   { key: 'mastered', label: 'Mastered' },
 ];
-const STATUS_COLOR: Record<WordStatus, string> = { new: C.new, learning: C.hard, mastered: C.good };
 
 /** How many words have each non-empty value of `key`, most common first. */
 function countBy(words: Word[], key: 'category' | 'particle'): [string, number][] {
@@ -39,6 +39,8 @@ function ChipRow({ label, items, value, onChange }: { label: string; items: [str
 }
 
 export default function Words() {
+  const { c: C, s: styles } = useTheme();
+  const STATUS_COLOR: Record<WordStatus, string> = { new: C.new, learning: C.hard, mastered: C.good };
   const { data } = useStore();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
@@ -79,7 +81,8 @@ export default function Words() {
             placeholderTextColor={C.faint}
             autoCapitalize="none"
             autoCorrect={false}
-            style={{ flex: 1, paddingVertical: 11, paddingHorizontal: 8, fontSize: 16, color: C.text }}
+            style={{ flex: 1, paddingVertical: 12, paddingHorizontal: 8, fontSize: 16, color: C.text, fontFamily: styles.input.fontFamily }}
+            selectionColor={C.tint}
           />
           {query ? (
             <Pressable onPress={() => setQuery('')} hitSlop={10}>
@@ -126,11 +129,11 @@ export default function Words() {
           return (
             <Pressable
               onPress={() => setEditing(item)}
-              style={({ pressed }) => [styles.card, { marginBottom: 10, padding: 14, opacity: pressed ? 0.7 : 1 }]}
+              style={({ pressed }) => [styles.card, { marginBottom: 10, padding: 16, borderRadius: 18, opacity: pressed ? 0.7 : 1 }]}
             >
               <View style={styles.row}>
                 <View style={{ flex: 1 }}>
-                  <Text style={{ fontSize: 17, fontWeight: '700', color: C.text }}>{item.term}</Text>
+                  <Text style={{ fontFamily: F.display, fontSize: 20, lineHeight: 26, fontWeight: '700', color: C.text }}>{item.term}</Text>
                   {item.pron ? <Text style={{ fontSize: 13, color: C.faint, marginTop: 1 }}>{item.pron}</Text> : null}
                   <Text style={[styles.sub, { marginTop: 2 }]} numberOfLines={2}>
                     {item.meaning || 'No meaning yet — tap to add'}
@@ -142,7 +145,9 @@ export default function Words() {
                   style={{ paddingLeft: 12 }}
                   accessibilityLabel={`Pronounce ${item.term}`}
                 >
-                  <Ionicons name="volume-medium-outline" size={22} color={C.primary} />
+                  <View style={{ width: 38, height: 38, borderRadius: 19, backgroundColor: C.primarySoft, alignItems: "center", justifyContent: "center" }}>
+                    <Ionicons name="volume-medium" size={19} color={C.tint} />
+                  </View>
                 </Pressable>
               </View>
               <View style={[styles.row, { marginTop: 8, gap: 8 }]}>

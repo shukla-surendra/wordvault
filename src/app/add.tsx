@@ -1,7 +1,8 @@
 import { useMemo, useRef, useState, type ComponentRef } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Btn, C, Card, Chip, Field, notify, styles } from '@/components/ui';
+import { Btn, Card, Chip, Field, Text, notify } from '@/components/ui';
+import { useTheme } from '@/lib/theme';
 import { parseBulk } from '@/lib/parse';
 import { normalizeTerm, useStore } from '@/lib/store';
 
@@ -11,6 +12,7 @@ ubiquitous = found everywhere
 serendipity`;
 
 export default function Add() {
+  const { c: C, s: styles } = useTheme();
   const { data, addWords } = useStore();
   const [mode, setMode] = useState<'single' | 'bulk'>('single');
 
@@ -85,6 +87,7 @@ export default function Add() {
                   multiline
                   placeholder={SAMPLE}
                   placeholderTextColor={C.faint}
+                  selectionColor={C.tint}
                   autoCapitalize="none"
                   autoCorrect={false}
                   style={[styles.input, { minHeight: 200, textAlignVertical: 'top', fontSize: 15, marginBottom: 12 }]}
@@ -106,7 +109,7 @@ export default function Add() {
                     const dup = existing.has(normalizeTerm(p.term));
                     return (
                       <View key={i} style={{ paddingVertical: 8, borderTopWidth: i ? 1 : 0, borderTopColor: C.border, opacity: dup ? 0.45 : 1 }}>
-                        <Text style={{ fontWeight: '700', color: C.text }}>
+                        <Text style={{ fontWeight: '700', color: C.text, fontSize: 15 }}>
                           {p.term}
                           {dup ? '  (already saved)' : ''}
                         </Text>

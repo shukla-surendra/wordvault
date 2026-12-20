@@ -3093,3 +3093,61 @@ Issue | We logged the issue and assigned an owner.
 Backlog | We added the request to the backlog.
 steelman (v.) | Try to steelman their argument before replying.
 transfer | Practice only helps if the skill can transfer to real talk.
+# --- Sentence clean-up ---
+Shived | He shived past me in the queue without a word. | Someone shived the chair against the wall.
+Sting | The bee sting hurt for an hour. | Her harsh comment still stings.
+supposedly | He is supposedly an expert, but he couldn't answer. | The shop is supposedly open on Sundays.
+Tumultuous | It has been a tumultuous year for the company. | The winner got tumultuous applause.
+Rust | There is rust on the old gate. | My French has started to rust.
+Complexion | She has a clear complexion. | The new data changes the complexion of the problem.
+Insurrection | The army put down the insurrection. | The history lesson covered a famous insurrection.
+The lion’s share | She did the lion's share of the work.
+Infallible | No tool is infallible, so keep backups. | He is experienced, but not infallible.
+Virulent | It was a virulent strain of flu. | He faced virulent criticism online.
+Squabble | The children had a squabble over the remote. | Let's not squabble about small things.
+Dismembered | The police found the dismembered statue in pieces. | The company was dismembered and sold in parts.
+Throbbing | I have a throbbing headache. | The throbbing music kept us awake.
+Badass | She looked badass in her riding gear. | That was a badass comeback, though "impressive" suits the office better.
+Customer satisfaction score (CSAT) | Our CSAT went up after we cut reply times. | We collect a CSAT rating after every ticket.
+Architecture decision record (ADR) | I wrote an ADR to explain why we chose a queue. | Read the ADR before changing the design.
+Non-disclosure agreement (NDA) | I signed an NDA before seeing the roadmap. | We can't discuss it; there's an NDA.
+Accentutate | The bright scarf accentuates her eyes. | Don't accentuate the negatives in your update.
+Bad Food | The milk smells sour, so throw it away. | The bread had gone stale and mouldy.
+Deposition | He gave a deposition to the lawyers. | The deposition of the king ended the old rule.
+Cling to | Some teams cling to old habits. | She clung to the hope of a second chance.
+Plausible/implausible | That's a plausible explanation for the delay. | His story sounds completely implausible.
+Personally identifiable information (PII) | Never paste PII into a public tool. | We mask personally identifiable information in the logs.
+Indelible | The trip left an indelible memory. | Use an indelible marker on the labels.
+Sly | He gave me a sly smile. | That was a sly way to avoid the question.
+I’m over him / I’m over it / Get over it | It hurt at first, but I'm over it now. | She says she is over him and ready to move on.
+Action points | We left the meeting with three action points. | Please send the action points by evening.
+It might work. | It might work, but let's test it first. | "Should we try it?" "It might work."
+Swashbuckling | He plays a swashbuckling pirate in the film. | She loves swashbuckling adventure stories.
+Cut short | We had to cut short our holiday. | The meeting was cut short by a fire drill.
+Unique selling point (USP) | Our USP is same-day delivery. | What is the unique selling point of your product?
+Honorarium | The speaker received a small honorarium. | There is no salary, only an honorarium.
+Confidante | My sister is my closest confidante. | She needed a confidante she could trust.
+Getaway | We booked a weekend getaway to the hills. | The thieves made a quick getaway.
+Undue pressure | Don't put undue pressure on the new joiner. | He signed under undue pressure.
+Voluble | Our driver was very voluble and never stopped talking. | She becomes voluble when the topic is cricket.
+Petrified | I was petrified before my first speech. | The child stood petrified as the dog barked.
+Howling | We heard a howling dog all night. | A howling wind shook the windows.
+Request for proposal (RFP) | We sent an RFP to four vendors. | The RFP asks for price and timeline.
+Pressure Mount | Pressure is mounting on the team as the date gets closer. | As complaints grew, the pressure began to mount.
+Mean time to recovery (MTTR) | Our MTTR dropped from two hours to twenty minutes. | Good runbooks reduce mean time to recovery.
+Bellwether | This city is a bellwether for the whole election. | Early sign-ups are a bellwether of demand.
+Infatuated | He was infatuated with her for a whole summer. | I'm a bit infatuated with this new tool.
+Say/Suppose | Suppose we miss the date; what happens then? | Say we get ten thousand users tomorrow.
+Signor | "Good evening, Signor Rossi," said the waiter. | In Italy you may hear a man addressed as Signor.
+Modable (Moldable) | Young minds are moldable. | Warm clay is easy to mould.
+Populous | It is the most populous district in the state. | Delhi is a very populous city.
+Dogma | Question the dogma that more hours mean more output. | He rejects any political dogma.
+Succulent | The mango was sweet and succulent. | They served succulent grilled vegetables.
+Stupendous | The view from the top was stupendous. | They made a stupendous effort.
+Junta | The junta took power after a coup. | The military junta banned protests.
+Drap | She draped a shawl over her shoulders. | A flag was draped across the balcony.
+noun(informal) | What is this sticky gunk on the table? | I washed the grime off my hands.
+Ensign | The ship flew its national ensign. | He joined the navy as an ensign.
+Standard operating procedure (SOP) | Follow the SOP when a server fails. | Testing before release is standard operating procedure.
+Rough order of magnitude (ROM) | Can you give me a ROM estimate by Friday? | As a rough order of magnitude, it is months, not weeks.
+confiscate | The guard will confiscate any sharp objects. | The teacher confiscated my phone.

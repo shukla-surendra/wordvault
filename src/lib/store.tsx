@@ -10,7 +10,7 @@ export { normalizeTerm } from './seed';
 const KEY = 'wordvault:v2';
 const OLD_KEY = 'wordvault:v1';
 
-const defaultSettings = (): Settings => ({ newPerDay: 20, meaningFirst: false, decks: null, voice: null, slowSpeech: false });
+const defaultSettings = (): Settings => ({ newPerDay: 20, meaningFirst: false, decks: null, voice: null, slowSpeech: false, theme: 'system' });
 const defaultStats = (): Stats => ({ day: dayKey(), newSeenToday: 0, reviewedToday: 0, streak: 0, lastReviewDay: null });
 const emptyPersisted = (): Persisted => ({ version: 2, userWords: [], progress: {}, hidden: [], settings: defaultSettings(), stats: defaultStats() });
 

@@ -450,7 +450,6 @@ Three-point estimating (PERT) | Estimating with best, likely and worst values to
 At the current burn rate, this trends toward finishing about 15% over the original budget unless we course-correct — here's the specific driver and the option to fix it. | Saying honestly where the cost will end if nothing changes
 Onboarding buddy | A colleague who helps a new person settle in
 It might work. | A phrase for agreeing that something is possible but unproven
-Practice Sentences (Technical & Architectural English) | Sample sentences for explaining technical decisions aloud
 Stodgy | Dull and old-fashioned; of food, very heavy
 Hijack (attention) | To suddenly take control of something, such as your thoughts
 Project charter | The document that officially starts a project and gives the manager authority
@@ -469,7 +468,6 @@ Mugging up | Studying hard by memorising, usually just before an exam (Indian an
 Amputated | Cut off completely
 unbounded | Having no upper limit
 Rolling wave | Planning near work in detail and leaving later work rough until closer
-Spoken English Practice (Use in Meetings) | Sample sentences for speaking in meetings
 Mush | A soft wet mass; also something overly sentimental
 Promiscuity | Having many sexual partners without commitment
 Non-linearly | In a way that grows faster or slower than in a straight line
@@ -594,3 +592,344 @@ Put out | To stop a fire; also to publish, or to annoy or inconvenience someone
 I couldn’t care less | I do not care at all
 Existential | Threatening the very existence of something
 Restraint | Control over yourself; holding back from acting
+# --- Proofread corrections ---
+24/7 | All day, every day; without a break
+A ballpark number / figure / estimate | A rough estimate of an amount
+A slice of the pie | A share of the money, profit or opportunity
+A win-win situation | A situation where everyone involved benefits
+Above board | Honest and legal, with nothing hidden
+Align | To agree on the same goal or approach before acting
+As of yet | Up to now; so far
+ASAP | "As soon as possible": quickly, because it is urgent
+Back to the drawing board | To start again with a new plan because the first one failed
+Behind the scenes | Done in private or out of sight, though others see the result
+Best practice | The method generally accepted as the best way to do something
+Bring to the table | To offer something useful, such as a skill or experience
+Cash cow | A product or business that reliably earns a lot of money
+Close of play | The end of the working day, as a deadline
+Concluding Meeting | The last part of a meeting, used to confirm what was agreed
+Deep pockets | Having plenty of money to spend
+Do you think this will work? | Asking whether someone believes an idea will succeed
+Down the line | At some point in the future
+Drill down into | To examine something in more detail
+Due diligence | Careful checking before making a decision or agreement
+Dynamic | Full of energy and ideas; or constantly changing
+Expedite | To make something happen faster
+Forward planning | Planning ahead for what will be needed later
+From day one | Since the very beginning
+From the ground up | From the very start, building everything from nothing
+Get down to brass tacks | To start discussing the important details or basic facts
+Get down to business | To start the real work after small talk
+Get off the ground | To start successfully, as a project or business
+Get the ball rolling | To start an activity so that it gets moving
+Get up to speed | To learn the latest information you need
+Go belly up | To fail completely and close, as a business does
+Go down the drain | To be wasted or lost
+Go the extra mile | To do more than is expected
+Going forward | From now on
+Golden handcuffs | Large benefits that make it hard for an employee to leave a company
+Golden handshake | A large payment given to a senior person when they leave a job
+Gray area | A situation where the rules or the right answer are not clear
+Hands are tied | You are not free to act because of rules or someone else's decision
+Hit the ground running | To start a new job or project quickly and effectively
+I agree up to a point. | A polite way to agree partly before disagreeing
+I can see some problems with that. | A polite way to raise concerns without rejecting an idea
+I think we + [modal verb] + [verb] | A gentle pattern for giving an opinion or suggestion
+In a nutshell | Very briefly; to sum up
+I’m not really + [adjective] + [noun/pronoun] | A polite pattern for saying you doubt something
+I’m not too keen on + [verb/noun] | A polite pattern for saying you do not like an idea much
+Keep me in the loop | Keep giving me the latest information
+Kickbacks | Secret, illegal payments made in return for business help
+Knuckle down | To start working or studying seriously
+Learning curve | The time and effort needed to learn something new
+Learning the ropes | Learning how a new job or task is done
+Let go | To dismiss someone from a job; or to stop holding on to something
+Let me think about this. | A polite way to take time before answering
+Let’s + [verb] | A positive way to suggest doing something together
+Let’s keep this in mind and come back to it later. | A polite way to postpone an idea you only partly agree with
+Let’s try that. | Agreeing to test an idea, sometimes cautiously
+Long shot | Something with little chance of success, but possibly worth trying
+Making Suggestions | Offering ideas politely in a discussion
+Meetings Phrases | Common phrases for running and joining meetings
+Micromanage | To control every small detail of other people's work
+Need it yesterday | It is extremely urgent
+On a shoestring | With very little money
+On the same page | In agreement or sharing the same understanding
+Overplay your hand | To act too confidently and lose your advantage
+Pass the buck | To blame someone else or avoid responsibility
+Play hardball | To act very toughly to get what you want
+Red tape | Too many official rules that slow things down
+Run around in circles | To stay very busy without making progress
+Sleeping partner | A business partner who invests money but does not manage the business
+Stay ahead of the curve | To stay ahead of others by using new ideas early
+Step up to the plate | To take responsibility when action is needed
+Streamline | To make a process simpler and faster
+Take a bath | To suffer a big financial loss
+Team player | A person who works well with others
+The big picture | The situation as a whole, not just the details
+The bottom line | The most important fact; also the final profit or loss
+The eleventh hour | The last possible moment
+The lion’s share | The largest share
+The wrong end of the stick | A wrong understanding of a situation
+There’s no “I” in team | Success and failure belong to the whole team
+Tighten your belt | To spend less money
+To action/ Actionable | To act on something; "actionable" means it can be acted on now
+To brainstorm an idea | To think of many ideas together before judging them
+To cut corners | To do something cheaply or quickly by lowering the quality
+To keep an eye on the ball | To stay focused on what matters
+To pencil it in | To arrange a date that may still change
+To think outside the box | To find new and unusual solutions
+Touch base | To contact someone briefly
+Upskill | To teach or learn new, higher skills
+Walking papers | A notice that you are being dismissed from a job
+Well, yes and no. | A polite answer meaning you partly agree and partly disagree
+While Someone Joins | Small talk used while waiting for people to join a meeting
+Why don’t we + [verb] | A friendly pattern for making a suggestion
+Word of mouth | Information passed from person to person by talking
+adhoc/unplanned way | Without planning; done only when needed
+Bird Eye approach | Looking at the whole situation from above (usual form: "bird's-eye view")
+Call out/in | "Call out": criticise publicly; "call in": ask someone to come and help
+contrast thoughts, contrasting thoughts | Opposite ideas compared to show a trade-off
+Crashing a wedding | To attend a wedding without being invited
+Down the Street | Further along the same street, or nearby
+Faint Smile | A small, slight smile
+Finger crossed | Said when hoping something will go well (usual form: "fingers crossed")
+Go after/ went after MLOPS | To try hard to get something, such as a role or skill
+I have a lot of runway | Plenty of time or money left before you must stop
+I’m always on the edge | Feeling constantly tense or nervous
+Let's say | To imagine a situation for the sake of discussion
+Like Anything | Very much; intensely (informal Indian English)
+Needle in a haystack | Something extremely hard to find
+per se | By itself; in the basic sense
+Sitcom | A funny TV series with the same characters in different situations
+So to say | In a manner of speaking
+so to say / so to speak | In a manner of speaking
+Surprisingly Happy | Unexpectedly pleased
+take something forward | To continue developing an idea or plan
+Value Proposition | The benefit a product or service promises its customers
+Without further ado | Let's begin without any more delay
+WSR( Weekly Status Report) | A short weekly report of progress, problems and plans
+all the way up | To the very top or the highest setting
+Almost Through/ Almost there | Nearly finished
+Amp up | To increase power, volume or effort
+bang on | Exactly right
+Bark up the wrong tree | To follow the wrong idea or blame the wrong person
+Be stuck in a rut | Stuck in a dull routine with no progress
+Blast Radius | The area affected if something fails or explodes
+bounce around | To move from place to place or job to job
+Break down for | To explain something in simple parts
+Break into(in) vs break through | "Break into": enter by force; "break through": get past a barrier
+Bridge across | To connect two separate things or systems
+Bug out | To leave quickly because of danger (informal)
+Bug you | A polite opening, "I don't want to bug you", meaning "I don't want to disturb you"
+Catch up (with) | To meet someone and exchange news
+Concentrated or Disperse | "Concentrated" is gathered in one place; "disperse" is to spread out
+Cook up | To prepare or make up something quickly
+cozying up | Getting close and comfortable
+crack up | To start laughing uncontrollably
+Cut short | To stop something earlier than planned
+day in and day out | Every day, again and again
+Dolled up | To dress up in a smart or fancy way
+Drop By | To make a short, informal visit
+Epic level | "Epic" (informal): very impressive or huge
+Far from over | Not finished yet; much remains to be done
+Flip a switch | To turn something on or off; to change suddenly
+Forging and Brewing | Shaping metal with heat; also creating a strong relationship or plan
+Fresh out of | Having just recently finished something, or just run out of it
+glory in | To take great pride or pleasure in something
+Gloss Over | To mention something unpleasant only briefly, to avoid dealing with it
+Go full circle | To return to where you started
+have it [done] | To arrange for something to be done, or have it finished ("I'll have it done by five")
+Hold out | To keep something back or refuse to give in; also to last, as supplies do
+Hook Up | To connect a device or system; also, informally, to arrange something for someone
+Iterate on | To improve something through repeated rounds of change
+Jerk around | To waste someone's time or treat them unfairly (informal)
+Lagging behind | Moving or progressing more slowly than others
+Lay behind | To be the hidden reason for something (usual form: "lie behind")
+Lean into | To accept something fully and move forward with it
+Left and right | Everywhere; very often
+Log out | To leave an account or system; in technical use, to write to a log
+Make berth | To bring a ship to its place in a harbour (usual form: "make a berth")
+Mark down | To reduce the price; or to write something down; or to give a lower score
+Mash up | A mix of different things, such as songs or styles
+Messed up | Damaged, confused or badly handled
+Mix up | To confuse two things; or to combine things in the wrong order
+Move Around | To change place often, or to move things around
+Mutton chops | Thick side whiskers on a man's face; also a cut of lamb or goat meat
+Open up | To make something open or available; also to start speaking honestly
+Pass through | To go through a place or a stage without stopping
+Patch in | To connect someone into a call; or to apply a small fix to software
+Pay up | To pay money that you owe, often unwillingly
+Point towards | To suggest that something is true or likely
+Pull in | To attract people; to earn money; or to bring something in from outside
+Push out | To publish or deliver something to users or to another system
+Put Up | To tolerate something unpleasant ("put up with"); also to let someone stay
+Ratting on | Telling on someone; secretly reporting their wrongdoing (informal)
+Roll over | To move on to the next period; or to change things gradually
+Run Out For | To go out quickly to get something
+Run Over | To review something quickly; or to hit someone with a vehicle
+Shimmied out | Wriggled out of tight clothing or a narrow space
+Size out | To grow too big for clothes or a product size
+Spiral down | To get steadily worse; to move downwards in circles
+Strew across | To scatter things untidily over an area
+Sync up | To bring information into line, or to meet to share updates
+To go out with someone | To date someone or be in a romantic relationship
+Traipsing out | Walking somewhere in a tired or unwilling way
+Tune up | To make small adjustments so that something works better
+Vary out | Not a standard English phrase; say "it varies" or "spread out"
+Warm up | To do gentle exercise before activity; or to prepare a system before heavy use
+Warm up to | To start liking or accepting a person or idea
+was not the thing yet | Had not yet become common or popular
+wash up | To wash your hands, or to wash dishes; or to be carried onto a beach
+Write out | To write something in full; also to save data from memory to disk
+Yard sale | A sale of used items at home; in sports slang, a fall that scatters your gear
+You’re preaching to the converted | Saying something to someone who already agrees with you
+Abreast | To keep up with the latest information ("keep abreast of")
+Abyss | A very deep hole; a very bad situation with no end
+Affinity | A natural liking for or connection with something
+Afoot | About to happen or going on, often in secret
+Anchor Point | A fixed reference point that keeps something stable
+Anchorage | A place where ships drop anchor
+Angst | A deep feeling of worry or unease about life
+Apparently | From what you have heard or seen, though it may not be certain
+Apprehension | Fear or worry about something that may happen
+Apprised | To inform someone about something (usual form: "apprise")
+Arse | British rude slang for the bottom, or for a stupid person
+axiom | A statement accepted as true without proof
+Babble | To talk quickly in a way that is hard to understand
+Backdrop | The background of a scene or event
+Behove | It is right or necessary for someone to do something (British spelling of "behoove")
+Bellwether | A person or thing that shows what will happen next
+Binge | To do something, such as eating or watching shows, far too much at once
+blistering | Very intense, very fast or very harsh
+Boastful | Talking about your own success in a proud, annoying way
+boomerange | A curved throwing stick that returns; something that comes back on you (usual spelling: "boomerang")
+Brainchild | A clever idea or project created by a particular person
+breakthrough | An important discovery or sudden progress
+Brick | A block used for building; "a brick" also means a very dependable person
+Bug | To annoy someone; or to hide a listening device
+Cad | A man who treats others badly, especially women (old-fashioned)
+Cadence | The rhythm or regular pace of something, such as speech or meetings
+Capitulate | The act of giving in and stopping resistance
+Capitulation | The act of giving in after resisting
+Cliché | A phrase or idea used so often that it has lost its effect
+Cohort | A group of people who share something, such as a starting year
+Composed | Calm and in control of your feelings
+conceptualize | To form an idea or picture of something in your mind
+Concoct | To invent a story or make something from mixed ingredients
+Consecration | The ceremony that makes something holy
+Contended | Happy and satisfied (usual word: "contented"); "contended" means argued
+Contingency Plan | A backup plan for when something goes wrong
+Contrast | A clear difference between two things
+Conviction | A strong belief; also a court decision that someone is guilty
+Corral | To gather and keep people or animals together
+Curtness | A short, rude way of speaking
+Dearth | A serious lack of something
+Deceased | No longer alive; dead (formal)
+Deck | A ship's floor; a set of cards; or a set of presentation slides
+Delve | To examine or study something deeply ("delve into")
+Derangement | A serious disorder in how the mind or a body part works
+Detour | A longer route taken to avoid something
+Dismay | A feeling of shock and disappointment
+Distinguish | To see or show the difference between things
+Distraught | Very upset and worried
+Ditch | To get rid of or abandon something
+Doldrums | A period with no progress or excitement; a low mood ("in the doldrums")
+Drap | To hang cloth loosely over something (usual spelling: "drape")
+Elegant | Graceful and stylish
+Enlist | To get someone's help or support; to join the army
+Enormity | The very great size or seriousness of something
+Entelechy | The full realisation of something's potential (a rare philosophy word)
+Enthrall | To hold someone's complete attention
+Extrapolate | To estimate something unknown from what you already know
+Fanfare | A lot of public attention or celebration for something
+Fervor | Very strong and passionate feeling
+Flaccidly | In a weak, limp way
+Float | To stay on the surface of water; to suggest an idea
+Fluff | Small soft fibres; also empty, unnecessary content
+Fumble | To handle something clumsily or nervously
+Galvanize | To shock or excite people into taking action
+Get | To receive, obtain or understand something
+gloat | To show unkind pleasure at your success or another's failure
+Grind/Grinding | To work repeatedly and hard at something over a long time
+Groundbreaking | New and very important; doing something not done before
+Gush | To flow out fast; or to praise too much
+Hack | A clever shortcut; or to break into a computer system
+Hamper | To make progress or movement difficult
+Harping | To keep talking about something in an annoying way ("harp on")
+Hedge | To protect yourself against risk or loss
+Hefty | Large, such as a hefty bill; or big and strong
+Honorarium | A payment for a service that is normally given free, such as a talk
+Impending | About to happen, usually something bad
+Impersonate | To pretend to be another person
+Incumbent | Necessary as a duty; also the person who currently holds a position
+Infiltration | Secretly entering or getting through something, little by little
+Ingrain | To fix a habit or belief deeply in someone
+Interlude | A short break between two events
+Interpolate | To insert words or values between others
+Inundate | To flood; to overwhelm with a large amount of something
+Lash | To hit with force; also a sudden strong attack of words
+Lean | Thin and strong; efficient, with no waste
+Leg-up | Help that gives someone an advantage
+Legion | A very large number of people or things; also a Roman army unit
+length and breadth | Every part of a place or subject ("the length and breadth")
+Lest | Formal: "so that something bad does not happen"
+Limbo | An uncertain state of waiting ("in limbo")
+Loin | The lower side of the body; a cut of meat from that part
+Lustre | Shine or glow; also excitement or attraction
+Mandate | An official order, or the authority to do something
+Mantle | A loose cloak; also an important role passed to someone ("take up the mantle")
+Moot | To suggest an idea for discussion
+Narcissist | A person who thinks only of themselves and needs admiration
+Nimble | Quick and able to move or think easily
+Nip | To pinch or bite lightly; also a small cold in the air
+noun(informal) | Informal word for a dirty or sticky substance
+nuances | Small differences in meaning or feeling
+Nudge | A gentle push, or gentle encouragement to do something
+Nugget | A small lump of gold; a small piece of valuable information
+Odds | The chance that something will happen
+overloaded term | A word used with several different meanings
+Oversight | Supervision of work; or a mistake caused by not noticing something
+Overturn | To turn something over; or to reverse an official decision
+Panhandle | To beg for money in public (American)
+Pivot | The central point something turns on; to change direction or plan
+Pontification | Giving opinions in a self-important way
+Predicate | The part of a sentence that says something about the subject
+Pressure Mount | Pressure increases ("pressure mounts")
+Punt | To delay dealing with something (in planning talk: move it to later)
+Pushes you off the cliff | To force someone into a risky situation
+Ramification | A result of an action that causes further effects, often unexpected
+Ramp | A slope joining two levels; also to increase gradually
+Rave | To praise enthusiastically; also to talk wildly
+Raven | A large black bird; also shiny black in colour
+Reins | Straps used to control a horse; control over something ("hold the reins")
+Resort | A holiday place; also a last choice ("as a last resort")
+ridden | Full of or troubled by something ("debt-ridden"); past participle of "ride"
+Rivet | A metal pin that joins plates; to hold someone's full attention
+Rout | A complete and heavy defeat
+Rumble | A low, deep continuous sound
+Sack | A large bag; informally, to dismiss someone from a job
+Savage | Cruel and violent; also wild and untamed
+Say/Suppose | Not correct English; say "say" or "suppose", not both
+Scaffold | To build a basic structure to work from
+Scouting | Going to look for information or talented people
+Scrambling | Climbing with hands and feet; hurrying in a disorganised way
+Signor | An Italian title meaning "Mr"
+Slant | A particular point of view or bias; also a slope
+Sleazy | Dishonest, dirty or sexually unpleasant in behaviour
+Smashing | "Smashing" means breaking with force; in British English also "excellent"
+Soar | To rise very high or very quickly
+Splinter | A thin sharp piece of wood or glass; to break into such pieces
+Squeez | To press something firmly (correct spelling: "squeeze")
+Stalk | To follow someone secretly; also a plant stem
+Stewardess | A woman who serves passengers (old word: say "flight attendant")
+supposedly | As people say or believe, though it may not be true
+Table | British: to propose for discussion; American: to postpone
+Train wreck | A rail crash; informally, a complete disaster
+Trump | To be more important than; to beat
+Upbeat | Cheerful and hopeful
+Wall clock | The real time that passes, as shown on a clock
+Wane | To become gradually weaker or smaller
+Weasel | A small hunting animal; informally, a dishonest person
+Wind whispering | The soft sound of wind, used in poetry
+Withdrawn | Very quiet and not wanting to talk to others
