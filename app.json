@@ -28,6 +28,17 @@
       "expo-status-bar",
       "expo-font"
     ],
-    "scheme": "wordvault"
+    "scheme": "wordvault",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "8c8337da-7fe2-44d5-8a1b-afb2aad53d8f"
+      }
+    },
+    "owner": "surendra.shukla29"
   }
 }
