@@ -1,0 +1,225 @@
+Reactively (assembled) | Opposite of "proactively": preparing evidence only after trouble starts, which looks weaker.
+Antidote (to) | Pattern: "an antidote to boredom". Medical origin, now used for any remedy.
+Primer | Paint layer before the main coat; also a short introduction: "a primer on budgeting".
+Compressible | Describes tasks or schedules that can be shortened, such as "compressible scope".
+Plausible deniability | Politics and office talk: arranging things so no one can be blamed. Usually critical.
+Scoped statement | Limit claims to what is checkable: "the report was late twice in May", not "you're unreliable".
+Asymmetric visibility | One side sees more than the other, as with managers viewing dashboards that staff cannot.
+Taxonomy | Classification system, such as species or tags. Also used for organising knowledge bases.
+Scrutiny | Pairs with "under" or "subject to": "under close scrutiny". Formal.
+Escalation-worthy pattern | HR and management: repeated facts that justify raising an issue, not a single incident.
+humbling | "A humbling experience" teaches you your limits. Positive, slightly painful.
+materially | Formal and legal: "materially different" means in a way that matters.
+erudition | Formal praise for deep learning. Can sound slightly critical when knowledge isn't useful.
+forward-looking | Business: only consider future costs and benefits. Also "forward-looking statements" in company reports.
+Equilibrium | Economics and physics: a stable balance. "Lose your equilibrium" means lose balance.
+Handoff artifact | Document or code passed to the next owner, such as a runbook or design doc.
+Post-mortem | Review after a failure or incident. Medical origin. Often "blameless post-mortem".
+Recruit (a person) | Also means getting volunteers: "recruited her to help with the demo".
+I follow your line of thought | Polite way to show understanding in meetings: "I follow your line of thought, but..."
+Mock | Practice run: "mock interview", "mock exam". Also to ridicule someone.
+second-order effect | Systems thinking: the consequence of a consequence, such as congestion after building roads.
+Negative reinforcement | Behaviour increases because an unpleasant thing stops. Not the same as punishment.
+death spiral | Business or tech phrase: each response makes things worse, like falling sales and price cuts.
+Pressure-test | Challenge an idea before relying on it, as engineers test pipes and teams test plans.
+time-box | Agile: fix a maximum time for work. "Time-box it to two hours."
+Self-integrity | Claude Steele's term: your sense of being a good, capable person. Threats trigger defensive behaviour.
+Causal weighting | Deciding how much each factor contributed to a failure. Affects whom or what you blame.
+Minimizer | Words like "just", "only" or "merely" shrink importance: "it's just a small change".
+Adversarial | Opposed in spirit: "an adversarial relationship". Also AI: "adversarial examples".
+groupthink | Irving Janis term: teams agree too quickly and silence doubts. Often in decision failures.
+Impasse | Deadlock in talks: "reach an impasse". Needs a mediator or new option.
+Good faith / bad faith | "Act in good faith" means honest intent. "Bad faith" means pretending while pursuing hidden aims.
+Appeal to the head and the heart | Kotter's change advice: combine facts with emotional stories.
+uninvited | "Uninvited advice" or guests. Slightly negative: not asked for.
+Land (an explanation) | "Did that land?" asks if the listener understood. Also: "land the plane" means finish well.
+Constructive dismissal | Employment law: forcing someone to quit by making conditions unbearable. Legally significant.
+A ladder to climb (once) | Metaphor: careers aren't a single climb; revisit your goals regularly.
+Low-accountability environment | Workplaces where bold talk beats evidence, so mistakes go unchecked.
+Losing one's footing | Idiom: slipping literally, or losing confidence and track of your argument.
+Trade-off statement | When agreeing to extra work, say what moves: "I can take this if the migration slips a week."
+Disguised as | "A complaint disguised as a question." Suggests hidden intent.
+Massed practice | Cramming. Spaced practice over days is more effective for long-term memory.
+Outside view / inside view | Kahneman's forecasting: compare with similar past projects (outside) rather than your plan (inside).
+Optionality | Finance and strategy: keeping choices open. "Preserve optionality" avoids premature commitment.
+Diagnostic | Medical and business: helps identify the real problem. "A diagnostic test or question."
+Converges | Different paths meet at one point: "the findings converge". Opposite is "diverges".
+Sprawl (into) | Unplanned spread: "urban sprawl" or "the project sprawled into new areas".
+Downgrade trigger | A pre-set condition, such as "two missed milestones", that automatically lowers a status.
+Gantt chart | Project schedule of horizontal bars named after Henry Gantt; shows tasks over time.
+Error bars | Lines on a chart showing uncertainty: use them to avoid false precision.
+Sprint | Agile: one to four weeks of work. Also a short, fast run.
+Passive consumption | Watching tutorials without practising. Learning needs active use.
+reference class | Forecasting: choose similar past cases as a baseline, such as previous software migrations.
+Filler | Words or content that only pad: "filler words" like "um" or "basically".
+Reflexive | Automatic reaction: "a reflexive apology". Not the same as "reflective".
+prior | Bayesian reasoning: your belief before new evidence. "Update your priors."
+Flying blind | Acting without data or feedback. Aviation idiom for lacking instruments.
+Diligence | Careful work: "due diligence" is investigation before a deal or hire.
+Structural self-defense | Protect yourself by changing rules and incentives, not by arguing with individuals.
+Capacity ledger | A visible list of committed work so new requests are checked against real capacity.
+Land it | Finish the explanation with a clear takeaway: "Let me land it: ship Tuesday."
+Curse of the obvious | Not stating what seems clear to you but isn't clear to others. Related: curse of knowledge.
+Deflating (of a framework) | Making a big model sound less magical: "the framework is just a checklist".
+Hero behavior | Visible one-person rescues that hide structural problems and don't scale.
+adaptive system | Complex system that changes in response to interventions, such as markets and teams.
+Probabilistic cost | A cost that happens only with some chance, like an outage; use expected value.
+Values affirmation | Psychology exercise: write about a core value to lower defensiveness under threat.
+Diagnostic question | One question that splits two explanations: "Is it slow for everyone or only some?"
+Proceduralization | Skills become automatic after repeated practice, like driving or touch typing.
+ROI | Return on investment: benefit divided by cost, often a percentage. Used in business cases.
+Complacency | Comfortable inaction that hides risk: "complacency is the enemy". Common in change management.
+Senior-sounding | Describes clear, decisive wording rather than hesitant phrasing. Be careful not to bluff.
+Wearing two outfits | One root cause appears as two different symptoms, so fixing one may solve both.
+Defensible | Able to withstand criticism: "a defensible estimate" with reasoning to back it.
+Corrosive | Slowly damaging: "a corrosive culture" or "corrosive distrust". From chemistry.
+Point estimate | A single number, such as "10 days", without range. Add a range to show uncertainty.
+Tacit | Unspoken but understood: "tacit approval" and "tacit knowledge".
+I see where you're going (with this) | Spoken phrase to show you anticipate the conclusion. Useful in meetings.
+Derailment | Train image: a talk or meeting goes off topic. Also career derailment.
+Scope reduction | Quiet loss of duties, access or visibility, sometimes a sign of being pushed out.
+tail outcome | Rare extreme result: "tail risk" in finance means unlikely but severe events.
+Primary contributor | The person who did the main work, who should receive credit in reports.
+Manufactured (conflict) | Created or exaggerated on purpose, such as a staged argument to look decisive.
+Re-glance | Ability to look back at a diagram or text. Speech can't be re-glanced, so repeat key points.
+Discretionary effort | Extra effort beyond requirements. Engaged employees give it; demeaning cultures lose it.
+no stake | "I have no stake in this" means no personal gain or loss. Signals neutrality.
+earn its keep | Informal idiom: justify its cost: "every tool must earn its keep".
+Binary framing | Seeing only two sides, such as "us or them". Often hides better middle options.
+Superseded | Replaced by something newer: "superseded by version 2". Formal.
+Piecemeal | Done bit by bit without a plan: "piecemeal reforms".
+Statistically invisible | A pattern too faint to see in one case but clear across many.
+Ultralearning | Scott Young's term for intense self-directed learning projects.
+sail through | Informal: pass easily: "sailed through the interview" or review.
+Drift | Slow unnoticed change: "model drift", "scope drift", "drift away from the plan".
+Gesture at (vaguely) | Point loosely towards something without specifics: "gestured at a solution".
+The main event | Boxing and wrestling term: the headline fight. Also the key part of any meeting.
+Charter | Document defining a team's purpose and authority. Also a hired flight or boat.
+Hedge (a risk) | Finance: offset a risk with a counter-position. Everyday: avoid committing fully.
+Reckoning | A day of reckoning: when consequences finally arrive. Serious tone.
+Moving the goalposts | Changing the rules after someone meets them. Football idiom, criticism.
+The crux | The deciding point of an issue: "the crux of the matter". Pronounced "cruks".
+Hand-waving | Vague argument without proof: "That's just hand-waving". Informal criticism.
+Deferred cost | Cost paid later, or only if something happens. Like technical debt.
+Hindsight bias | After the outcome, it looks obvious. Reviews should judge by what was knowable then.
+telegraphic | Extremely brief style: "Arrived. All well." Used for notes and old telegrams.
+Transplant | Move something into a new setting; medical organ transplant is the best-known use.
+Least charitable interpretation | Assuming the worst intent. Opposite: principle of charity.
+Scar tissue | Healing tissue; figuratively, hard lessons from failure: "scar tissue from the last outage".
+Headline (fact) | The key fact first, like a news headline: "Headline: launch moves to May."
+Resentment | Long-lasting bitterness: "build resentment" or "harbour resentment".
+Undersell | To make something sound less valuable: "undersell yourself" in interviews.
+Least privilege | Security principle: give only the access needed for the job.
+path of least resistance | Taking the easiest route; often leads to default habits.
+Working memory | Short-term mental workspace: about four items at a time. Keep slides simple.
+Redundant verification | Check a fact from two independent sources before relying on it.
+Evasive | Avoids direct answers: "evasive replies" make listeners suspicious.
+Unrecoverable moment | An event or comment that can't be reconstructed later by absent people; record it.
+Self-fulfilling dynamic | Reactions create evidence for the original fear, as with "he is lazy so I micromanage".
+verdict | Court decision; also a final opinion: "the verdict is in".
+Cousin (framework) | A closely related model: "RACI's cousin is RAPID".
+debias | Reduce systematic error with checklists, base rates and independent review.
+Left holding the bag | Idiom: stuck with the blame or cost others avoided.
+A tell | Poker term: unintended sign of true feelings, like a nervous cough.
+Bone conduction (vs. air conduction) | Why your recorded voice sounds odd: you hear yourself through your skull too.
+Over-index (on) | Give something too much weight: "over-index on the latest data".
+Existential freight | Heavy meaning given to a small event, such as treating one failed test as proof you're incompetent.
+Restraint | Self-control: "show restraint" in anger or spending. Also a safety device.
+Statement of work (SOW) | Contract document listing deliverables, timelines and costs, used with vendors.
+Precondition | Must be true first: "a precondition for success". Often legal or technical.
+Race condition | Software bug where result depends on timing of two actions, such as two writes.
+Five Forces | Porter model: rivalry, new entrants, substitutes, buyer power and supplier power.
+Blameless postmortem | Incident review focused on system causes and learning, not punishing people.
+gotcha | Hidden trap or trick question: "watch out for gotchas" in setup guides.
+local optimization | Each team improves its own metric and the whole system gets worse.
+Big-bang (cutover) | Switch everything at once on one day. Risky compared with phased rollout.
+field guide | Practical handbook for identifying things, like birds; also used for workplace guides.
+Training/serving skew | ML issue: features computed differently in training than in production.
+Stakeholder mapping | Listing people by influence and interest before a decision or launch.
+Collapse (into a list) | Structure disappears when an argument becomes a flat list of bullets.
+Nest | Fit inside: "nested folders", "nested comments". Also a bird's home.
+Happy path | Software testing: the case where everything works. Also test "unhappy paths".
+Instructive | Teaches a lesson: "an instructive failure". Formal-ish praise.
+the itch to compress | The urge to shorten writing too far, which can remove needed explanation.
+Tell | Poker sign that reveals feelings; also verb: "tell on yourself".
+Polished | Neat and refined: "a polished presentation". Opposite: rough or raw.
+Anchor (anchoring) | First number sets expectations in a negotiation. Counter with your own anchor.
+Antidote | Remedy for poison or problems: "the antidote to burnout is rest and boundaries".
+slow variable | Hidden factor that changes gradually, like trust or technical debt, but decides long-term outcomes.
+Solution in search of a problem | Idiom: a tool or plan with no clear need. Common critique of new tech.
+Re-narrate | Retell events without adding information, common when stalling in a meeting.
+Compound (verb) | "Compound the problem" worsens it; "compound interest" grows on itself.
+Salient | Most noticeable: "salient points". Also psychology: stands out in memory.
+Damage limitation | Reduce harm: "damage limitation mode" after a public mistake.
+chronic | Long-lasting: "chronic illness", "chronic understaffing". Opposite: acute.
+PI planning | SAFe: quarterly planning event where teams align on goals and dependencies.
+Credit relay (without contribution) | Passing on others' work as your own update; unfair credit-taking.
+Ascetic | Lives simply, avoiding luxury, often for spiritual reasons. Adjective and noun.
+Single point of failure (SPOF) | Reliability term: one component whose failure stops everything, such as a single database.
+Unpriced resource | Something free to the user but costly to others, such as a colleague's attention.
+Triple constraint | Project management triangle of scope, time and cost: change one and others shift.
+Land (a point/disagreement) | Make your point understood: "I tried to land the feedback gently".
+Goodhart's law | "When a measure becomes a target, it ceases to be a good measure."
+Notoriously | Famous for something bad: "notoriously difficult to estimate".
+Self-serve | You do it yourself without help: self-serve analytics or checkout.
+Political conflict (vs. technical) | Disagreement about power or incentives, not facts. Needs negotiation, not more data.
+Institutionalised | Built into standard procedure. In British spelling with "s"; also means placed in a care facility.
+Payback | Time to recover cost: "payback period". Also revenge in informal speech.
+accrete | Grow by slow additions: dust accretes, so do features.
+launder (a fact into an opinion) | Disguise status by rewording: presenting a guess as established fact.
+Skip-level | Meeting with your manager's manager. Useful for escalation when direct relationships fail.
+Change order | Formal contract amendment adding or changing scope, often with extra cost.
+Line of thought | Sequence of connected reasoning: "I lost my line of thought".
+shadow infrastructure | Unofficial tools or servers created to avoid official processes. Risky for security.
+Altitude | Level of detail a role works at: strategy (high) or execution (low).
+Deferral (unfulfilled) | "Let's circle back" with no follow-up quietly kills a request.
+Starve | Deny resources: "starve a project of funding". Also "starved of attention".
+Aggregate pattern | A trend visible only across many small events.
+Positioning | Shaping perception: "positioning yourself for promotion". Can be self-serving.
+Managerial "I" / royal "we | "We decided" can hide who actually did it. Be clear who owns the decision.
+Manoeuvre | British spelling of "maneuver": a skilful planned move, often political.
+Zoom in / zoom out | Shift between detail and big picture when presenting.
+ground truth | The real, verified data used to check estimates or models.
+Back to back | Meetings or events with no break: "back-to-back calls all day".
+unbounded | No limit: "unbounded growth" or an "unbounded queue" in software.
+RACI | Matrix of Responsible, Accountable, Consulted, Informed roles, used to clarify ownership.
+Decision laundering | Hiding who decided so no one is accountable.
+discriminating test | A test whose result differs between hypotheses and therefore tells them apart.
+Paved road | Supported default tools and processes that make the right path the easy one.
+Structural vaccine | A routine rule, like pre-reads or blameless reviews, that prevents harmful patterns.
+Triage | Medical origin: prioritise by urgency. "Bug triage" decides which bugs get fixed first.
+free lunch | From "There's no such thing as a free lunch": every benefit has a cost.
+Fused | Joined into one: "fused roles" combine responsibilities. Also "fuse" in electrical systems.
+Vantage point | Place with a good view, or perspective: "from my vantage point".
+Dodging | Avoiding: "dodge the question" or "dodge a bullet" (narrowly escape).
+Transient | Short-lived: "transient errors" in software or "transient workers".
+Exhortation | A strong urging, like "work harder". Alone, it rarely changes behaviour without structure.
+Chased (time) | "Chasing time" feels rushed, unlike calmly planned time.
+Standoff | Deadlock where neither side moves: "a standoff over budgets".
+Pre-read / briefing doc | Material sent ahead of a meeting so discussion starts informed.
+Constructive confrontation | Intel's Andy Grove idea: argue about substance with respect while staying open to being wrong.
+hedge (v.) | Qualify statements with "maybe" or "perhaps". Overuse weakens authority.
+Load-bearing (content) | A paragraph or fact that everything else depends on; don't cut it.
+red-team (v.) | Attack your own plan like an adversary would, to expose weaknesses.
+Throwing it over the wall | Handing off work without context: "Dev threw it over the wall to ops."
+Information asymmetry | One party knows more, as sellers often do. Central to economics.
+Mandate clarity | Clear authority and scope for a role, avoiding turf wars.
+Connection-pool exhaustion | Software failure when all database connections are in use, causing timeouts.
+Credibility scar | Lasting damage to reputation after a visible mistake, often larger than the error.
+Convergent signal | Several independent clues pointing to one conclusion; stronger evidence.
+Asshole tax | Hidden costs of tolerating toxic people: turnover, silence, lost trust. Rude word; use with care.
+premium | Insurance payment; also higher price for quality: "pay a premium" for the best.
+Stress-test | Push a system to its limits. Banks use stress tests on finances.
+Stalling | Delaying deliberately, in a speech or negotiation: "He's stalling for time."
+inside view | Judging by your own plan's details; usually too optimistic.
+all-clear | Signal that danger is over: "sounded the all-clear".
+Half-life (of a skill) | Time for a skill's value to halve. Technology skills often decay faster than principles.
+Sign-off | Formal approval, as in "legal sign-off". Also the closing line of an email.
+vanishingly rare | Extremely rare; almost zero. Strong emphasis in writing.
+Highest-leverage | The action with the best return: "the highest-leverage fix".
+Epistemic status | A label showing how sure you are: "guess", "hypothesis", "tested". Popular in online writing.
+Well-specified | Clear enough that you can check whether a solution is correct.
+Contaminate | Spoil by mixing: "contaminated water" or "contaminated data".
+outsource (fig.) | Pass to others: "outsource your thinking". Business: use external suppliers.
+Compounds | Grows on itself: "interest compounds". "Compounds the problem" makes it worse.
+Accountability transfer | Pass responsibility with authority, so the new owner can act and answer.

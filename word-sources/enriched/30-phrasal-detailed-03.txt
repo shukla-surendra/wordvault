@@ -1,0 +1,463 @@
+## Trade off
+use: As a verb it is two words: "trade off". As a noun it is "trade-off" or "tradeoff". Used when you give up one good thing to get another.
+= Balance against each other: to accept less of one thing to gain another
+hi: एक चीज़ छोड़कर दूसरी पाना, दोनों को तौलकर संतुलन बनाना
+- We traded off consistency for availability given our use case.
+- Every architecture decision trades off something.
+syn: balance, weigh, exchange, compromise
+pairs: trade off speed for quality, trade off cost against quality, a trade-off, trade off one thing for another
+vs: trade off: give up one thing to gain another. | trade in: give an old item as part payment. | trade on: take advantage of something.
+related: compromise, balance, sacrifice, weigh up
+
+## Dip into
+use: Used for taking a small amount of money or reading a little of something. It suggests a light, partial use.
+= Use a small amount of a resource: to take some of it
+hi: किसी संसाधन या धन का थोड़ा हिस्सा इस्तेमाल करना
+- We dipped into the reserve budget to cover the unexpected overage.
+- She dipped into her savings to pay for the repair.
+= Read a little: to look at a book or subject briefly
+hi: किसी किताब या विषय को थोड़ा-थोड़ा पढ़ना या देखना
+- He dipped into the documentation just enough to get started.
+- I like to dip into poetry before bed.
+syn: draw on, tap into, use (resource) | browse, skim, sample (read)
+pairs: dip into savings, dip into a book, dip into the budget, dip into your pocket
+vs: dip into: use or read a little. | dig into: examine deeply. | delve into: explore in detail.
+related: draw on, tap into, browse, sample
+
+## Carry over
+use: Common in accounting, leave policies and school. It means moving something into the next period, or letting a feeling spill into another area.
+= Move to the next period: to transfer something to a later time
+hi: किसी चीज़ को अगले समय या खाते में आगे ले जाना
+- The unused vacation days will carry over to next year.
+- We'll carry over the budget from last quarter.
+= Continue in another area: for a feeling or habit to spread
+hi: किसी भावना या आदत का दूसरी जगह तक पहुँच जाना
+- His stress from work carried over into his home life.
+- The skills carry over to other sports.
+syn: transfer, roll over, move forward, bring forward
+pairs: carry over to next year, carry over a balance, carry over into, a carryover
+vs: carry over: move to a later time or area. | carry on: continue. | carry out: perform.
+related: roll over, transfer, forward, bring forward
+
+## Work on
+use: Very common. It means spending effort on a task or on improving a skill. It can also mean trying to persuade someone, as in "I'm working on him".
+= Spend effort on something: to try to improve or complete it
+hi: किसी चीज़ को सुधारने या पूरा करने पर मेहनत करना
+- I'm working on a new presentation.
+- She's working on her English.
+= Try to persuade: to influence someone gradually
+hi: किसी को धीरे-धीरे मनाने की कोशिश करना
+- I'm working on my dad to let me borrow the car.
+- She worked on him until he agreed.
+syn: improve, develop, tackle, practise (effort) | persuade, influence (persuade)
+pairs: work on a project, work on a problem, work on your skills, work on someone
+vs: work on: spend effort on something. | work out: solve, exercise, or succeed. | work through: deal with a problem step by step.
+related: tackle, practise, improve, develop
+
+## Catch up (with)
+use: Used for reaching someone ahead of you, finishing delayed work (catch up on), or meeting a friend to talk (catch up with). The preposition changes the meaning.
+= Reach the same level: to get to where others are
+hi: आगे चल रहे लोगों के बराबर पहुँच जाना
+- She runs fast; I couldn't catch up.
+- Sales are catching up with last year's.
+= Do delayed work: to finish what you missed
+hi: छूटा हुआ काम पूरा करना
+- I missed class, so I need to catch up on homework.
+- He caught up on sleep over the weekend.
+= Meet and share news: to talk after some time apart
+hi: काफ़ी समय बाद मिलकर हाल-चाल जानना
+- Let's catch up sometime!
+- I caught up with an old friend yesterday.
+syn: draw level, close the gap (reach) | make up, finish (delayed work) | reconnect, chat (meet)
+pairs: catch up with someone, catch up on work, catch up on sleep, let's catch up
+vs: catch up with: reach someone or meet them. | catch up on: do what you missed. | keep up: stay at the same level.
+related: keep up, reconnect, make up for, close the gap
+
+## Weaned off
+use: The base verb is "wean off" and "wean someone off something". It is used for slowly stopping a habit, a drug or a dependence.
+= Gradually stop: to slowly give up something you depend on
+hi: किसी आदत या दवा पर निर्भरता धीरे-धीरे कम करके छोड़ना
+- I'm gradually weaning myself off cigarettes.
+- The doctor tried to wean her off sleeping pills.
+= Stop giving milk: to end a baby's reliance on breast milk
+hi: बच्चे का माँ के दूध पर निर्भर रहना धीरे-धीरे छुड़ाना
+- She weaned the baby off milk at one year.
+- The calf was weaned off its mother.
+syn: ease off, cut down, withdraw, phase out
+pairs: wean off a habit, wean off medication, wean off coffee, wean yourself off
+vs: wean off: reduce gradually. | quit cold turkey: stop all at once. | phase out: stop using something in stages.
+related: cut down, taper off, phase out, ease off
+
+## Act upon
+use: Formal or semi-formal. It means to do something because of information, advice or a rule. "Act on" is the more common form.
+= Take action because of: to respond to advice or information
+hi: किसी सलाह या जानकारी के आधार पर कदम उठाना
+- Ram always acts upon my advice, even when he doesn't fully agree.
+- We acted upon the alert immediately instead of waiting.
+syn: act on, follow, respond to, heed
+pairs: act upon advice, act upon information, act upon a warning, act upon a request
+vs: act upon: take action because of something. | act on: the same and more common. | act out: perform or express through behaviour.
+related: act on, heed, follow, respond to
+
+## Wind up
+use: Informal. It means finally be in a situation, often unplanned. In British English it can also mean to tease or annoy someone, and to close a business.
+= End up: to finally be in a situation
+hi: अंत में किसी स्थिति में पहुँच जाना
+- If you keep doing that, you'll wind up in trouble.
+- We wound up staying longer than planned.
+= Finish: to bring something to an end
+hi: किसी चीज़ को खत्म करना या समेटना
+- Let's wind up the meeting.
+- They wound up the company last year.
+= Tease or annoy: to provoke someone (British)
+hi: किसी को चिढ़ाना या भड़काना
+- He's just winding you up.
+- Don't let her wind you up.
+syn: end up, land up (end up) | conclude, close, finish (finish) | tease, annoy (British)
+pairs: wind up in trouble, wind up a meeting, wind up a company, wind someone up
+vs: wind up: end up, finish, or tease. | wind down: slowly reduce activity or relax. | end up: nearly the same as wind up in the first sense.
+region: British speakers also use "wind someone up" to mean tease or irritate them.
+related: end up, conclude, close, wind down
+
+## Shop around
+use: Used for comparing prices or services before you buy or choose. It does not need a shop: you can shop around for a bank or a job.
+= Compare options: to look at several choices before deciding
+hi: फ़ैसले से पहले कई विकल्पों या कीमतों की तुलना करना
+- Shop around before buying a new phone.
+- We shopped around for a few weeks before settling on this vendor.
+syn: compare, look around, browse, check prices
+pairs: shop around for a deal, shop around for insurance, shop around before buying, shop around for the best price
+vs: shop around: compare options before choosing. | window-shop: look without buying. | browse: look casually.
+related: compare, look around, price up, hunt for
+
+## Loop back
+use: Common at work. It means returning to a topic or a person later, often after getting more information. Similar to "circle back".
+= Return to a topic: to come back to something later
+hi: किसी विषय पर बाद में लौटकर चर्चा करना
+- Let's loop back to this point after lunch.
+- I'll loop back with you once I get the data.
+syn: circle back, revisit, come back to, follow up
+pairs: loop back to, loop back later, loop back with you, loop back on the issue
+vs: loop back: return to a topic later. | loop in: include a person in a message. | loop out: remove someone from a message.
+related: circle back, revisit, follow up, loop in
+
+## Pin down
+use: Used for finding out something exact, or for making someone give a clear answer or commit. It also describes holding a person or thing in place.
+= Identify exactly: to find out the precise fact or cause
+hi: किसी बात या कारण को ठीक-ठीक पहचानना
+- It took two days to pin down the exact commit that introduced the regression.
+- We still haven't pinned down why the job fails.
+= Make someone commit: to get a clear answer from them
+hi: किसी से साफ़ जवाब या पक्का वादा निकलवाना
+- I couldn't pin him down on a date.
+- She's hard to pin down on prices.
+= Hold in place: to stop someone from moving
+hi: किसी को जकड़कर हिलने न देना
+- The soldiers were pinned down by gunfire.
+- He pinned his opponent down.
+syn: identify, determine, pinpoint, establish (identify) | tie down, commit (commit) | trap, immobilise (hold)
+pairs: pin down the cause, pin down a date, hard to pin down, pin someone down
+vs: pin down: identify exactly, make someone commit, or hold in place. | pin up: attach to a wall. | nail down: finalise something.
+related: pinpoint, nail down, determine, tie down
+
+## Point to
+use: In normal English it means indicate or show evidence. In networking and software it means set a name or setting to refer to a target.
+= Indicate: to show or suggest something
+hi: किसी बात की ओर संकेत करना या सबूत देना
+- All the evidence points to a software bug.
+- The signs point to a recovery.
+= Direct to a target: to make a name or setting refer to a service
+hi: किसी डोमेन या सेटिंग को किसी सेवा की ओर निर्देशित करना
+- We pointed the domain to the new load balancer during the cutover.
+- The client points to a staging endpoint by default.
+syn: indicate, suggest, show, signal (indicate) | direct, map, route (target)
+pairs: point to evidence, point to a problem, point a domain to, point to the cause
+vs: point to: indicate or direct. | point at: aim a finger or object. | point out: draw attention to something.
+related: indicate, suggest, redirect, map to
+
+## Batter Down
+use: Mostly literal: breaking a door by hitting it. Figurative use means overcoming objections by sheer force of argument.
+= Break by hitting: to hit something until it falls
+hi: किसी चीज़, जैसे दरवाज़े, को बार-बार मारकर तोड़ देना
+- The police battered down the door during the raid.
+- The storm battered down the fence.
+= Overcome resistance: to win by forceful repeated arguments
+hi: ज़ोरदार तर्कों से विरोध को हरा देना
+- She battered down every objection with strong, well-prepared arguments.
+- He battered down their resistance.
+syn: break down, smash, knock down (break) | overcome, crush, overwhelm (resistance)
+pairs: batter down a door, batter down resistance, batter down defences, batter down objections
+vs: batter down: break or overcome by force. | knock down: make something fall. | break down: stop working, or break a door.
+related: smash, break down, overwhelm, demolish
+
+## Kick off
+use: Used for starting a meeting, project, event or pipeline. It comes from the first kick in football. A "kick-off" is the noun.
+= Begin: to start a meeting, event or process
+hi: किसी बैठक, परियोजना या प्रक्रिया की शुरुआत करना
+- Let's kick off the sprint planning at 10am.
+- The nightly pipeline kicks off automatically at midnight.
+= Start a football match: to take the first kick
+hi: फुटबॉल मैच की पहली किक मारकर शुरू करना
+- The match kicks off at three.
+- Brazil kick off against Chile.
+syn: begin, start, launch, open
+pairs: kick off a project, kick off a meeting, kick off the season, a kick-off meeting
+vs: kick off: begin. | kick in: start to take effect. | kick out: force someone to leave.
+origin: From football, where the game begins with a kick from the centre spot.
+related: start, launch, get going, open
+
+## Strike up a conversation
+use: A fixed phrase. It is about starting talk with a stranger or acquaintance, usually in a friendly way. You can also "strike up a friendship" or "strike up the band".
+= Start talking with someone: to begin a chat, especially with a stranger
+hi: खासकर अजनबी के साथ बातचीत शुरू करना
+- I struck up a conversation with the guy next to me on the flight.
+- She can strike up a conversation with anyone.
+syn: start a conversation, begin chatting, open a conversation, engage
+pairs: strike up a conversation, strike up a friendship, strike up a chat, strike up with a stranger
+vs: strike up: begin a conversation or friendship. | strike out: fail, or set off on your own. | strike down: defeat or declare void.
+related: start talking, chat up, open a conversation, make small talk
+
+## Talk over
+use: Used for discussing something in order to decide or understand. It is most common with "it" or "this".
+= Discuss to reach an agreement: to go through a matter with someone
+hi: किसी बात पर चर्चा करके साझा समझ बनाना
+- Let's talk it over before you commit to the new architecture.
+- He talked the proposal over with his manager.
+= Speak while another speaks: to interrupt (rare)
+hi: किसी के बोलते समय उसके ऊपर बोलना
+- Don't talk over me.
+- The speakers kept talking over each other.
+syn: discuss, go over, thrash out, debate
+pairs: talk it over, talk over a plan, talk over the options, talk over dinner
+vs: talk over: discuss. | talk through: explain step by step. | talk down to: speak as if someone is less clever.
+related: discuss, go over, thrash out, talk through
+
+## Set out
+use: Used for starting a journey, for planning to achieve something, and for presenting information in order. The pattern "set out to do something" is common.
+= Begin a journey: to start travelling
+hi: यात्रा पर निकलना
+- We set out from New York on Friday for Egypt.
+- They set out at dawn.
+= Aim to do: to start with an intention
+hi: किसी उद्देश्य के साथ काम शुरू करना
+- She drew up a plan of what her organisation should set out to achieve.
+- He set out to prove it was possible.
+= Present clearly: to explain or arrange in order
+hi: बातों को क्रम से साफ़ प्रस्तुत करना
+- The report sets out the main findings.
+- The contract sets out each party's duties.
+syn: depart, leave, start off (journey) | aim, intend, plan (aim) | state, lay out, present (present)
+pairs: set out on a journey, set out to prove, set out the terms, set out in detail
+vs: set out: begin a journey, aim, or present clearly. | set off: start a journey, or trigger something. | set up: arrange or start something.
+related: depart, aim, lay out, set off
+
+## Take out to dinner
+use: A fixed pattern: "take someone out to dinner". The person who takes pays unless they say otherwise.
+= Invite and pay for a meal: to treat someone at a restaurant
+hi: किसी को रेस्टोरेंट में खाने पर बुलाकर खुद भुगतान करना
+- I'll take you out to dinner to celebrate.
+- He took his parents out to dinner for their anniversary.
+syn: treat, wine and dine, invite out, host
+pairs: take someone out to dinner, take out to lunch, take out for a meal, take a client out to dinner
+vs: take out to dinner: invite and pay. | go out for dinner: eat at a restaurant, with no one treating. | take out: buy food to eat elsewhere.
+related: treat, wine and dine, invite, host
+
+## put across
+use: Used for explaining something so that it is clearly understood. It focuses on the way you express an idea.
+= Communicate effectively: to explain so others understand
+hi: किसी बात को इस तरह बताना कि दूसरे अच्छी तरह समझ जाएँ
+- She put the trade-off across clearly enough that even non-engineers got it.
+- He struggled to put his point across in the meeting.
+syn: convey, communicate, get across, explain
+pairs: put a point across, put an idea across, put it across well, put across a message
+vs: put across: express so it's understood. | get across: succeed in being understood. | put forward: suggest an idea.
+related: convey, get across, communicate, express
+
+## Write out
+use: Used for writing something in full, and in computing for saving data from memory to storage.
+= Write in full: to write something completely
+hi: किसी चीज़ को पूरा विस्तार से लिखना
+- He wrote the whole design out instead of leaving it in his head.
+- Write out your name in full.
+= Save to disk: to store data from memory to storage
+hi: मेमोरी का डेटा डिस्क पर सहेजना
+- The database writes changes out to disk before acknowledging the commit.
+- The tool writes the results out to a file.
+= Remove from a story: to take a character out of a show
+hi: किसी पात्र को कहानी या शो से हटा देना
+- The actor's character was written out of the series.
+- They wrote her out in season three.
+syn: write down, set down, spell out (full) | save, flush, export (disk) | remove, drop (story)
+pairs: write out a cheque, write out in full, write out to disk, written out of the show
+vs: write out: write in full, save data, or remove from a story. | write down: record on paper. | write up: write a full account.
+related: write down, spell out, save, export
+
+## Go Up
+use: Very common. About prices, numbers and levels it means rise. It also means go upward in a building, or a building being built.
+= Rise: to increase in price, level or number
+hi: कीमत, स्तर या संख्या का बढ़ना
+- Prices went up after the new tax law.
+- Latency went up noticeably after the last deploy.
+= Be built: for a structure to be put up
+hi: किसी इमारत का बनकर खड़ा होना
+- New flats are going up all over the city.
+- A fence went up overnight.
+syn: rise, increase, climb, rocket (rise) | be built, appear (built)
+pairs: prices go up, go up in price, go up the stairs, go up in flames
+vs: go up: rise or be built. | go down: fall, or be accepted. | go up to: approach someone.
+related: rise, climb, increase, soar
+
+## Measure up
+use: Usually "measure up to" something. It means being good enough for a standard or an expectation. It often appears in negatives: "didn't measure up".
+= Meet a standard: to be good enough
+hi: अपेक्षित मानक पर खरा उतरना
+- The new hire's first PR measured up to the team's bar right away.
+- The vendor's uptime numbers didn't measure up to what they promised.
+= Take measurements: to find the size of something
+hi: किसी चीज़ का नाप लेना
+- The tailor measured me up for a suit.
+- We measured up the room for new carpet.
+syn: meet expectations, come up to, match up, qualify (standard) | measure, size up (measurements)
+pairs: measure up to, fail to measure up, measure up well, measure up a room
+vs: measure up: meet a standard, or take measurements. | size up: judge a person or situation. | stack up: compare with others.
+related: live up to, match up, stack up, come up to
+
+## Catch up on
+use: Used for finishing or learning about things you missed: work, sleep, news or shows. The object is what you missed.
+= Do or learn what you missed: to make up for lost progress
+hi: छूटे हुए काम, नींद या ख़बरों की भरपाई करना
+- I need to catch up on my emails after being out of the office.
+- He spent the weekend catching up on the backlog.
+syn: make up for, get up to date on, finish, update yourself
+pairs: catch up on work, catch up on sleep, catch up on emails, catch up on the news
+vs: catch up on: do or learn what you missed. | catch up with: reach or meet someone. | keep up with: stay at the same level as.
+related: make up for, get up to date, clear a backlog, catch up
+
+## Plowed ahead
+use: The base verb is "plough ahead" in British English and "plow ahead" in American English. It suggests continuing with force, often ignoring objections.
+= Continue despite problems: to carry on with a plan regardless
+hi: समस्याओं या विरोध के बावजूद योजना पर आगे बढ़ते रहना
+- The city is plowing ahead with plans to demolish the building.
+- Buster plowed ahead with the laptop rollout, ignoring the warnings.
+syn: press ahead, push on, forge ahead, proceed
+pairs: plow ahead with plans, plow ahead regardless, plow ahead despite, plow ahead anyway
+vs: plow ahead: continue forcefully. | press ahead: continue with determination. | plow into: crash into something.
+region: American speakers write "plow"; British speakers write "plough".
+related: press ahead, push on, forge ahead, barge ahead
+
+## Dive into
+use: Used for starting something with energy and interest, or for entering water headfirst. It often precedes a subject: "dive into the details".
+= Start with enthusiasm: to begin something eagerly
+hi: किसी काम की जोश के साथ शुरुआत करना
+- Let's dive into the details.
+- She dived into the new project with real energy.
+= Jump into water: to enter water headfirst
+hi: पानी में सिर के बल कूदना
+- He dived into the pool.
+- The children dived into the lake.
+syn: get stuck into, plunge into, jump into, launch into (enthusiasm)
+pairs: dive into a project, dive into the details, dive into the pool, dive right in
+vs: dive into: begin eagerly, or enter water. | delve into: examine in depth. | dip into: use or read a little.
+related: plunge into, jump in, delve into, get stuck into
+
+## Fiddle Around
+use: Informal. It is playful and aimless. Often used when you try buttons or settings without a plan. "Fiddle with" is also common.
+= Play without a goal: to touch or change things with no clear purpose
+hi: बिना किसी स्पष्ट उद्देश्य के किसी चीज़ से छेड़छाड़ करना
+- He's fiddling around with the configuration.
+- I was just fiddling around locally to understand the flow.
+= Waste time: to do small unimportant things
+hi: छोटे-मोटे कामों में समय गँवाना
+- Stop fiddling around and get started.
+- To be honest, I spent the afternoon fiddling around.
+syn: tinker, mess around, play around, potter
+pairs: fiddle around with settings, fiddle around with code, fiddle around all day, stop fiddling around
+vs: fiddle around: play without a goal. | fiddle with: touch or adjust. | fiddle (noun): informal word for violin, or a dishonest scheme.
+related: tinker, mess around, play around, potter around
+
+## call upon
+use: Formal. It means to formally ask someone to do something, or to ask them to speak. "Call on" is the common version.
+= Formally ask: to request that someone do something
+hi: किसी से औपचारिक रूप से कुछ करने का अनुरोध करना
+- I may call upon you to explain the design.
+- The chair called upon the members to vote.
+= Invoke: to turn to a power or resource
+hi: किसी शक्ति या संसाधन का सहारा लेना
+- He called upon all his strength.
+- She called upon her experience.
+syn: ask, request, appeal to, invite
+pairs: call upon someone to speak, call upon your strength, call upon the members, be called upon
+vs: call upon: formally ask. | call on: the common form, which also means visit. | call for: demand or need.
+related: call on, appeal to, invoke, summon
+
+## Iterate on
+use: Common in software and design. It means improving by repeating the cycle of change and feedback. "Iterate" can also be used without "on".
+= Improve by repeating: to refine in rounds of changes
+hi: बार-बार बदलाव और फ़ीडबैक के चक्रों से सुधार करना
+- We iterated on the API design three times before the partner team was happy.
+- Keep iterating on the prompt until the output is stable.
+syn: refine, improve, rework, polish
+pairs: iterate on a design, iterate on feedback, iterate quickly, iterate on the prototype
+vs: iterate on: refine by repeated changes. | iterate over: go through items one by one in code. | reiterate: say again.
+origin: From Latin "iterare", meaning to repeat.
+related: refine, rework, polish, improve
+
+## yank out
+use: Informal and strong. It means pulling something suddenly and with force, often a plug or a tooth.
+= Pull out suddenly: to remove something with a hard quick pull
+hi: किसी चीज़ को झटके से ज़ोर लगाकर निकाल लेना
+- He just yanked out the plug without asking.
+- I had to yank out the drawer because it was stuck.
+syn: pull out, tear out, wrench out, rip out
+pairs: yank out a plug, yank out a tooth, yank out a weed, yank something out
+vs: yank out: pull out suddenly. | pull out: remove, with less force. | rip out: remove violently.
+related: pull out, wrench, tear out, jerk out
+
+## Check in on
+use: Used for looking at progress or checking someone is fine. It is friendly rather than formal.
+= Follow up on progress: to see how something is going
+hi: किसी काम की प्रगति जाँचना
+- I'll check in on the migration status after lunch.
+- Can you check in on the new hire's onboarding this week?
+= Check someone is well: to visit or call to see they are fine
+hi: किसी के हाल-चाल की जाँच करना
+- I'll check in on Grandma this evening.
+- She checks in on her neighbour daily.
+syn: follow up on, monitor, look in on, see how things are
+pairs: check in on someone, check in on progress, check in on the kids, check in on a patient
+vs: check in on: see how someone or something is doing. | check in: register at an airport or hotel. | check up on: investigate, sometimes secretly.
+related: look in on, monitor, follow up, check up on
+
+## Mark out
+use: Used for showing the edges of an area, or for defining the scope of something. It can also mean choosing someone as special.
+= Define the limits: to show the edges of a space or scope
+hi: किसी क्षेत्र या दायरे की सीमाएँ तय करना
+- The RFC marks out exactly which teams own which parts of the API.
+- We marked out the scope early so the project didn't drift.
+= Set apart: to make someone seem special
+hi: किसी को दूसरों से अलग या ख़ास बनाना
+- His honesty marks him out from the rest.
+- The course marked her out as a leader.
+syn: delineate, define, outline, demarcate (limits) | distinguish, single out (set apart)
+pairs: mark out a boundary, mark out a field, mark out the scope, mark someone out
+vs: mark out: define limits, or set apart. | mark up: increase a price, or add notes. | mark down: reduce a price.
+related: delineate, outline, define, distinguish
+
+## Bring in
+use: Many meanings: introduce something, earn money, involve a person, or harvest crops. The context tells you which one.
+= Introduce: to start using something new
+hi: कुछ नया लागू करना या शुरू करना
+- The company plans to bring in a new sales strategy next quarter.
+- The government brought in a new law.
+= Involve an expert: to ask someone to help
+hi: किसी विशेषज्ञ को मदद के लिए बुलाना
+- The manager brought in an external consultant to improve efficiency.
+- They brought in extra staff for the holidays.
+= Earn: to make money or profit
+hi: आमदनी या मुनाफ़ा कमाना
+- The shop brings in about a thousand a day.
+- Her work brings in good money.
+syn: introduce, implement, launch (introduce) | hire, recruit, involve (involve) | earn, generate, make (earn)
+pairs: bring in a law, bring in a consultant, bring in money, bring in revenue
+vs: bring in: introduce, involve, or earn. | bring up: mention, or raise a child. | bring out: release a product.
+related: introduce, recruit, earn, generate

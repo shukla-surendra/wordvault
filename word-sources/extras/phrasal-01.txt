@@ -1,0 +1,251 @@
+## Track down
+hi: काफ़ी खोजबीन के बाद ढूँढ निकालना
+syn: find, locate, trace, hunt down
+pairs: track down a file, track down the source, track down a bug, track someone down
+vs: track down: find after effort. | look for: search, with no promise of finding. | trace: follow a trail step by step, for example a call or a payment.
+related: hunt down, trace, locate, look into
+
+## Hold on
+hi: ज़रा रुकिए, थोड़ी देर ठहरिए | कसकर पकड़े रखना, या हिम्मत न छोड़ना
+syn: wait, hang on, one moment (wait) | cling, grip, persevere (keep holding)
+pairs: hold on a second, hold on tight, hold on to hope, hold on to the rail
+vs: hold on: wait (often on the phone). | hold on to: keep something and not let go. | hold off: delay doing something.
+related: hang on, hold up, hold out, hold off
+
+## Turn Down
+hi: प्रस्ताव या अनुरोध ठुकराना | आवाज़ या गर्मी कम करना
+syn: refuse, decline, reject (offer) | lower, reduce (volume)
+pairs: turn down an offer, turn down a job, turn down the volume, turn down the heat
+vs: turn down: refuse, or lower something. | turn up: raise something, or arrive. | turn away: refuse someone entry.
+related: decline, reject, turn up, say no
+
+## Call off
+hi: पहले से तय कार्यक्रम या कार्रवाई रद्द करना
+syn: cancel, scrap, abandon, drop
+pairs: call off a meeting, call off the search, call off the wedding, call off the strike
+vs: call off: cancel something planned. | call out: point out, or shout. | put off: delay to a later time.
+related: cancel, put off, scrap, pull the plug
+
+## Hang on
+hi: ज़रा रुकिए (बोलचाल में) | कसकर पकड़े रहना | किसी चीज़ को फेंकने की बजाय रख लेना
+syn: wait, hold on (wait) | cling, grip (hold) | keep, hold onto (keep)
+pairs: hang on a minute, hang on tight, hang on to it, hang on for dear life
+vs: hang on: informal wait. | hang in there: don't give up. | hang up: end a phone call.
+related: hold on, hang in there, hold tight, hold onto
+
+## Cheer up
+hi: खुद का या किसी और का मन हल्का करना
+syn: brighten up, perk up, lift someone's spirits
+pairs: cheer up!, cheer someone up, cheer up a friend, cheer up the team
+vs: cheer up: become or make someone happier. | cheer on: shout support for someone competing. | cheer for: support a team.
+related: perk up, lift someone's spirits, buck up, brighten
+
+## Hand over
+hi: किसी को नियंत्रण या कोई चीज़ सौंप देना
+syn: give, pass, transfer, deliver
+pairs: hand over the keys, hand over control, hand over responsibility, hand over to a colleague
+vs: hand over: give to another person. | hand in: submit work to a teacher or boss. | hand out: give to many people.
+related: hand in, hand out, hand down, hand off
+
+## Go on
+hi: जारी रखना, कहते रहना या करते रहना | घटित होना, चल रहा होना
+syn: continue, carry on, proceed (continue) | happen, occur, take place (happen)
+pairs: go on with, what's going on, go on a trip, go on holiday
+vs: go on: continue, or happen. | go ahead: get permission to start. | go off: explode, ring, or go bad.
+related: carry on, proceed, keep going, happen
+
+## Keep up
+hi: दूसरों के साथ रफ़्तार या स्तर बनाए रखना | किसी अच्छी आदत या प्रयास को जारी रखना
+syn: stay level, keep pace (as others) | continue, maintain (effort)
+pairs: keep up with, keep up the good work, keep up to date, can't keep up
+vs: keep up: stay at the same level. | catch up: reach the level of others who are ahead. | keep on: continue doing something.
+related: catch up, keep pace, stay on top, maintain
+
+## Step in
+hi: मदद के लिए दखल देना, आगे आना
+syn: intervene, get involved, step forward
+pairs: step in to help, step in and take over, step in at the last minute
+vs: step in: get involved to help. | step up: take more responsibility. | step aside: leave a role for someone else.
+related: step up, intervene, chip in, take over
+
+## Push back
+hi: किसी योजना या माँग का विरोध करना | किसी चीज़ को आगे की तारीख पर टालना
+syn: resist, object, challenge (disagree) | delay, postpone, reschedule (delay)
+pairs: push back on a request, push back against a plan, push back a deadline, push back the launch
+vs: push back: resist an idea, or delay. | push through: force something to be approved. | pushback (noun): resistance or objection.
+related: object, resist, postpone, challenge
+
+## Pass on
+hi: कोई संदेश या वस्तु आगे दूसरे को देना | किसी चीज़ को लेने से मना करना | मृत्यु हो जाना (विनम्र शब्द)
+syn: give, forward, hand on (give) | decline, skip, turn down (decline) | die (polite)
+pairs: pass on a message, pass on the savings, pass on the offer, passed on
+vs: pass on: give to someone, or decline. | pass out: faint, or hand out. | pass away: die, and more common than "pass on" in that sense.
+related: forward, hand on, decline, pass away
+
+## Look Through
+hi: चीज़ों को जल्दी से देख या पढ़ लेना | जानबूझकर किसी को अनदेखा करना
+syn: skim, browse, scan (read) | ignore, overlook (ignore)
+pairs: look through the papers, look through the files, look through someone, look through the window
+vs: look through: read quickly, or ignore. | look over: check something in more detail. | go through: examine carefully, item by item.
+related: skim, browse, look over, go through
+
+## lay off someone
+hi: खर्च कटौती के कारण नौकरी से निकालना | किसी की आलोचना बंद करना (बोलचाल में)
+syn: dismiss, let go, make redundant (job) | leave alone, stop criticising (informal)
+pairs: lay off workers, lay off staff, be laid off, lay off 10% of the team
+vs: lay off: employer ends a job because of cost cutting, with no fault of the worker. | fire: end a job because of the worker's behaviour or poor work. | make redundant: the British term for lay off.
+region: British speakers say "made redundant"; American speakers say "laid off".
+related: let go, make redundant, downsize, fire
+
+## listen up
+hi: ध्यान से सुनो, अब ज़रूरी बात है
+syn: pay attention, hear this, attention
+pairs: listen up, listen up everyone, everybody listen up
+vs: listen up: a command to pay attention. | listen to: pay attention to a person or sound. | listen in: hear a conversation, sometimes secretly.
+related: pay attention, heads up, attention please, hear me out
+
+## Check in
+hi: किसी का या किसी चीज़ का हाल पूछना | होटल या हवाई अड्डे पर पहुँचकर पंजीकरण कराना | कोड को सहेजकर जमा करना
+syn: touch base, follow up (ask) | register, sign in (arrival) | commit (code)
+pairs: check in on someone, check in at the hotel, check in online, check in code
+vs: check in: ask how things are, register on arrival, or save code. | check out: leave a hotel, or look at something. | check up on: investigate whether something is fine.
+related: touch base, check out, follow up, register
+
+## Stand out
+hi: दूसरों से अलग या बेहतर होने के कारण साफ़ दिखना
+syn: be noticeable, excel, shine, be distinctive
+pairs: stand out from the crowd, stand out in a CV, really stand out, stand out for quality
+vs: stand out: be easy to notice. | stand for: represent, or tolerate. | stand up for: defend someone or something.
+related: stand apart, excel, shine, be conspicuous
+
+## Rip apart
+hi: टुकड़े-टुकड़े कर देना | किसी के काम या विचार की कड़ी आलोचना करना
+syn: tear to pieces, shred (violent) | slam, tear apart, demolish (criticise)
+pairs: rip apart a document, rip apart an argument, ripped apart by critics, rip a team apart
+vs: rip apart: tear into pieces, or criticise harshly. | tear apart: nearly the same. | pick apart: analyse a thing to find its faults.
+related: tear apart, pick apart, shred, slam
+
+## Go back
+hi: किसी जगह या विषय पर लौटना | किसी समय से चला आ रहा होना, पुराना रिश्ता होना
+syn: return, revisit (return) | date back, go way back (history)
+pairs: go back to, go back home, go back to work, we go way back
+vs: go back: return, or date from a past time. | come back: return to the place where the speaker is. | get back: return, or receive something again.
+related: return, date back, revisit, come back
+
+## Die Down
+hi: धीरे-धीरे कम हो जाना
+syn: subside, fade, ease off, calm
+pairs: die down slowly, noise dies down, wait for things to die down, the storm died down
+vs: die down: slowly get weaker. | die out: stop completely, such as a species. | die off: die one after another.
+related: subside, calm down, ease off, fade away
+
+## Set off
+hi: यात्रा पर निकलना | अलार्म या प्रतिक्रिया को शुरू कर देना
+syn: leave, depart, head out (journey) | trigger, activate, spark (cause)
+pairs: set off early, set off on a journey, set off an alarm, set off a chain reaction
+vs: set off: start a journey, or trigger something. | set out: start a journey or a plan. | go off: explode, ring, or go bad.
+related: set out, head out, trigger, spark
+
+## Show up
+hi: कहीं पहुँचना, उपस्थित होना | दिखाई देना
+syn: arrive, turn up, appear
+pairs: show up late, show up on time, show up at the party, show up for work
+vs: show up: arrive, or become visible. | turn up: nearly the same, and slightly more British. | show off: display skills to impress.
+region: "Turn up" is more common in British English; "show up" is more common in American English.
+related: turn up, appear, arrive, make an appearance
+
+## Dial in
+hi: फ़ोन से मीटिंग में जुड़ना | सेटिंग्स को ठीक-ठीक सही करना
+syn: join, call in, connect (meeting) | fine-tune, perfect, adjust (settings)
+pairs: dial in to a meeting, dial in a number, dial in the settings, dial in the details
+vs: dial in: join by phone, or adjust precisely. | log in: sign in to a computer system. | tune in: watch or listen to a broadcast.
+related: call in, join, fine-tune, tune
+
+## Step down
+hi: वरिष्ठ पद से इस्तीफ़ा देना
+syn: resign, quit, leave, retire
+pairs: step down as CEO, step down from the board, step down as leader, forced to step down
+vs: step down: leave a senior position, often voluntarily. | step aside: let someone else take a role, sometimes temporarily. | stand down: leave a position in British English, or relax a guard.
+related: resign, step aside, stand down, bow out
+
+## Carry on
+hi: जारी रखना | बेवजह शोर-शराबा या हंगामा करना (बोलचाल में)
+syn: continue, keep going, press on (continue) | make a fuss, misbehave (noisy)
+pairs: carry on working, carry on as usual, carry on talking, carry on about
+vs: carry on: continue, or make a fuss. | carry out: perform a task or plan. | carry over: move something to the next period.
+related: continue, press on, keep going, go on
+
+## Tick off
+hi: सूची में चिह्न लगाना (ब्रिटिश) | नाराज़ करना (अमेरिकी, बोलचाल)
+syn: check off, mark off (list) | annoy, irritate, anger (American)
+pairs: tick off a list, tick off a task, get ticked off, tick someone off
+vs: tick off: mark on a list in British English, or annoy in American English. | check off: mark on a list in American English. | tell off: British, to scold someone.
+region: British: mark on a list, or scold someone. American: annoy.
+related: check off, tell off, annoy, cross off
+
+## Fill out
+hi: फ़ॉर्म के सभी ब्योरे भरना
+syn: complete, fill in, fill up
+pairs: fill out a form, fill out an application, fill out a survey, fill out the details
+vs: fill out: complete a form (American English). | fill in: complete a form (British English), or replace someone. | fill up: make a container full.
+region: American speakers say "fill out" a form; British speakers say "fill in" a form.
+related: fill in, complete, sign up, register
+
+## Lay off
+hi: कंपनी का खर्च घटाने के लिए नौकरी से निकालना | परेशान करना बंद करना (बोलचाल में)
+syn: dismiss, let go (job) | back off, leave alone, stop (informal)
+pairs: lay off staff, get laid off, lay off the coffee, lay off me
+vs: lay off: end a job because of cost cutting, or stop bothering. | lay out: arrange or explain. | lay down: place on a surface, or establish rules.
+region: British speakers say "made redundant" for being laid off.
+related: let go, make redundant, back off, quit
+
+## Patch up
+hi: अस्थायी तौर पर मरम्मत करना | झगड़ा खत्म करके सुलह करना
+syn: fix, mend, repair (quick fix) | reconcile, make peace (quarrel)
+pairs: patch up a wall, patch up the relationship, patch up differences, patch things up
+vs: patch up: repair quickly, or end a quarrel. | patch: a small fix applied to software. | make up: become friends again after a quarrel.
+related: make up, mend, reconcile, fix
+
+## Sell out
+hi: सारा सामान बिक जाना | पैसे के लिए अपने उसूल बेचना
+syn: be out of stock, run out (stock) | betray, compromise (values)
+pairs: sell out of tickets, the show sold out, sell out to a big company, a sell-out
+vs: sell out: have none left, or betray your values. | sell off: sell things cheaply to get rid of them. | sell up: British, to sell your house or business.
+related: sell off, run out, betray, compromise
+
+## Cater to someone
+hi: किसी की इच्छाओं और ज़रूरतों का ध्यान रखना
+syn: serve, indulge, accommodate, pander to
+pairs: cater to customers, cater to all tastes, cater to children, cater to a niche
+vs: cater to someone: meet someone's wishes. | cater for: British, to provide what is needed or food for a group. | pander to: give in too much to someone's wishes, which is negative.
+region: American speakers say "cater to" and British speakers often say "cater for".
+related: serve, accommodate, indulge, pander to
+
+## Fixate On
+hi: किसी एक ही बात पर अटक जाना
+syn: obsess over, dwell on, focus on
+pairs: fixate on one problem, fixate on the past, fixate on details, fixate on a goal
+vs: fixate on: think about one thing too much. | focus on: give attention to something, which is positive. | dwell on: keep thinking about something unpleasant.
+related: obsess over, dwell on, hang on to, focus on
+
+## Urge on
+hi: किसी को आगे बढ़ने के लिए ज़ोर से प्रोत्साहित करना
+syn: encourage, spur on, egg on, push
+pairs: urge someone on, urged on by the crowd, urge on a team
+vs: urge on: encourage someone to continue. | urge (alone): strongly advise, as in "I urge you to reconsider". | egg on: informal, often to encourage bad behaviour.
+related: spur on, egg on, cheer on, encourage
+
+## Trigger off
+hi: किसी चीज़ को शुरू करने वाला कारण बनना
+syn: set off, spark, cause, provoke
+pairs: trigger off a reaction, trigger off an alarm, trigger off an argument, trigger off a memory
+vs: trigger off: cause something to start. | trigger (alone): the more common form, as in "trigger an alert". | set off: nearly the same in speech.
+related: set off, spark, provoke, prompt
+
+## Quiet down
+hi: शांत हो जाना या शांत कराना
+syn: calm down, hush, settle down
+pairs: quiet down, the crowd quieted down, quiet the class down, quiet down now
+vs: quiet down: become or make quieter (American). | quieten down: the British form. | shut up: rude way to tell someone to be silent.
+region: American speakers say "quiet down"; British speakers say "quieten down".
+related: hush, settle down, calm down, pipe down

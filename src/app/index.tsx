@@ -9,7 +9,7 @@ import { VoiceSettings } from '@/components/VoiceSettings';
 import { WordDetail } from '@/components/WordDetail';
 import { isDue, isMastered, isNew, newAllowance, newPool, todayStats } from '@/lib/srs';
 import { deckCounts, dehydrate, sanitize, useStore } from '@/lib/store';
-import { F, useTheme, type ThemeMode } from '@/lib/theme';
+import { DARK_STYLES, F, useTheme, type DarkStyle, type ThemeMode } from '@/lib/theme';
 import { useNow } from '@/lib/useNow';
 import type { Word } from '@/lib/types';
 
@@ -170,6 +170,13 @@ export default function Home() {
               <Chip key={t.mode} label={t.label} active={settings.theme === t.mode} onPress={() => updateSettings({ theme: t.mode })} />
             ))}
           </View>
+          <Text style={s.label}>Dark theme colours</Text>
+          <View style={[s.row, { flexWrap: 'wrap', marginBottom: 6, rowGap: 8 }]}>
+            {(Object.keys(DARK_STYLES) as DarkStyle[]).map((k) => (
+              <Chip key={k} label={DARK_STYLES[k].label} active={settings.darkStyle === k} onPress={() => updateSettings({ darkStyle: k })} />
+            ))}
+          </View>
+          <Text style={[s.sub, { fontSize: 12, marginBottom: 18 }]}>Used when the app is in dark mode.</Text>
           <Text style={s.label}>New words per day</Text>
           <View style={[s.row, { flexWrap: 'wrap', marginBottom: 18, rowGap: 8 }]}>
             {NEW_PER_DAY_OPTIONS.map((n) => (

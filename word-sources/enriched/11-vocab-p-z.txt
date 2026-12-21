@@ -203,11 +203,6 @@ use: British informal.
 = To ruin a plan
 - Rain scuppered our picnic.
 - The delay could scupper the deal.
-## Scuttle
-= To run with short quick steps
-- The crab scuttled away.
-= To deliberately stop or ruin a plan
-- They tried to scuttle the agreement.
 ## Secluded
 = Quiet, private and away from people
 - We found a secluded beach.

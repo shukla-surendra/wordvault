@@ -1,0 +1,221 @@
+social capital | Goodwill built through help and trust, which you "spend" when taking unpopular stands.
+Codified | Turned into formal rules or standards: "codified in the handbook". Also law: written statutes.
+over-steering | Correcting too hard because results lag, like twisting a shower tap too far each way.
+curse of knowledge | Experts can't imagine not knowing, so explanations skip steps. Fix with examples and testing on novices.
+retry storm | Systems keep retrying failed calls and overload the server further. Use backoff and jitter.
+fresh eyes | "Get fresh eyes on it" means ask someone new to review your work for mistakes.
+Backfill | Add missing history or context later; also hire a replacement: "backfill the role".
+Indirectness | Learning by note-taking or watching instead of doing the real task under real conditions.
+Adjudicated | Formal and legal: decided by an authority, such as a judge or arbitrator.
+Reputation assassination | Strong phrase for deliberate destruction of someone's name by gossip or lies.
+full-dress | "Full-dress rehearsal" means complete and formal, as for a real event.
+Hold the line | Refuse to loosen a standard under pressure: "hold the line on quality".
+Product owner | Agile role that prioritises the backlog and represents the customer to the team.
+Rarely travels alone | Problems come in clusters: one failure usually signals others nearby.
+Land | Informal: "That message didn't land" means it wasn't understood or accepted.
+Install (a skill/reflex) | Build a behaviour until it is automatic, often by drills.
+Burndown chart | Agile graph of remaining work over time; ideally a line down to zero.
+Compelling context | A shared reason strong enough to make departments cooperate beyond their own goals.
+backpressure | Engineering: a slow system signals upstream to send less. Also fluid dynamics.
+Holds up | "The argument holds up" means it survives checks. "Holds up well" also means copes well.
+Non-linearly | Effects that aren't proportional: doubling effort may triple or halve results.
+Remit | British: scope of someone's authority: "outside my remit".
+pre-empt | Act first to prevent: "pre-empt objections". British "pre-empt", American "preempt".
+gold-plating | Adding unnecessary polish to a project while real needs are neglected.
+Nil | British term for zero, especially in sport scores: "two-nil". Also "nil by mouth" in hospitals.
+corollary | A natural consequence: "A corollary of that rule is...". Used in maths and argument.
+80/20 rule | Pareto principle: roughly 80% of results come from 20% of causes.
+negligence | Legal failure to take reasonable care that causes harm: "gross negligence".
+strawman (v.) | Misrepresent an opponent's view to attack it easily. Opposite: steelman.
+Self-reinforcing (loop) | A cycle that feeds itself: more users attract more users, or fear creates more fear.
+Fable (business) | Business books told as stories, such as "The Five Dysfunctions of a Team".
+outside view | Compare with similar past cases rather than your plan. Reduces optimism bias.
+Date (verb) | "That reference dates the article" means shows its age. Also: go out with someone.
+Reads as | "It reads as rude" means the impression it gives, whatever was intended. Common in feedback.
+in the mail | "The cheque is in the mail" means on its way. Sometimes used to sound reassuring without proof.
+Async | Short for asynchronous: send messages and reply later instead of live calls. Remote work norm.
+Sideways (went sideways) | Informal: the plan went wrong unexpectedly. "The launch went sideways."
+monotonous regularity | Fixed phrase: "with monotonous regularity" means repeatedly in the same dull way.
+load shedding | Drop some requests deliberately so core service survives. Also scheduled power cuts in South Africa and India.
+Anchor (teaching) | Link a new idea to something familiar: "Think of a queue as a ticket line."
+Reconcile (a discrepancy) | Compare two records and explain differences: "reconcile the accounts".
+provenance | Origin and history of data, art or evidence: "the provenance of the painting".
+the debt comes due | Idiom: delayed costs, such as shortcuts in code, finally must be paid.
+Chasm | A deep gap: "a chasm between rich and poor". Also a physical canyon.
+Sweet spot | The ideal balance point, as in tennis or pricing: "the sweet spot between speed and quality".
+commensurate | Formal: proportional: "salary commensurate with experience" appears in job ads.
+Artifact | In work: any produced item like a document or diagram. American spelling; British: artefact.
+Stops the bleeding | Medical metaphor: urgent fix that halts damage but doesn't cure the cause.
+Distributed, deniable seeding | Planting the same story with several people so it looks independent and cannot be blamed on one person.
+Learned optimism | Seligman: train yourself to see setbacks as temporary, specific and changeable.
+bias blind spot | We notice bias in others more easily than in ourselves.
+Reflex | Automatic reaction: knee-jerk. "Reflexive" is the adjective.
+Step on (each other's changes) | Two people edit the same thing and one overwrites the other. Common in shared documents and code.
+Defining Objective | Lencioni term: a specific goal under the thematic goal that gives it shape.
+Evaluative risk | Risk of being judged: in interviews, difficulty comes partly from being assessed.
+Orient (before you navigate) | Get your bearings first: "Let me orient you before we dive into details."
+Bottleneck | Narrow point limiting flow, as in a bottle neck: "the review team is the bottleneck".
+Leap of faith | Act on trust with no proof: "take a leap of faith". Kierkegaard origin.
+Orthogonal | Maths: at right angles. Business: independent: "that issue is orthogonal to this one".
+Rabbit hole | From Alice in Wonderland: "go down the rabbit hole" means get lost in deep detail.
+Sales pitch | Persuasive presentation; also used critically: "that sounded like a sales pitch".
+orbit (v., fig.) | Stay close to something powerful: "orbiting the first number" in negotiation.
+Signal degradation | A metric stops reflecting reality, often because people game it.
+Proxy | A stand-in measure, like test scores for learning. Also a network server.
+Dressed up as (diligence) | Busywork presented as thorough work: "procrastination dressed up as research".
+Dialect | A variety of a language; also a team's own jargon: "team dialect".
+Fallen through the cracks | Idiom: lost between responsibilities: "the request fell through the cracks".
+balancing loop | Feedback that returns a system to a target, like a thermostat.
+full disclosure | Phrase announcing a conflict of interest: "Full disclosure, I work for them."
+habitat | Natural home of an animal or plant: "loss of habitat". Metaphor for any environment.
+Structural bottleneck | A built-in limit in a process, not fixed by just sharing information.
+Structural absence | Being left out by role or custom, for example never invited to leadership meetings.
+SLA | Service Level Agreement: promised performance such as 99.9% uptime or response time.
+Materially (change) | "Materially change" means in a way that matters, as in contracts and reports.
+Tax (metaphor) | A hidden recurring cost: "context-switching tax" or "complexity tax".
+Park (an issue) | Set aside a topic for later: "Let's park that for now."
+Forcing function | Process step that makes a behaviour happen: a checklist, deadline or required review.
+oscillate | Swing back and forth: "oscillate between two options". Used for waves and moods.
+Reluctant framing | "I hate to say it, but..." makes a claim sound more honest. It can also be a persuasion trick.
+Debrief | Short review after an event, such as after a presentation or mission.
+RAG status | Red, amber, green project health colours: red off-track, amber at risk, green fine.
+Strategic indifference | Deliberately care less about what you can't change, to protect energy.
+cap the downside | Limit the worst loss first: "cap the downside before chasing the upside".
+Division of labor | Splitting work by speciality, as in Adam Smith's pin factory.
+Slack / float | Extra time a non-critical task can slip without delaying the project.
+Procession | A line of people moving forward: "a funeral procession" or a "procession of visitors".
+Operative rationale | The real reason behind a decision, which may differ from the official reason.
+Hunch | A feeling you can't fully explain: "I have a hunch it's the cache". Informal.
+unrecoverable | Cannot be restored: "unrecoverable error" or data loss.
+Calibration / calibrated | How well your confidence matches outcomes: a 70% guess should be right 70% of the time.
+Intake channel | Where requests arrive: email, chat, hallway. Too many create chaos.
+Outside-in / inside-out | Organise a message from the surface layer inward, or from fundamentals outward.
+Change request | Formal request to alter scope, schedule or budget after the plan is agreed.
+diagnostic / non-diagnostic | Evidence that helps tell hypotheses apart, or does not: "fever is non-diagnostic".
+Turf conflict | Fight over territory or authority between teams. Often called a "turf war".
+Alliance tax | Cost of not choosing a side in a power struggle between senior people.
+Calibrated (ear) | Judgement trained by exposure: a "calibrated ear" for tone or music.
+and then what? | A question to trace consequences beyond the first step. Used in second-order thinking.
+Reroute (load) | Send a request to a doc or another person instead of absorbing it yourself.
+RAID log | Project register of Risks, Assumptions, Issues and Dependencies.
+Pointed (question) | A sharp, direct question aimed at a weakness: "a pointed question about costs".
+Re-anchor | Regain your place: "Let me re-anchor: we were discussing budgets."
+Ambient | Surrounding background: "ambient noise" or "ambient awareness" at work.
+Relationship conflict | Disagreement that becomes personal instead of about the task; usually harmful.
+Dilute | Weaken by adding something: "dilute the message" or dilute juice with water.
+ruinous | Causing destruction: "ruinous costs". Strong, formal.
+Deniable | Able to be refused plausibly. Used in politics and espionage.
+Locally rational | Each person acts sensibly from their own view but the whole system suffers.
+Decays | Gradually gets worse without maintenance: "skills decay", "trust decays".
+Legible (signal) | A signal clear enough to be understood, such as unambiguous status colours.
+Sticky / stickiness | Memorable ideas "stick"; "sticky" products keep users coming back.
+Went sideways | Informal: went wrong. Said of plans, meetings and projects.
+Unfalsifiable | Cannot be tested or disproved, such as "everything happens for a reason". Not scientific.
+gesture at | Mention loosely: "She gestured at solutions but gave no detail."
+Under-resourcing | Not enough people or money for the planned work. A common root cause of failure.
+Deliverable | A produced item due in a project: report, code, prototype. Often plural.
+Under-serves | Fails to meet needs: "underserved communities" or markets.
+base-rate neglect | Ignoring general frequency because a vivid story seems more relevant.
+Dependency-hoarding | Keeping knowledge or access to yourself so others depend on you; harms team resilience.
+Hero's journey | Joseph Campbell's story structure; useful in fiction, usually too heavy for a work update.
+Pushback | Resistance or objection: "get pushback from the team". Common in meetings.
+canary | Small test release watched for problems before full rollout, like a canary in a coal mine.
+archaeology (fig.) | Digging through old commits, tickets and notes to find why something was done.
+Attritional (approach) | Win by wearing the other side down gradually, not with one decisive blow.
+Badmouth | Speak ill of someone behind their back: "don't badmouth your old employer".
+confirmation-shaped noise | Evidence that appears to support you but can't distinguish between explanations.
+Compound (a problem) | Make a problem worse by adding another: "compounded by delays".
+Gut-level | A feeling-based judgement: "a gut-level reaction". Informal.
+Ambiguous delegation | "Use your judgement" without clarity on authority and accountability.
+Imperceptible | Too small or slow to notice: "imperceptible change".
+Letter (of an agreement) | "The letter of the law" is the literal wording; "the spirit" is the intent.
+Sustained competitive advantage | Strategy term: an edge competitors can't copy quickly.
+reinforcing loop | Feedback that amplifies growth or decline: virtuous or vicious circle.
+Retroactive audit | Reviewing decisions after outcomes are known; risk of hindsight bias.
+Weave (into) | Integrate smoothly: "weave feedback into the story".
+One-directional (pattern) | A behaviour aimed at one person only, which suggests intention rather than coincidence.
+ADR | Architecture Decision Record: short document of a decision, options and reasons.
+smoke out | Force something hidden into the open: "smoke out the real objections".
+Divine (verb) | Work out by instinct: "divine their intentions". Also adjective: heavenly.
+Chunking | Group items into meaningful units to remember: phone numbers in blocks.
+compound (v.) | Grow by building on gains: "compound interest" or skills that compound.
+Sitting on | Informal: holding information or a decision without passing it on.
+Self-perpetuating | Continues on its own: "a self-perpetuating myth" or cycle.
+Status inflation | Reporting better status than reality to avoid questions; leads to sudden bad news later.
+Doormat | Literally a mat at the door; a person who lets others walk over them.
+Reading the room | Sense mood and adjust your tone: "He's good at reading the room."
+Existential | About existence; "an existential threat" could destroy the organisation.
+Meandering | Winding and unfocused: "a meandering story" or river.
+Cold (land cold) | Bad news delivered with no warning lands abruptly. Prepare people first.
+fait accompli | French: done deal presented as unchangeable: "the plan was a fait accompli".
+Aggregate load | Total of many small commitments. Each seems fine but together they overload.
+Unwind (a decision) | Reverse something in progress; also relax after work.
+Title–charter gap | When a job title promises more authority than the role really has.
+horses, not zebras | Medical advice: when you hear hoofbeats, think horses. Look for common causes first.
+Reflexively | Without thinking: "reflexively said yes". Often criticised as a habit.
+lag | Delay between cause and effect: "time lag", "network lag". Also verb: fall behind.
+Devolve (into) | Decline into a worse state: "the meeting devolved into arguing". Also pass power downward.
+licensed to live | Given permission to exist; used figuratively for ideas or projects approved to continue.
+Drilled | Practised until automatic: "drilled in fire safety". Also made a hole.
+residual (doubt) | What remains after the main answer: "residual risk" or "residual doubt".
+Connector word | Words such as "because" and "so" that link ideas and make logic visible.
+Baseline | Approved plan used to measure change or progress: "performance against baseline".
+Second gear | A mode for special situations: "go into second gear" for crises or deep focus.
+VRIO | Framework testing whether resources are Valuable, Rare, Imitable and Organised for advantage.
+Weaponized (timing) | Using timing to harm: bringing up a problem right before someone's presentation.
+Issue | Project management: a risk that has already happened and needs action now.
+Litigate (a decision) | Informal: argue a settled question again, as if in court.
+Turf | Area someone feels they own: "protect your turf". Also grass in sports.
+close the loop | Complete a cycle: confirm results to the person who asked or learn from outcomes.
+Idempotent | Doing it twice has the same effect as once: key for safe API retries.
+Fires (a reflex) | An automatic response is triggered without thought: "the reflex fires".
+Eats (time) | Meetings "eat time" meant for real work. Informal.
+signposting | Tell the audience what's coming: "First, then, finally". Helps speeches and documents.
+epistemic honesty | State exactly how sure you are, no more and no less.
+Compounding | Growth on growth: investments, skills and also problems compound.
+Archaeology | Digging through old systems or data to find answers. Literal: study of ancient remains.
+Firefighting | Constant urgent problem-solving that prevents planned work.
+Populate | Fill a template or database with data: "populate the spreadsheet".
+Self-evidently | Obviously: "self-evidently true". Can sound arrogant if used loosely.
+calibration | Match between confidence and results. Forecasting tools measure it.
+red-handed | Idiom: "caught red-handed" means caught in the act, originally with blood on hands.
+Lodged | Formally submitted: "lodge a complaint". Also stuck: "lodged in the throat".
+Velocity | Agile measure of work completed per sprint. Used for forecasting, not for judging people.
+Failure signature | Recognisable pattern of a known type of failure, such as memory leaks.
+Not optional flavor | A requirement is substantive, not decoration. "Context isn't optional flavour."
+Walk back | Retract or soften a claim: "the minister walked back his comments".
+Standard Operating Objective | Routine ongoing metric such as revenue, not a rallying goal for a change.
+Mitigation | Action to reduce risk: "mitigation plan". Also soften punishment in law.
+Hostile witness | Court term: witness against the side that called them; also unhelpful evidence in an argument.
+Counter-intuitively | Against what instinct suggests: "counter-intuitively, slowing down saved time".
+susceptibility | Likelihood of being affected: "susceptibility to flattery or disease".
+Institutional protection | Network, tenure or process that makes someone hard to remove from a job.
+heroics | Extraordinary individual efforts that mask broken systems. Usually criticised as unsustainable.
+Institutional memory | Knowledge retained by long-serving staff: "we lose institutional memory when people leave".
+Power-differential test | Judge character by how someone treats those with less power.
+Gamble / gambling | Take a risk without safeguards; also betting money. "Gamble on" a decision.
+At rest | Idle or unchanged: "a body at rest". In data: "encryption at rest".
+Load-bearing (reason) | The key reason that holds the argument together; remove it and the case collapses.
+Hedging | Using qualifiers to avoid commitment: "maybe", "kind of". Also financial protection.
+Divined | Past tense of "divine": figured out by intuition: "divined the answer".
+displace (a habit) | Replace a habit with another in the same slot instead of just stopping it.
+Rallying cry | A slogan or goal that unites people: "our rallying cry is customer first".
+Fade-out | Unclear ending: a song's volume or a relationship that fades with no conversation.
+Scope drift | Slow, informal growth of duties without formal agreement. Similar to scope creep.
+Unrecoverable option set | Options disappear over time: early fixes are cheap, later ones are costly.
+Land (informal) | Informal: be received well: "the joke didn't land".
+Calcify | Harden into rigidity: "calcified processes". From calcium hardening bones.
+a verdict without a trial | Conclusion given with no reasoning shown; undermines trust.
+Flat-footed | Unprepared: "caught flat-footed by the question". Sports origin.
+No-No | Change-resistant person based on fear or anger, rather than logic; manage, don't persuade.
+Proximate cause | The immediate trigger of a failure, such as a typo, as opposed to deeper root causes.
+The skill inside the skill | A smaller ability that enables a bigger one, like listening within negotiation.
+Swing factor | Variable deciding whether results end up high or low.
+Lagging indicator | Metric that confirms results after the fact, such as quarterly revenue.
+Style creep | Defaulting to one habitual response style regardless of situation.
+Paper trail | Written records that show what happened: emails, approvals, tickets.
+Critical path | Longest chain of dependent tasks; a delay here delays the whole project.
+Silo | Isolated department that doesn't share information: "work in silos". Also grain storage.
+proxy (v.) | To stand in for the real goal, like using clicks as a proxy for interest.
+True urgency | Calm, focused drive on what really matters, in contrast to frantic false urgency.
+Skeleton (to hang detail on) | An outline you build first, then fill in: get the structure right before adding examples.

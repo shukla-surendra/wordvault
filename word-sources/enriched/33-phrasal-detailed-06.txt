@@ -1,0 +1,476 @@
+## Blurt out
+use: Used for saying something suddenly, often something you meant to keep private. It suggests lack of thought or self-control.
+= Say suddenly without thinking: to speak a thought or secret by impulse
+hi: बिना सोचे अचानक कुछ बोल देना
+- He blurted out the client's budget number before anyone had agreed to share it.
+- She blurted out the answer before the teacher finished the question.
+syn: say impulsively, let slip, burst out with, come out with
+pairs: blurt out the truth, blurt out a secret, blurt out an answer, blurt it out
+vs: blurt out: say suddenly without thinking. | let slip: reveal by accident. | spit out: say something quickly or angrily.
+related: let slip, burst out, spill, come out with
+
+## wash up
+use: The meaning depends on region. In British English it means wash the dishes. In American English it means wash your hands and face. It also describes things carried onto a shore.
+= Wash dishes: to clean plates after a meal (British)
+hi: खाने के बाद बर्तन धोना (ब्रिटिश)
+- I cook for him, but he must wash up.
+- Who is washing up tonight?
+= Wash your hands and face: to clean yourself (American)
+hi: हाथ-मुँह धोकर साफ़ होना (अमेरिकी)
+- Go and wash up before dinner.
+- He washed up and changed his shirt.
+= Be carried to shore: for the sea to leave something on a beach
+hi: समुद्र की लहरों का किसी चीज़ को किनारे पर पहुँचा देना
+- Plastic washed up on the beach.
+- After years of jumping between startups, he washed up at a stable enterprise.
+syn: do the dishes, clean up (dishes) | freshen up, wash (hands) | drift ashore, end up (shore)
+pairs: wash up the dishes, wash up before dinner, washed up on the shore, washed up at
+vs: wash up: wash dishes or hands, or be carried to shore. | wash out: remove with water, or cancel by rain. | washed up (adjective): no longer successful.
+region: British speakers say "wash up" for dishes; American speakers say "do the dishes".
+related: do the dishes, freshen up, wash ashore, clean up
+
+## Sign off on
+use: Used at work for giving formal approval. The thing approved comes after "on". "Sign off" alone can also end a letter or broadcast.
+= Formally approve: to give official approval to a piece of work
+hi: किसी काम या दस्तावेज़ को औपचारिक रूप से मंज़ूरी देना
+- The client signed off on the final design yesterday.
+- I won't sign off on this release until the load test results are in.
+syn: approve, authorise, endorse, give the go-ahead
+pairs: sign off on a plan, sign off on the budget, sign off on the release, need sign-off
+vs: sign off on: formally approve. | sign off: end a message or broadcast. | sign up: register.
+related: approve, authorise, endorse, green-light
+
+## Backfill in
+use: Technical. It means adding data that is missing from the past. The common form is just "backfill". It can also mean filling a vacated job.
+= Fill missing past data: to add records for earlier periods
+hi: पिछले समय के छूटे हुए डेटा को बाद में भर देना
+- We backfilled in three months of missing metrics after fixing the exporter.
+- The migration script backfills old records with a default value.
+= Fill a vacancy: to replace a person who left
+hi: किसी छोड़कर गए व्यक्ति की जगह नए को रखना
+- We need to backfill her position.
+- They backfilled the role within a month.
+syn: fill in, populate, restore, replace
+pairs: backfill data, backfill a column, backfill missing records, backfill a role
+vs: backfill: add missing past data, or replace a person. | fill in: add missing details. | back up: save a copy.
+related: populate, fill in, replace, restore
+
+## whip up
+use: Informal and lively. It describes making something quickly with little preparation. It can also describe stirring up feelings in a crowd.
+= Prepare quickly: to make food or something else in a short time
+hi: जल्दी से खाना या कोई चीज़ तैयार कर देना
+- She whipped up a delicious dinner in under thirty minutes.
+- He whipped up a quick prototype overnight to validate the idea.
+= Stir up feelings: to excite a crowd or emotion
+hi: भीड़ में भावनाएँ भड़काना
+- The speaker whipped up the crowd.
+- They whipped up support for the plan.
+syn: rustle up, throw together, make quickly, knock up (prepare) | stir up, rouse (excite)
+pairs: whip up a meal, whip up a prototype, whip up support, whip up a storm
+vs: whip up: prepare quickly, or excite. | whip into shape: improve until good. | whisk: beat with a whisk.
+related: rustle up, throw together, stir up, rouse
+
+## Map over
+use: Programming term. It means applying a function to each item in a collection. In ordinary English it has no common meaning.
+= Apply to every item: to run a function over all items in a list
+hi: किसी सूची के हर आइटम पर एक फ़ंक्शन लागू करना
+- We mapped the normalisation function over the entire dataset.
+- The pipeline maps a cleanup step over every item.
+syn: apply to each, transform, iterate over, run across
+pairs: map over a list, map over an array, map a function over, map over the results
+vs: map over: apply a function to each item. | map to: associate one thing with another. | map out: plan in detail.
+related: iterate, transform, apply, map to
+
+## Lean toward
+use: Used for a soft preference, not a final decision. "Lean towards" is the British spelling variant.
+= Slightly prefer: to be inclined towards one choice
+hi: किसी विकल्प की ओर हल्का झुकाव होना
+- I'm leaning toward the managed service; less ops burden, even at a higher cost.
+- The panel was leaning towards approval.
+syn: favour, be inclined to, prefer, tend towards
+pairs: lean toward a decision, lean toward the left, lean toward caution, lean toward option two
+vs: lean toward: slightly prefer. | lean on: rely on, or pressure. | lean in: move closer, or commit.
+region: American speakers write "toward"; British speakers often write "towards".
+related: favour, incline to, prefer, tend towards
+
+## Come by
+use: Two common meanings: visit briefly, and obtain something with some difficulty. "Hard to come by" means rare.
+= Visit briefly: to stop at a place
+hi: थोड़ी देर के लिए कहीं रुककर मिलने आना
+- Come by my office after lunch.
+- She came by to drop off a parcel.
+= Obtain: to get something, often something rare
+hi: कोई चीज़, अक्सर मुश्किल से, हासिल करना
+- Good engineers who also communicate well are hard to come by.
+- How did you come by that painting?
+syn: drop by, stop by, call in (visit) | get, acquire, find (obtain)
+pairs: come by the office, hard to come by, come by a bargain, come by honestly
+vs: come by: visit briefly, or obtain. | come across: find by chance. | come over: visit someone's home.
+related: drop by, stop by, obtain, acquire
+
+## Sync down
+use: Technical. A device or client pulls the latest data from a remote server. The reverse direction is "sync up".
+= Download updated data: to pull the latest version from a source
+hi: दूर के स्रोत से नवीनतम डेटा डाउनलोड करके मिलाना
+- The client syncs down the latest config on startup.
+- Sync down the production schema before running migrations.
+syn: pull, download, fetch, update
+pairs: sync down changes, sync down the schema, sync down config, sync down data
+vs: sync down: pull the latest from a remote source. | sync up: send local data to a remote source. | sync: make two copies match.
+related: pull, fetch, download, sync up
+
+## Get someone down
+use: Used for causing sadness or low spirits. "Get down" is common as a short form. The person comes between the words.
+= Make someone sad: to lower their mood
+hi: किसी को उदास या निराश कर देना
+- Don't let that comment get you down.
+- Rainy weather always gets me down.
+syn: depress, discourage, dishearten, bring down
+pairs: get me down, don't let it get you down, get someone down, get down about
+vs: get someone down: make them sad. | get down to: begin to deal with. | get down: descend, or write something.
+related: depress, bring down, dishearten, discourage
+
+## Try out
+use: Used for testing something new. It can mean using a tool for the first time, or testing for a team. "Tryout" is the noun.
+= Test something new: to use something to see if it works
+hi: किसी नई चीज़ को आज़माकर देखना
+- Let's try out the new caching strategy on staging before committing to it.
+- She tried out three different frameworks.
+= Audition: to compete for a place on a team
+hi: किसी टीम या भूमिका के लिए परखे जाना
+- He tried out for the football team.
+- She's trying out for the lead role.
+syn: test, test out, sample, experiment with (test) | audition, compete (audition)
+pairs: try out a new tool, try out an idea, try out for a team, a tryout
+vs: try out: test, or audition. | try on: wear to check the fit. | try for: attempt to get.
+related: test out, sample, audition, experiment
+
+## Anchor on
+use: Used for basing a decision or estimate on a fixed point. Psychologists use "anchoring" for a bias: people stick to the first number they hear.
+= Base on a solid point: to ground your reasoning in something firm
+hi: अपने तर्क या अनुमान को किसी ठोस आधार पर टिकाना
+- Anchor the estimate on actual historical data, not gut feel.
+- We anchored the pricing decision on customer willingness to pay.
+= Fix to one idea: to rely too much on a first number
+hi: पहली सुनी संख्या या बात पर ज़रूरत से ज़्यादा टिके रहना
+- Buyers anchor on the first price they hear.
+- Don't anchor on the opening offer.
+syn: base on, ground in, rest on, centre on
+pairs: anchor on data, anchor on a number, anchor on a price, anchoring bias
+vs: anchor on: base on a fixed point. | anchor in: fix firmly in place. | anchor (noun): a heavy device that holds a boat.
+related: base on, ground in, benchmark, centre on
+
+## Fall / Fell Apart
+use: Used for objects that break up, plans that fail, and people who lose emotional control. Informal and very common.
+= Break into pieces: for an object to come apart
+hi: किसी वस्तु का टुकड़े-टुकड़े होकर बिखर जाना
+- The old chair fell apart when I sat on it.
+- The book fell apart in my hands.
+= Fail: for a plan or system to collapse
+hi: किसी योजना या व्यवस्था का विफल हो जाना
+- Our plan fell apart when the funding disappeared.
+- The deal fell apart at the last minute.
+= Lose emotional control: to break down emotionally
+hi: भावनात्मक रूप से टूट जाना
+- After the breakup, she completely fell apart.
+- He fell apart under pressure.
+syn: disintegrate, break up, come apart (pieces) | collapse, fail, fall through (fail) | break down, crack (emotion)
+pairs: fall apart at the seams, fall apart completely, the plan fell apart, fall apart emotionally
+vs: fall apart: break up, fail, or lose control. | fall through: fail to happen. | break apart: separate into pieces.
+related: collapse, disintegrate, fall through, break down
+
+## Merge in
+use: Used in software for adding a branch or change into the main code. The common forms are "merge in" and "merge into".
+= Combine code: to add a change into the main branch
+hi: किसी बदलाव को मुख्य ब्रांच में जोड़ना
+- Once CI is green, merge it in.
+- He merged the hotfix in without waiting for the full review cycle.
+= Join traffic: to move into a flow of vehicles
+hi: चलते यातायात की धारा में शामिल होना
+- Merge in smoothly at the junction.
+- Cars merge in from the slip road.
+syn: combine, integrate, fold in, add
+pairs: merge in a branch, merge it in, merge in the changes, merge in traffic
+vs: merge in: add into a larger whole. | merge into: become part of something. | merge with: combine with.
+related: integrate, combine, fold in, rebase
+
+## Ease off
+use: Used for becoming less intense, slower or weaker, or for reducing pressure. It can be about weather, traffic, pain or effort.
+= Reduce in intensity: to become less strong or fast
+hi: तीव्रता, दबाव या गति का कम होना
+- Traffic eased off once the promotion ended.
+- Ease off the aggressive retries; they're what's causing the cascade.
+= Relax pressure on someone: to be less demanding
+hi: किसी पर दबाव कम करना
+- The coach eased off after the win.
+- Ease off him; he's trying.
+syn: reduce, slacken, let up, die down
+pairs: ease off the pressure, ease off the gas, the rain eased off, ease off a little
+vs: ease off: become less intense. | ease up: nearly the same. | ease into: start slowly.
+related: let up, die down, taper off, ease up
+
+## Tier up
+use: Technical and rare. It describes moving data or customers to a higher, faster or more expensive level of service.
+= Move to a higher tier: to move data to faster storage
+hi: डेटा को तेज़ और ऊँची श्रेणी वाले स्टोरेज में ले जाना
+- We tier hot data up to SSD-backed storage automatically.
+- Frequently accessed records get tiered up after three reads.
+= Upgrade a plan: to move to a higher service level
+hi: किसी सेवा की उच्च श्रेणी में चले जाना
+- Customers tier up when they need more seats.
+- She tiered up to the premium plan.
+syn: move up, upgrade, promote, step up
+pairs: tier up data, tier up storage, tier up a plan, tier up automatically
+vs: tier up: move to a higher level. | tier down: move to a lower level. | tiered: arranged in levels.
+related: upgrade, promote, tier down, move up
+
+## Give in
+use: Common. It means stopping resistance after a struggle, or handing in work. "Give in to" something means be defeated by it, such as a temptation.
+= Stop resisting: to accept something unwillingly
+hi: विरोध के बाद मजबूरी में मान लेना
+- He gave in and agreed to the tighter deadline after two rounds of pushback.
+- We finally gave in and adopted the new tool.
+= Submit work: to hand something in
+hi: काम या दस्तावेज़ जमा करना
+- Give in your homework on Monday.
+- She gave in her resignation.
+syn: surrender, yield, concede, back down (stop resisting) | hand in, submit (submit)
+pairs: give in to pressure, give in to temptation, give in at last, give in your work
+vs: give in: stop resisting, or hand in. | give up: stop trying. | give out: distribute or stop working.
+related: surrender, yield, concede, cave in
+
+## Shut down
+use: Used for turning off a machine, closing a business, stopping an activity and, informally, emotionally withdrawing from conversation.
+= Stop operating: to turn off a machine or close a business
+hi: मशीन या कारोबार का बंद हो जाना
+- The company shut down after ten years.
+- Shut down the server before the update.
+= Withdraw emotionally: to stop responding
+hi: भावनात्मक रूप से बात करना बंद कर देना
+- She just shuts down when the topic gets emotional.
+- He shut down during the argument.
+= Stop someone: to block a proposal or opponent
+hi: किसी प्रस्ताव या विरोधी को रोक देना
+- The manager shut down the idea.
+- The defence shut down their star player.
+syn: close, power off, turn off, cease (operate) | clam up, withdraw (emotion) | block, stop (stop)
+pairs: shut down a server, shut down a business, shut down a plan, shut down emotionally
+vs: shut down: stop operating, withdraw, or block. | close down: stop a business. | shut off: stop a supply or device.
+related: close down, power off, clam up, block
+
+## Kick in
+use: Informal. It means something begins to have an effect, often automatically. It can also mean contributing money.
+= Begin to take effect: to start working at a certain point
+hi: किसी चीज़ का असर या काम शुरू हो जाना
+- As soon as the music kicked in, the whole crowd started jumping.
+- Auto-scaling kicks in once cluster CPU usage crosses 70%.
+= Contribute money: to give a share
+hi: किसी साझा ख़र्च में अपना हिस्सा देना
+- Everyone kicked in five dollars.
+- She kicked in for the gift.
+syn: take effect, begin, activate, start working (effect) | chip in, contribute (money)
+pairs: kick in automatically, the medicine kicked in, kick in at, kick in some money
+vs: kick in: begin to take effect, or contribute. | kick off: begin an event. | kick out: force to leave.
+related: take effect, activate, chip in, start working
+
+## Expand on
+use: Used when you add detail to something you already said. "Expand upon" is the formal version.
+= Add detail: to say more about a point
+hi: पहले कही बात पर और विस्तार से बताना
+- Let me expand on that: the risk isn't the migration, it's the rollback.
+- He expanded on his answer once the room settled.
+syn: elaborate on, develop, flesh out, add to
+pairs: expand on a point, expand on an idea, expand on your answer, expand on a theme
+vs: expand on: add detail to something said. | expand: become bigger. | elaborate on: the same, more formal.
+related: elaborate, flesh out, develop, go into detail
+
+## Own up
+use: Informal. It means admitting you did something wrong. It is usually followed by "to" and the mistake.
+= Admit responsibility: to confess a mistake
+hi: अपनी ग़लती की ज़िम्मेदारी स्वीकार करना
+- He owned up to breaking the build instead of letting someone else take the blame.
+- A blameless postmortem starts with people owning up quickly.
+syn: confess, admit, come clean, fess up
+pairs: own up to a mistake, own up to it, own up honestly, own up to the crime
+vs: own up: admit a mistake. | come clean: tell the whole truth. | own: possess something.
+related: confess, come clean, admit, fess up
+
+## Add on
+use: Used for adding an extra piece to a base product or plan. As a noun, an "add-on" is an extra feature or service.
+= Include something extra: to attach more to a base plan
+hi: मूल योजना या उत्पाद के साथ कुछ अतिरिक्त जोड़ना
+- We added on a monitoring dashboard as an extra deliverable this sprint.
+- The enterprise tier adds on SSO and audit logs.
+syn: attach, append, tack on, include
+pairs: add on a feature, add on a fee, an add-on, add on extra
+vs: add on: attach extra. | add up: total or make sense. | add to: increase something.
+related: append, tack on, supplement, add-on
+
+## Sprinkle them in
+use: Figurative use of "sprinkle". You add small amounts of something here and there, such as examples, jokes or spices.
+= Add here and there: to include small amounts across something
+hi: बीच-बीच में थोड़ी-थोड़ी मात्रा में कुछ मिलाना
+- When you're writing your report, sprinkle in a few real-life examples to make it more engaging.
+- The chef sprinkled in a little salt.
+syn: scatter, weave in, add lightly, dot around
+pairs: sprinkle in examples, sprinkle in humour, sprinkle them in, sprinkle with
+vs: sprinkle in: add lightly in small amounts. | sprinkle on: scatter over a surface. | pepper with: fill with many small things.
+related: scatter, weave in, dot, dash in
+
+## Phase in
+use: Used for bringing in a policy or system step by step instead of all at once. The opposite is "phase out".
+= Introduce gradually: to bring in something in stages
+hi: किसी नीति या व्यवस्था को चरणों में लागू करना
+- The new policy will be phased in over the next few months.
+- They plan to phase in the new training program by summer.
+syn: introduce gradually, roll out, ease in, implement in stages
+pairs: phase in a policy, phase in over time, phase in the changes, phased in gradually
+vs: phase in: introduce gradually. | phase out: end gradually. | roll out: launch to many users.
+related: phase out, roll out, ease in, introduce
+
+## Hold out
+use: Many meanings. It can mean keep back, resist, offer, last, or demand more. In machine learning, a "hold-out set" is data kept for testing.
+= Keep back: to reserve something aside
+hi: किसी चीज़ को अलग रखना
+- We held out 20% of the data as a validation set.
+- He held out part of the payment.
+= Refuse to give in: to resist until you get what you want
+hi: माँग मानी जाने तक डटे रहना
+- The vendor held out for a better price for two more weeks.
+- The workers held out for higher pay.
+= Last: for supplies or hope to continue
+hi: आपूर्ति या उम्मीद का टिके रहना
+- The food held out until spring.
+- Hope held out for days.
+syn: reserve, set aside (keep) | resist, stand firm, hold firm (refuse) | last, endure (last)
+pairs: hold out for more, hold out hope, hold out a hand, a hold-out set
+vs: hold out: reserve, resist, or last. | hold off: delay. | hold on: wait.
+related: stand firm, reserve, endure, hold off
+
+## Dedicate oneself to
+use: Formal pattern. The pronoun changes: "dedicate yourself", "dedicated himself". It means giving your time and energy fully to something.
+= Commit fully: to give all your effort to a cause or goal
+hi: किसी उद्देश्य के लिए पूरी तरह समर्पित हो जाना
+- He dedicated himself to teaching underprivileged kids.
+- You have to dedicate yourself to your craft.
+syn: devote yourself to, commit to, give yourself to, apply yourself to
+pairs: dedicate yourself to a cause, dedicate yourself to learning, dedicate your life to, dedicated to
+vs: dedicate oneself to: commit fully. | dedicate to: give credit to someone, as in a book. | devote to: use time or effort for something.
+related: devote, commit, pledge, apply yourself
+
+## Note down
+use: Used for writing something short so you do not forget it. It is slightly more careful than "jot down".
+= Write down: to record information for later
+hi: बाद के लिए किसी बात को लिख लेना
+- Her answers were noted down on the chart.
+- He quickly noted down the key points from the meeting.
+syn: write down, jot down, record, take down
+pairs: note down details, note down a number, note down the points, note it down
+vs: note down: write for later. | note: notice. | jot down: write quickly.
+related: jot down, write down, record, take down
+
+## Push out
+use: Used in software for delivering a release or update to users. It also means forcing someone out.
+= Release to users: to deliver a build or update
+hi: किसी बिल्ड या अपडेट को उपयोगकर्ताओं या दूसरे सिस्टम तक भेजना
+- We push the build out to the artifact repository as part of CI.
+- The new model gets pushed out to the serving fleet.
+= Force out: to make someone leave
+hi: किसी को जबरन हटा देना
+- He was pushed out of the company.
+- Big chains push out small shops.
+syn: release, deploy, ship, publish (release) | oust, force out (force)
+pairs: push out an update, push out a release, push out a rival, pushed out of a job
+vs: push out: release, or force out. | push back: resist, or delay. | push through: force approval.
+related: release, deploy, ship, oust
+
+## Roll over
+use: Many meanings. In finance and leave policies it means to carry forward. It can also mean turn your body over, or in operations replace parts gradually.
+= Carry forward: to move a balance to the next period
+hi: बचे हुए धन या छुट्टी को अगले समय में ले जाना
+- Unused vacation days roll over to next year.
+- Roll over your pension into a new account.
+= Replace gradually: to update things step by step
+hi: चीज़ों को चरणों में बदलना
+- We roll the model over gradually so we can catch regressions early.
+- Credentials roll over automatically every ninety days.
+= Turn over: to move your body to the other side
+hi: करवट बदलना या पलट जाना
+- He rolled over and went back to sleep.
+- The dog rolled over.
+syn: carry forward, extend, renew (carry) | rotate, replace (replace) | turn over (body)
+pairs: roll over a balance, roll over a loan, roll over and play dead, roll over credentials
+vs: roll over: carry forward, replace gradually, or turn over. | roll out: launch gradually. | roll back: undo a change.
+related: carry over, rotate, renew, turn over
+
+## Ratchet up
+use: Used for increasing something step by step, usually pressure, tension or standards. A ratchet only moves one way, so the increase is hard to undo.
+= Increase gradually: to raise something step by step
+hi: किसी चीज़, जैसे दबाव या सुरक्षा, को चरणबद्ध तरीके से बढ़ाना
+- The client ratcheted up the pressure.
+- They ratcheted up security after the incident.
+syn: escalate, step up, intensify, raise
+pairs: ratchet up pressure, ratchet up tensions, ratchet up security, ratchet up prices
+vs: ratchet up: increase step by step. | ratchet down: reduce step by step. | step up: increase or take responsibility.
+origin: From the ratchet, a mechanism with teeth that moves forward but cannot go back.
+related: escalate, intensify, step up, ramp up
+
+## Switch over
+use: Used for moving from one system, provider or mode to another. The noun is "switchover". It suggests a complete change.
+= Change completely: to move to a new system or provider
+hi: किसी नई प्रणाली या प्रदाता पर पूरी तरह चले जाना
+- We switched over to the new payment provider last week.
+- The DNS switchover happened without any downtime.
+= Change channel: to move to another programme
+hi: टीवी चैनल या मोड बदलना
+- Switch over to the news.
+- She switched over to the other channel.
+syn: change over, transition, move across, migrate
+pairs: switch over to, switch over to a new system, a smooth switchover, switch over completely
+vs: switch over: change completely. | switch off: turn off. | switch on: turn on.
+related: change over, migrate, transition, cut over
+
+## Ties back
+use: The base verb is "tie back". It means to connect something to an earlier point, often in a discussion or analysis.
+= Connect to an earlier point: to relate something to what came before
+hi: किसी बात को पहले की किसी बात से जोड़ना
+- This discussion ties back to what we were saying yesterday.
+- The error ties back to the cache change.
+= Fasten back: to secure with a tie
+hi: किसी चीज़ को बाँधकर पीछे कर देना
+- She tied back her hair.
+- Tie back the curtains.
+syn: relate to, link to, connect to, circle back to (connect) | fasten, bind (fasten)
+pairs: tie back to, ties back to, tie it back to, tie back the hair
+vs: tie back: connect to an earlier point. | tie in: connect or fit with. | tie up: fasten, or occupy.
+related: relate, link, connect, tie in
+
+## Chipping away | Chip away
+use: The base is "chip away at". It describes slow, steady progress on a big task, or the slow wearing down of something.
+= Make slow progress: to work bit by bit on something large
+hi: किसी बड़े या कठिन काम पर धीरे-धीरे थोड़ा-थोड़ा आगे बढ़ना
+- We're chipping away at the backlog one ticket at a time.
+- She's been chipping away at her thesis all year.
+= Wear down gradually: to weaken something slowly
+hi: किसी चीज़ को धीरे-धीरे कमज़ोर करना
+- Constant criticism chipped away at his confidence.
+- The waves chipped away at the cliff.
+syn: work away at, plug away at, whittle down (progress) | erode, wear down (weaken)
+pairs: chip away at a problem, chip away at a debt, chip away at confidence, chip away at a lead
+vs: chip away: make slow progress or wear down. | chip in: contribute. | chip off: break a small piece off.
+related: plug away, whittle down, erode, wear down
+
+## bounce around
+use: Informal. It describes moving from one place, job or idea to another without settling. It can also be about ideas being discussed.
+= Move often: to change places or jobs frequently
+hi: बार-बार एक जगह या नौकरी से दूसरी में जाना
+- Early in my career, I bounced around different technologies such as AWS, MLOps and data engineering.
+- He bounced around between several schools.
+= Discuss ideas: to throw ideas about in a group
+hi: समूह में विचारों पर खुलकर बातचीत करना
+- Let's bounce some ideas around.
+- They bounced the plan around all day.
+syn: drift, move around, hop around, job-hop (move) | toss around, kick around (ideas)
+pairs: bounce around jobs, bounce around ideas, bounce around the country, bounce around between teams
+vs: bounce around: move often, or discuss ideas. | bounce back: recover. | bounce off: test an idea with someone.
+related: kick around, toss around, drift, move around

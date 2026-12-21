@@ -1,8 +1,8 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Extras } from '@/components/Extras';
 import { Senses } from '@/components/Senses';
 import { Sentences } from '@/components/Sentences';
 import { Btn, Card, Eyebrow, Field, Text, confirm } from '@/components/ui';
@@ -61,9 +61,9 @@ function WordView({ word, onClose, onEdit }: { word: Word; onClose: () => void; 
       />
       <ScrollView contentContainerStyle={[s.content, { paddingTop: 4 }]}>
         {/* The word itself */}
-        <LinearGradient colors={c.hero} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: 26, padding: 24, marginBottom: 14, alignItems: 'center' }}>
-          <Text style={{ fontSize: 11, fontWeight: '800', color: '#FFFFFFB3', letterSpacing: 1.4, textAlign: 'center' }}>{heading.toUpperCase()}</Text>
-          <Text style={{ fontFamily: F.display, fontSize: 38, lineHeight: 46, fontWeight: '700', color: '#fff', textAlign: 'center', marginTop: 10 }}>
+        <View style={{ borderRadius: 20, paddingVertical: 16, paddingHorizontal: 18, marginBottom: 12, alignItems: 'center', backgroundColor: c.primarySoft }}>
+          <Text style={{ fontSize: 11, fontWeight: '700', color: c.tint, letterSpacing: 1.2, textAlign: 'center' }}>{heading.toUpperCase()}</Text>
+          <Text style={{ fontFamily: F.display, fontSize: 28, lineHeight: 34, fontWeight: '600', color: c.text, textAlign: 'center', marginTop: 6 }}>
             {word.term}
           </Text>
           <Pressable
@@ -71,29 +71,32 @@ function WordView({ word, onClose, onEdit }: { word: Word; onClose: () => void; 
             accessibilityLabel={`Pronounce ${word.term}`}
             style={({ pressed }) => [
               s.row,
-              { gap: 8, marginTop: 14, paddingVertical: 8, paddingHorizontal: 16, borderRadius: 999, backgroundColor: '#FFFFFF26', opacity: pressed ? 0.7 : 1 },
+              { gap: 6, marginTop: 10, paddingVertical: 6, paddingHorizontal: 12, borderRadius: 999, backgroundColor: c.card, opacity: pressed ? 0.7 : 1 },
             ]}
           >
-            <Ionicons name="volume-high" size={18} color="#fff" />
-            <Text style={{ fontSize: 15, color: '#fff', fontWeight: '600' }}>{word.pron || 'Listen'}</Text>
+            <Ionicons name="volume-high" size={16} color={c.tint} />
+            <Text style={{ fontSize: 14, color: c.text, fontWeight: '500' }}>{word.pron || 'Listen'}</Text>
           </Pressable>
-          <View style={[s.row, { gap: 8, marginTop: 16 }]}>
-            <View style={{ paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, backgroundColor: '#00000026' }}>
-              <Text style={{ fontSize: 10, fontWeight: '800', color: '#fff', letterSpacing: 0.8 }}>{STATUS_LABEL[status].toUpperCase()}</Text>
+          <View style={[s.row, { gap: 8, marginTop: 10 }]}>
+            <View style={{ paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999, backgroundColor: c.card }}>
+              <Text style={{ fontSize: 10, fontWeight: '700', color: c.sub, letterSpacing: 0.8 }}>{STATUS_LABEL[status].toUpperCase()}</Text>
             </View>
             {word.particle ? (
-              <View style={{ paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, backgroundColor: '#00000026' }}>
-                <Text style={{ fontSize: 10, fontWeight: '800', color: '#fff', letterSpacing: 0.8 }}>PARTICLE: {word.particle.toUpperCase()}</Text>
+              <View style={{ paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999, backgroundColor: c.card }}>
+                <Text style={{ fontSize: 10, fontWeight: '700', color: c.sub, letterSpacing: 0.8 }}>PARTICLE: {word.particle.toUpperCase()}</Text>
               </View>
             ) : null}
           </View>
-        </LinearGradient>
+        </View>
 
         {word.senses.length > 0 ? (
-          <Card>
-            <Eyebrow>{word.senses.length > 1 ? `${word.senses.length} ways to use it` : 'Meaning and use'}</Eyebrow>
-            <Senses senses={word.senses} usage={word.usage} />
-          </Card>
+          <>
+            <Card>
+              <Eyebrow>{word.senses.length > 1 ? `${word.senses.length} ways to use it` : 'Meaning and use'}</Eyebrow>
+              <Senses senses={word.senses} usage={word.usage} />
+            </Card>
+            {word.extra ? <Extras extra={word.extra} /> : null}
+          </>
         ) : (
           <>
             <Card>

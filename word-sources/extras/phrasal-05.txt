@@ -1,0 +1,349 @@
+## Hold off
+hi: अभी कोई काम न करके रुके रहना
+syn: delay, wait, postpone, put off
+pairs: hold off on a decision, hold off for now, hold off the rain, hold off an attack
+vs: hold off: not do something yet, or keep something away. | hold on: wait for a short time. | hold back: stop yourself or something from moving forward.
+related: postpone, wait, put off, hold back
+
+## Zoom in
+hi: नज़दीक से देखना, बड़ा करके देखना
+syn: magnify, focus, look closer, enlarge
+pairs: zoom in on a photo, zoom in on the details, zoom in on the map, zoom in closer
+vs: zoom in: look closer or magnify. | zoom in on: focus on one thing. | zoom out: step back to see more.
+related: magnify, zoom in on, focus, zoom out
+
+## Roll out
+hi: किसी उत्पाद या बदलाव को चरणों में लागू करना
+syn: launch, introduce, release, deploy
+pairs: roll out a feature, roll out a new policy, roll out gradually, a rollout
+vs: roll out: launch gradually. | roll back: undo a change. | roll over: carry forward, or turn over.
+related: launch, deploy, release, rollback
+
+## Sizzle out
+hi: धीरे-धीरे जोश खोकर बेनतीजा खत्म हो जाना
+syn: fizzle out, die out, peter out, fade
+pairs: sizzle out quickly, the excitement sizzled out, the plan sizzled out
+vs: sizzle out: lose energy and end with nothing, and is a rare form. | fizzle out: the usual form, with the same meaning. | burn out: stop from exhaustion.
+related: fizzle out, peter out, die out, fade away
+
+## Join up
+hi: सदस्य बनना या मिलकर ताकत जोड़ना
+syn: enlist, enrol, team up, merge
+pairs: join up with friends, join up the army, join up for the project, join the dots up
+vs: join up: become a member or join forces. | join in: take part in an activity. | join forces: combine efforts.
+related: team up, enlist, sign up, join forces
+
+## Go away
+hi: चले जाना | छुट्टी पर बाहर जाना
+syn: leave, depart, clear off (leave) | travel, take a trip (holiday)
+pairs: go away for the weekend, go away and think, go away on holiday, the pain went away
+vs: go away: leave, or travel for a holiday. | go away: rude when said to a person. | get away: escape or take a short break.
+related: leave, depart, get away, take a trip
+
+## Use up
+hi: किसी चीज़ को पूरी तरह इस्तेमाल करके खत्म कर देना
+syn: finish, exhaust, consume, deplete
+pairs: use up the milk, use up all the data, use up the leftovers, used up
+vs: use up: use all of something. | run out of: have none left. | wear out: become unusable from use.
+related: exhaust, consume, run out, deplete
+
+## Roll off
+hi: किसी सतह से लुढ़ककर गिरना | आसानी से मुँह से निकलना
+syn: slip off, fall off (surface) | flow easily (tongue)
+pairs: roll off the table, roll off the tongue, roll off the production line, roll off a cliff
+vs: roll off: fall by rolling, or come out easily. | roll off the tongue: easy to say. | roll off the line: come out of a factory.
+related: slip off, roll over, flow, come off
+
+## Zero in on
+hi: किसी ख़ास चीज़ पर निशाना साधना या ध्यान केंद्रित करना
+syn: focus on, home in on, target, pinpoint
+pairs: zero in on the problem, zero in on a target, zero in on the cause, zero in on details
+vs: zero in on: focus on a specific thing. | home in on: nearly the same, and slightly more British. | narrow down: reduce the number of options.
+related: home in on, focus on, pinpoint, narrow down
+
+## Press on
+hi: दृढ़ता से आगे बढ़ते रहना
+syn: continue, push on, persevere, carry on
+pairs: press on with, press on regardless, press on through, press on to the end
+vs: press on: continue with determination. | carry on: continue, with less effort implied. | push on: nearly the same.
+related: persevere, carry on, push on, keep going
+
+## Sort out
+hi: समस्या सुलझाना | चीज़ों को क्रम में लगाना
+syn: solve, resolve, fix, settle (problem) | organise, arrange, tidy (order)
+pairs: sort out a problem, sort out the files, sort it out, sort things out
+vs: sort out: solve a problem, or organise. | work out: solve by thinking. | sort through: look through items to organise them.
+related: resolve, fix, organise, work out
+
+## Find out
+hi: कोई तथ्य पता लगाना | किसी की गलती पकड़ लेना
+syn: discover, learn, check, uncover (fact) | catch, expose (wrongdoing)
+pairs: find out the truth, find out about, find out how, get found out
+vs: find out: learn a fact, or discover wrongdoing. | find: locate something. | figure out: solve by thinking.
+related: discover, learn, uncover, figure out
+
+## Hand off
+hi: ज़िम्मेदारी किसी और को सौंप देना
+syn: pass on, transfer, delegate, hand over
+pairs: hand off a task, hand off to the team, hand off the ball, a handoff
+vs: hand off: pass responsibility to another person. | hand over: give control or an object. | hand in: submit work.
+related: hand over, transfer, delegate, pass on
+
+## Make up
+hi: कहानी या बहाना गढ़ना | झगड़े के बाद सुलह करना | मिलकर किसी चीज़ का हिस्सा बनना | कमी पूरी करना
+syn: invent, fabricate, concoct (invent) | reconcile, patch things up (friends again) | form, compose (whole) | compensate, offset (make up for)
+pairs: make up a story, make up an excuse, make up after a fight, make up for lost time
+vs: make up: invent, reconcile, form, or compensate. | make up for: compensate for something lost. | make out: see with difficulty.
+related: invent, reconcile, compose, compensate
+
+## Run past
+hi: कुछ करने से पहले किसी की राय के लिए रखना | किसी के पास से तेज़ी से निकल जाना
+syn: run by, check with, consult (review) | dash past, speed past (move)
+pairs: run it past me, run it past legal, run an idea past someone, run past someone
+vs: run past: ask for review before acting, or move quickly by. | run by: the American way to say the same thing. | run through: practise or review quickly.
+region: British speakers often say "run it past me"; American speakers often say "run it by me".
+related: run by, check with, sound out, consult
+
+## Throw In
+hi: मुफ़्त में या अतिरिक्त रूप से जोड़ देना
+syn: add, include, give free, tack on
+pairs: throw in a free gift, throw in extra, throw in a comment, throw in the towel
+vs: throw in: add something extra. | throw in the towel: give up. | throw out: remove or reject.
+related: add, include, tack on, bundle
+
+## Lay Down
+hi: कोई चीज़ आराम से नीचे रखना | आधिकारिक नियम तय करना
+syn: put down, place, set down (put) | establish, set, impose (rules)
+pairs: lay down your weapons, lay down the law, lay down the rules, lay down a foundation
+vs: lay down: place something, or set rules. | lie down: rest flat, which takes no object. | lay out: arrange or explain.
+related: put down, establish, set, impose
+
+## Put out/off
+hi: आग बुझाना या कुछ प्रकाशित करना | टालना या हतोत्साहित करना
+syn: extinguish, publish, release (put out) | delay, discourage (put off)
+pairs: put out a fire, put out a statement, put off a meeting, put someone off
+vs: put out: extinguish, publish, or inconvenience. | put off: delay or discourage. | put up: build, or provide a bed.
+related: extinguish, publish, postpone, discourage
+
+## Go ahead with
+hi: तय किए गए काम को आगे बढ़ाना
+syn: proceed with, carry on with, press ahead with
+pairs: go ahead with the plan, go ahead with the launch, go ahead with the project, go ahead with the purchase
+vs: go ahead with: proceed with a decided plan. | go ahead: start or continue. | go along with: agree to something.
+related: proceed with, press ahead, carry on with, push ahead
+
+## Check out
+hi: किसी चीज़ को देखना या आज़माना | होटल छोड़ते समय भुगतान करना | दुकान में बिल चुकाना
+syn: look at, try, examine, inspect (look) | leave, settle up (hotel) | pay, buy (shop)
+pairs: check out a website, check out of the hotel, check out the details, check out online
+vs: check out: look at something, leave a hotel, or pay in a shop. | check in: arrive or register. | check up on: investigate whether all is fine.
+related: look at, inspect, pay, leave
+
+## Left out
+hi: शामिल न किया गया
+syn: excluded, omitted, ignored, sidelined
+pairs: feel left out, left out of the team, left out of the plan, leave something out
+vs: left out: excluded. | leave out: not include. | left over: remaining after use.
+related: excluded, omitted, overlooked, sidelined
+
+## Wrap Up
+hi: मीटिंग या काम खत्म करना | उपहार को लपेटना | गर्म कपड़े पहनना (ब्रिटिश)
+syn: finish, conclude, end (finish) | cover, pack (present) | dress warmly (British)
+pairs: wrap up the meeting, wrap up a gift, wrap up warm, let's wrap up
+vs: wrap up: finish, cover, or dress warmly. | wrap around: curve around something. | sum up: give the main points.
+region: British speakers use "wrap up" to mean dress warmly, for example "wrap up warm".
+related: conclude, finish, sum up, close
+
+## Mellow out
+hi: शांत और आराम में आना
+syn: chill out, relax, calm down, unwind
+pairs: mellow out and relax, mellow out with age, mellow out a bit, a mellowed out sound
+vs: mellow out: become calm and relaxed. | chill out: nearly the same, and more informal. | calm down: stop being upset.
+related: chill out, unwind, relax, loosen up
+
+## Even out
+hi: बराबर या समतल होना
+syn: level out, balance, equalise, smooth out
+pairs: even out the differences, even out over time, even out the surface, even out the workload
+vs: even out: become equal or level. | level off: stop rising or falling. | balance out: cancel each other.
+related: level out, balance out, smooth out, equalise
+
+## Come on over
+hi: मेरे घर आ जाओ (निमंत्रण)
+syn: drop by, visit, stop by, pop round
+pairs: come on over for dinner, come on over after work, come on over anytime, why not come on over
+vs: come on over: a warm invitation to visit. | come over: visit someone, or be affected. | drop by: visit briefly.
+region: American speakers say "come on over"; British speakers often say "pop round".
+related: drop by, stop by, pop round, visit
+
+## Step up
+hi: ज़रूरत के वक्त ज़्यादा ज़िम्मेदारी लेना | प्रयास या गतिविधि बढ़ाना
+syn: take charge, volunteer, take responsibility (responsibility) | increase, intensify, boost (increase)
+pairs: step up to the plate, step up when needed, step up efforts, step up security
+vs: step up: take responsibility, or increase. | step in: help by intervening. | step down: leave a senior position.
+related: take charge, intensify, rise to the occasion, ramp up
+
+## Calm down
+hi: शांत होना या किसी को शांत कराना
+syn: relax, settle, cool off, compose yourself
+pairs: calm down the crowd, calm down after an argument, take a deep breath and calm down, calm yourself down
+vs: calm down: become relaxed or make someone relaxed. | settle down: become quiet or comfortable. | cool off: lose anger.
+related: relax, cool off, settle down, simmer down
+
+## Work out
+hi: कसरत करना | अच्छी तरह खत्म होना | हिसाब लगाना या हल निकालना
+syn: exercise, train (exercise) | succeed, turn out well (succeed) | calculate, solve (solve)
+pairs: work out at the gym, work out well, work out the cost, work out a plan
+vs: work out: exercise, succeed, or solve. | figure out: understand by thinking. | work on: spend effort improving something.
+related: exercise, solve, calculate, pan out
+
+## weigh on
+hi: चिंता या बोझ बनकर मन पर दबाव डालना
+syn: worry, burden, trouble, press on
+pairs: weigh on my mind, weigh on the economy, weigh heavily on, weigh on someone
+vs: weigh on: press on the mind as a worry. | weigh up: compare options. | weigh in: give an opinion.
+related: burden, trouble, worry, press on
+
+## Falling out
+hi: संबंध बिगाड़ने वाला झगड़ा
+syn: quarrel, rift, argument, split
+pairs: have a falling out, a falling out with a friend, after the falling out, a bad falling out
+vs: falling out: a quarrel that damages a relationship. | fall out: to quarrel, or to drop out. | fallout: the bad results of an event.
+related: quarrel, rift, split, fall out with
+
+## Move ahead
+hi: प्रगति करना या योजना पर आगे बढ़ना
+syn: advance, proceed, progress, go forward
+pairs: move ahead with the plan, move ahead of schedule, move ahead quickly, ready to move ahead
+vs: move ahead: make progress or continue. | move on: leave one thing for another. | move forward: nearly the same.
+related: advance, proceed, move forward, press ahead
+
+## Set up
+hi: बैठक या कार्यक्रम तय करना | सिस्टम या उपकरण लगाना | व्यवसाय या संस्था शुरू करना | किसी को फँसाना
+syn: arrange, schedule (meeting) | install, configure, prepare (system) | establish, found (business) | frame, trick (trap)
+pairs: set up a meeting, set up an account, set up a company, set someone up
+vs: set up: arrange, install, start, or trick. | set out: start a journey or plan. | set off: begin a journey or trigger something.
+related: arrange, install, establish, frame
+
+## Stamp out
+hi: किसी चीज़ को पूरी तरह मिटा देना
+syn: eradicate, eliminate, crush, root out
+pairs: stamp out corruption, stamp out a fire, stamp out a disease, stamp out bullying
+vs: stamp out: remove completely. | put out: extinguish. | wipe out: destroy completely.
+origin: From stamping with your foot to put out a small fire.
+related: eradicate, root out, eliminate, crack down on
+
+## Come through/Came through
+hi: वादे के मुताबिक काम पूरा करना | खतरे से बचकर निकलना | संदेश या मंज़ूरी का आना
+syn: deliver, come good, step up (deliver) | survive, pull through (survive) | arrive, be received (arrive)
+pairs: come through for me, come through in the end, come through the crisis, the order came through
+vs: come through: deliver, survive, or arrive. | pull through: survive a serious illness or crisis. | come across: give an impression, or find.
+related: deliver, pull through, arrive, survive
+
+## Drift off
+hi: अनजाने में धीरे-धीरे सो जाना | ध्यान भटक जाना
+syn: nod off, doze off, fall asleep (sleep) | zone out, daydream (focus)
+pairs: drift off to sleep, drift off in a meeting, drift off while reading, my mind drifted off
+vs: drift off: fall asleep slowly, or lose focus. | drift away: move gradually away. | nod off: fall asleep sitting up.
+related: nod off, doze off, zone out, drift away
+
+## Get along
+hi: किसी के साथ दोस्ताना संबंध रखना, झगड़ा न करना
+syn: be friends, get on, hit it off, be on good terms
+pairs: get along with, get along well, get along together, get along fine
+vs: get along: have a friendly relationship (American). | get on: the British form. | get along with: manage, as in "get along with less".
+region: British speakers usually say "get on with"; American speakers say "get along with".
+related: get on, hit it off, be friends, be on good terms
+
+## Follow up
+hi: प्रगति जानने के लिए दोबारा संपर्क करना | पहले काम के बाद अगला कदम उठाना
+syn: check in, chase, touch base (contact) | continue, act on (next step)
+pairs: follow up on an email, follow up with the client, follow up later, a follow-up
+vs: follow up: contact again, or do something next. | follow through: complete what you started. | follow-up (noun): the next action or meeting.
+related: check in, chase, follow through, touch base
+
+## Block off
+hi: क्षेत्र बंद करना | कैलेंडर में समय सुरक्षित करना
+syn: close off, seal off, cordon off (area) | reserve, book, hold (time)
+pairs: block off the road, block off an hour, block off time, block off the area
+vs: block off: close an area, or reserve calendar time. | block out: stop light or noise. | block up: fill a hole.
+related: cordon off, seal off, reserve, set aside
+
+## Allow for
+hi: पहले से गुंजाइश रखना | किसी चीज़ को संभव बनाना
+syn: factor in, take into account, leave room for (consider) | permit, enable (possible)
+pairs: allow for delays, allow for error, allow for growth, allow for flexibility
+vs: allow for: leave room for something, or make it possible. | allow: let something happen. | account for: explain or make up a part of something.
+related: factor in, account for, provide for, permit
+
+## End up
+hi: अंत में किसी स्थिति में पहुँच जाना, अक्सर अनचाही
+syn: finish up, wind up, land up, turn out
+pairs: end up in, end up with, end up doing, end up the same
+vs: end up: finally be in a situation. | wind up: the same meaning, informal. | end up with: finish by having something.
+related: wind up, land up, turn out, finish up
+
+## Bring up
+hi: कोई विषय छेड़ना | बच्चे का पालन-पोषण करना
+syn: mention, raise, broach (mention) | raise, rear (child)
+pairs: bring up a topic, bring up a child, bring up the issue, brought up by grandparents
+vs: bring up: mention a topic, or raise a child. | bring up (British): also to vomit. | bring in: introduce or earn.
+related: raise, broach, mention, rear
+
+## Jump on
+hi: मौक़े को तुरंत भुनाना | अचानक आलोचना करना | जल्दी से कॉल में जुड़ना
+syn: seize, grab (chance) | attack, criticise (suddenly) | join, hop on (call)
+pairs: jump on the bandwagon, jump on a call, jump on a chance, jump on someone
+vs: jump on: seize a chance, criticise, or join quickly. | jump in: join a conversation. | jump at: accept eagerly.
+related: seize, pounce, hop on, jump at
+
+## Break down
+hi: मशीन का बंद हो जाना | भावनात्मक रूप से टूट जाना | बाँटकर आसान करना
+syn: stop working, fail, malfunction (machine) | cry, collapse (emotional) | split, analyse, itemise (divide)
+pairs: the car broke down, break down in tears, break down the costs, break down the task
+vs: break down: stop working, lose control emotionally, or divide into parts. | break in: enter by force. | break up: end a relationship or split.
+related: fail, collapse, analyse, break up
+
+## Cater to
+hi: किसी की विशेष ज़रूरतें पूरी करना
+syn: serve, meet, accommodate, indulge
+pairs: cater to customers, cater to all tastes, cater to a niche, cater to demand
+vs: cater to: provide what someone wants. | cater for: the British form. | cater (alone): provide food.
+region: American speakers say "cater to" and British speakers often say "cater for".
+related: serve, accommodate, indulge, pander to
+
+## Show Off
+hi: दूसरों को प्रभावित करने के लिए दिखावा करना
+syn: boast, brag, flaunt, parade
+pairs: show off your skills, show off a new car, such a show-off, show off in front of
+vs: show off: display to impress, which is usually negative. | show up: arrive. | show around: guide someone around a place.
+related: boast, brag, flaunt, parade
+
+## Boot up
+hi: कंप्यूटर को चालू करके सिस्टम लोड करना
+syn: start up, power up, switch on, restart
+pairs: boot up the computer, boot up the system, boot up slowly, boot up from USB
+vs: boot up: start a computer. | reboot: restart a computer. | log in: sign in to an account.
+origin: Short for "bootstrap", from the idea of pulling yourself up by your bootstraps.
+related: start up, reboot, power up, log in
+
+## Pop into one’s head
+hi: बिना कोशिश के अचानक याद या ख्याल आ जाना
+syn: occur to you, cross your mind, spring to mind, come to mind
+pairs: pop into my head, pop into your head, pop into mind, an idea popped into his head
+vs: pop into one's head: come to mind suddenly. | pop in: visit briefly. | pop up: appear suddenly.
+related: cross your mind, come to mind, occur to you, spring to mind
+
+## Churn Out
+hi: बड़ी मात्रा में तेज़ी से और बिना सोचे उत्पादन करना
+syn: produce, pump out, mass-produce, turn out
+pairs: churn out content, churn out reports, churn out code, churn out products
+vs: churn out: produce a lot quickly, often with low quality. | churn (alone): customers leaving a service. | turn out: produce.
+related: pump out, mass-produce, produce, crank out
+
+## Hop On Board
+hi: किसी गाड़ी या परियोजना से जुड़ना
+syn: join, come on board, get involved, sign up
+pairs: hop on board, hop on board the project, hop on board the train, hop on board with us
+vs: hop on board: join a vehicle or a project. | come on board: join a team officially. | climb aboard: get on a ship or join in.
+related: come on board, climb aboard, join, get involved

@@ -1,0 +1,470 @@
+## Take up
+use: Very common. It means begin a hobby, use up space or time, accept an offer, or shorten clothes. The context shows which.
+= Begin an activity: to start a hobby or study
+hi: कोई नया शौक या गतिविधि शुरू करना
+- I decided to take up photography as a side project.
+- She took up the guitar last year.
+= Occupy space or time: to use up room or hours
+hi: जगह या समय घेर लेना
+- This meeting is taking up the whole afternoon.
+- The sofa takes up too much room.
+= Accept: to agree to an offer
+hi: किसी प्रस्ताव को स्वीकार करना
+- He took up the job offer.
+- I'll take you up on that invitation.
+syn: start, begin, pursue (activity) | occupy, fill, consume (space) | accept, agree to (offer)
+pairs: take up a hobby, take up space, take up an offer, take up a post
+vs: take up: begin, occupy, or accept. | take on: accept work or hire. | take over: take control.
+related: start, occupy, accept, adopt
+
+## Yanked up
+use: The base verb is "yank up". It is informal and describes a sudden strong pull upward. Figurative uses are casual.
+= Pull up quickly: to lift something with a sudden jerk
+hi: किसी चीज़ को झटके से ऊपर खींच लेना
+- He yanked up his backpack and left.
+- She yanked up the weeds.
+= Lift suddenly: to improve or raise quickly by force of will
+hi: ज़ोर लगाकर अपना मूड या स्तर अचानक ऊपर उठाना
+- She yanked up her mood and smiled anyway.
+- He yanked up his grades.
+syn: jerk up, pull up, snatch up, haul up
+pairs: yank up the zip, yank up a weed, yank up your socks, yank it up
+vs: yank up: pull up suddenly. | yank out: pull out suddenly. | pull up: lift, or stop a vehicle.
+related: jerk, pull up, snatch, haul up
+
+## Pulls up
+use: The base verb is "pull up". It is used for vehicles that stop at a place, and for bringing up information on a screen.
+= Stop or arrive by vehicle: to come to a halt
+hi: गाड़ी लेकर किसी जगह आकर रुकना
+- He pulls up to my office every Friday.
+- She pulled up with coffee; such a sweet surprise!
+= Bring up on a screen: to display something
+hi: स्क्रीन पर कोई जानकारी खोलकर दिखाना
+- Let me pull up the report.
+- Can you pull up the map?
+= Correct someone: to criticise them for a mistake
+hi: किसी को उसकी ग़लती पर टोकना
+- The teacher pulled him up for being late.
+- She pulled me up on my spelling.
+syn: arrive, stop, draw up (vehicle) | bring up, open (screen) | correct, reprimand (correct)
+pairs: pull up to the door, pull up a chair, pull up the file, pull someone up on
+vs: pull up: stop, display, or correct. | pull over: stop at the roadside. | pull in: arrive at a stop.
+related: draw up, pull over, bring up, reprimand
+
+## Patch over
+use: Used for hiding or temporarily covering a problem without fixing the cause. It often has a critical tone.
+= Cover a problem temporarily: to hide an issue without truly fixing it
+hi: किसी समस्या को असल में सुलझाए बिना अस्थायी रूप से ढक देना
+- The hotfix patches over the symptom; the real fix needs a schema change.
+- We patched over the flaky test with a retry.
+= Settle a quarrel on the surface: to repair a relationship superficially
+hi: किसी झगड़े को ऊपर-ऊपर से निपटा देना
+- They patched over their differences for the sake of the project.
+- He patched over the argument.
+syn: paper over, gloss over, cover up, mask
+pairs: patch over a problem, patch over a crack, patch over the differences, patch over the gap
+vs: patch over: cover a problem temporarily. | patch up: repair or make peace. | paper over: hide a problem, often in a relationship.
+related: paper over, gloss over, mask, band-aid
+
+## Pay up
+use: Informal. It is said to someone who owes money, often with some pressure. "Pay up" is also what you say when you lose a bet.
+= Pay what you owe: to settle a debt, often unwillingly
+hi: जो पैसा देना है उसे चुकाना, अक्सर मजबूरी में
+- We had to pay up the overage charges after underestimating egress costs.
+- The invoice is overdue; finance needs you to pay up.
+syn: settle up, pay what you owe, cough up, square up
+pairs: pay up now, pay up on time, forced to pay up, time to pay up
+vs: pay up: pay what is owed. | pay off: finish a debt, or bring results. | pay back: return borrowed money.
+related: settle up, cough up, pay off, fork out
+
+## Snuggle up
+use: Warm and affectionate. People or pets snuggle up with a blanket or with someone. "Snuggle down" means get comfortable.
+= Move close for warmth: to cuddle
+hi: गर्मी और अपनेपन के लिए किसी के पास सिमट जाना
+- The kids snuggled up under the blanket.
+- She snuggled up to him during the movie.
+syn: cuddle up, nestle, curl up, huddle
+pairs: snuggle up with a blanket, snuggle up to someone, snuggle up by the fire, snuggle up in bed
+vs: snuggle up: move close in a cosy way. | cuddle up: nearly the same. | snuggle down: settle comfortably under covers.
+related: cuddle, nestle, curl up, huddle
+
+## Break down for
+use: A pattern: "break something down for someone". It means explaining in smaller, simpler parts so a given audience can follow.
+= Explain in simple parts: to make something understandable for someone
+hi: किसी चीज़ को सरल हिस्सों में बाँटकर किसी के लिए समझाना
+- Can you break it down for the non-technical stakeholders in the room?
+- She broke the pricing model down for new customers.
+syn: simplify, explain, spell out, walk through
+pairs: break it down for me, break it down for the team, break down the costs for, break it down simply
+vs: break down for: explain in parts for an audience. | break down: stop working, or divide into parts. | break it to someone: tell bad news gently.
+related: simplify, spell out, walk through, explain
+
+## Zoom out from
+use: Figurative. You step away from details to see the whole picture. Usually used in meetings and planning.
+= Step back from details: to see the bigger picture
+hi: बारीकियों से हटकर बड़ी तस्वीर देखना
+- Let's zoom out from this one bug and ask whether the whole approach is right.
+- Zooming out from the individual tickets, the trend is obvious.
+syn: step back from, look at the big picture, take a wider view
+pairs: zoom out from the details, zoom out from the problem, zoom out and look, zoom out from the code
+vs: zoom out from: step back from details. | zoom in on: focus on details. | zoom out: step back, without naming the details.
+related: step back, big picture, zoom out, take a wider view
+
+## Run Down
+use: Many meanings. As an adjective, "run-down" means tired or in poor condition. It also means lose power, find someone, or criticise.
+= Feel weak or unwell: to be tired and low in energy
+hi: थका हुआ या कमज़ोर महसूस करना
+- I'm feeling run down; probably need more sleep, not more coffee.
+- She looks run down after the long trip.
+= Lose power: for a battery or machine to drain
+hi: बैटरी या मशीन की ऊर्जा खत्म होती जाना
+- The old laptop's battery runs down quickly.
+- The clock ran down.
+= Criticise: to speak badly of someone
+hi: किसी की बुराई करना
+- Don't run down your own work.
+- He kept running down his rivals.
+= Hit with a vehicle: to knock someone over
+hi: गाड़ी से किसी को कुचल देना
+- A van ran him down on the crossing.
+- She was run down by a cyclist.
+syn: worn out, drained, exhausted (unwell) | drain, wind down (power) | belittle, disparage (criticise)
+pairs: feel run down, run down a battery, run down someone, a run-down building
+vs: run down: be tired, lose power, criticise, or hit. | run over: drive over something. | rundown (noun): a quick summary.
+related: worn out, drain, disparage, run over
+
+## Bump into
+use: Common and friendly. It means meet someone by chance, or knock against something. It has a light and positive tone.
+= Meet by chance: to see someone unexpectedly
+hi: संयोग से किसी से मिल जाना
+- I bumped into my old teacher at the mall.
+- We bumped into each other after years.
+= Knock against: to hit something lightly by accident
+hi: चलते हुए किसी चीज़ या व्यक्ति से हल्का टकरा जाना
+- He bumped into the table in the dark.
+- She bumped into a stranger.
+syn: run into, come across, meet by chance (meet) | knock into, collide with (hit)
+pairs: bump into a friend, bump into someone, bump into a wall, bump into each other
+vs: bump into: meet by chance, or knock against. | run into: nearly the same. | bump off: kill, in slang.
+related: run into, come across, run across, collide
+
+## choke back
+use: Used for strong feelings you do not show, such as tears, laughter or anger. The emotion is the object.
+= Hold back a strong feeling: to stop yourself from showing emotion
+hi: आँसू, गुस्सा या हँसी जैसी तीव्र भावना को रोक लेना
+- She choked back her tears during the farewell speech.
+- He choked back his frustration and gave calm, constructive feedback.
+syn: suppress, hold back, fight back, stifle
+pairs: choke back tears, choke back anger, choke back a sob, choke back laughter
+vs: choke back: suppress an emotion. | choke up: become too emotional to speak. | choke down: swallow with difficulty.
+related: hold back, stifle, suppress, fight back
+
+## Move Around
+use: Used for moving from place to place, for moving house often, and for rearranging things. "Move around" is also used for scheduling changes.
+= Change place often: to move frequently
+hi: बार-बार एक जगह से दूसरी जगह जाना
+- As a child, I moved around a lot because my dad was in the army.
+- Move around to keep warm.
+= Rearrange: to change the position or time of something
+hi: चीज़ों या समय की जगह बदलना
+- Can we move the meeting around to a later slot?
+- She moved the furniture around.
+syn: relocate, travel, shift (place) | rearrange, reschedule (rearrange)
+pairs: move around a lot, move around the room, move the schedule around, move things around
+vs: move around: change place often, or rearrange. | move on: continue to another thing. | move in: start living somewhere.
+related: relocate, rearrange, shift, reshuffle
+
+## Stumble across
+use: Used for finding something by chance while looking for something else. Very similar to "stumble on" and "stumble upon".
+= Find by chance: to discover something unexpectedly
+hi: बिना ढूँढे संयोग से कुछ पा जाना
+- I stumbled across an old photo album in the attic.
+- She stumbled across the bug while debugging something completely different.
+syn: come across, chance upon, find by accident, happen upon
+pairs: stumble across a discovery, stumble across a photo, stumble across a website, stumble across a bug
+vs: stumble across: find by chance. | stumble into: enter or get involved by accident. | stumble over: trip, or make errors in speech.
+related: come across, chance upon, stumble upon, happen upon
+
+## Flag up
+use: Mostly British. It means to point out a problem or concern so that people notice it. In American English "flag" alone is more common.
+= Highlight a concern: to draw attention to a risk or problem
+hi: किसी जोखिम या समस्या की ओर ध्यान दिलाना
+- She flagged up a potential race condition during the design review.
+- The monitor flags up anomalies before they cause outages.
+syn: highlight, point out, raise, call attention to
+pairs: flag up a problem, flag up a concern, flag up a risk, flag up an issue
+vs: flag up: draw attention to a concern. | flag down: signal a vehicle to stop. | flag: mark something for attention.
+region: British speakers say "flag up"; American speakers usually say "flag" without "up".
+related: highlight, raise, flag, point out
+
+## Fire off
+use: Informal. It describes sending something quickly, often a message or email. In monitoring, a rule "fires off" an alert.
+= Send quickly: to write and send a message in a hurry
+hi: जल्दी में कोई संदेश या ईमेल भेज देना
+- He fired off a quick message to the on-call engineer.
+- She fired off an email before the meeting.
+= Trigger: for a rule or alarm to activate
+hi: किसी अलर्ट या नियम का सक्रिय हो जाना
+- The anomaly detector fired off an alert within seconds of the spike.
+- The sensor fired off an alarm.
+syn: dash off, shoot off, send, trigger
+pairs: fire off an email, fire off a message, fire off an alert, fire off questions
+vs: fire off: send quickly or trigger. | fire up: start a machine. | fire away: start asking questions.
+related: dash off, shoot off, trigger, send
+
+## Call on
+use: Common in school and business. It means to ask someone to speak or act, or to visit them briefly. In formal writing "call upon" is similar.
+= Ask to speak or act: to request someone to do something
+hi: किसी से बोलने या कुछ करने के लिए कहना
+- The teacher called on her to answer the question.
+- I may call on you to explain.
+= Visit briefly: to stop by someone's home or office
+hi: किसी से थोड़ी देर मिलने जाना
+- The client called on us to present our proposal.
+- A neighbour called on us yesterday.
+syn: ask, invite, request, appeal to (ask) | visit, drop by, stop by (visit)
+pairs: call on someone, call on a student, call on a client, call on for help
+vs: call on: ask someone to speak, or visit. | call upon: the formal version. | call for: demand or need.
+related: ask, visit, drop in, appeal to
+
+## Cut off
+use: Many meanings: stop a supply, end a call, isolate a place, interrupt someone, or leave out of a will. "Cut off" as an adjective means isolated.
+= Stop abruptly: to end a call or supply
+hi: किसी कॉल या आपूर्ति को अचानक बंद करना
+- The supplier cut off the delivery due to payment issues.
+- The call was cut off due to poor network connectivity.
+= Isolate: to separate a place or person from others
+hi: किसी जगह या व्यक्ति को बाकी से अलग कर देना
+- The village was cut off by the floods.
+- He felt cut off from his family.
+= Interrupt: to stop someone from finishing speaking
+hi: किसी को बोलते-बोलते टोक देना
+- Don't cut me off when I'm talking.
+- The driver cut me off in traffic.
+syn: disconnect, discontinue, halt (stop) | isolate, strand (isolate) | interrupt, stop (interrupt)
+pairs: cut off the supply, cut off a call, cut someone off, feel cut off
+vs: cut off: stop, isolate, or interrupt. | cut out: remove, or stop doing. | cut down: reduce, or fell a tree.
+related: disconnect, isolate, interrupt, sever
+
+## Cash in
+use: Used for making money from a situation or selling an investment. "Cash in on" often has a slightly negative tone about taking advantage.
+= Take advantage: to profit from a situation
+hi: किसी अवसर या हालात से मुनाफ़ा कमाना
+- The company was able to cash in on the growing demand for eco-friendly products.
+- Shops cash in on holidays.
+= Convert to cash: to sell an asset or redeem a voucher
+hi: किसी निवेश या वाउचर को नकद में बदलना
+- She cashed in her shares at the right moment.
+- He cashed in his chips.
+syn: profit from, capitalise on, exploit (advantage) | sell, redeem, liquidate (convert)
+pairs: cash in on a trend, cash in on success, cash in your shares, cash in a voucher
+vs: cash in: profit or convert to cash. | cash out: take money out. | cash in on: take advantage of.
+related: capitalise, profit, redeem, liquidate
+
+## Split up
+use: Used for dividing things, for ending a relationship, and for separating a group. In data science, splitting data means dividing it into sets.
+= Divide into parts: to separate something into sections
+hi: किसी चीज़ को हिस्सों में बाँटना
+- We split the dataset up into 80% train, 10% validation, 10% test.
+- Let's split the migration up so each engineer owns a piece.
+= End a relationship: for a couple to separate
+hi: रिश्ते का खत्म होना, अलग हो जाना
+- They split up last year.
+- The band split up in 1999.
+= Separate to go different ways: for a group to divide
+hi: एक समूह का अलग-अलग दिशाओं में बँट जाना
+- Let's split up to cover more ground.
+- The group split up at the station.
+syn: divide, break up, separate (divide) | break up, part ways (relationship) | disperse (group)
+pairs: split up the work, split up a couple, split up the group, split up the bill
+vs: split up: divide, end a relationship, or separate. | break up: end a relationship, or divide. | split off: separate from a larger whole.
+related: divide, break up, part, separate
+
+## Tune up
+use: Used for adjusting a machine, a model or a musical instrument for the best performance. A "tune-up" is a service for a car.
+= Adjust for better performance: to make small changes so something works well
+hi: बेहतर प्रदर्शन के लिए छोटे-छोटे बदलाव करना
+- We tuned up the model's learning rate and batch size before the next training run.
+- Tuning up the JVM's garbage collector cut pauses in half.
+= Prepare an instrument: to adjust it to the right pitch
+hi: वाद्य यंत्र के सुरों को ठीक करना
+- The band tuned up before the show.
+- He tuned up his guitar.
+syn: adjust, fine-tune, optimise, service
+pairs: tune up the engine, tune up a model, tune up a guitar, a tune-up
+vs: tune up: adjust for best performance. | tune in: listen or watch. | tune out: stop paying attention.
+related: fine-tune, optimise, service, adjust
+
+## loop in
+use: Common at work. You add someone to an email, chat or meeting so they receive updates. The opposite is "loop out" or "take off the thread".
+= Include in communication: to add someone to updates
+hi: किसी को बातचीत या अपडेट में शामिल करना
+- Loop in the platform team before you provision new infra.
+- No one looped me in on the schedule change.
+syn: include, copy in, involve, keep informed
+pairs: loop someone in, loop in the team, loop in on, keep me in the loop
+vs: loop in: include someone in updates. | loop back: return to a topic. | in the loop: informed.
+related: include, copy, involve, keep informed
+
+## Get on with
+use: Common, especially British English. It means continue after a delay, or have a good relationship with someone. Often a polite push to get started.
+= Continue working: to proceed after a pause
+hi: विराम या बाधा के बाद काम जारी रखना
+- Let's wrap up this tangent and get on with the actual agenda.
+- Once the outage was resolved, we got on with the release.
+= Have a good relationship: to be friendly with someone
+hi: किसी के साथ अच्छे संबंध रखना
+- I get on well with my colleagues.
+- Do you get on with your boss?
+syn: carry on with, proceed with, resume (continue) | get along with (relationship)
+pairs: get on with it, get on with the job, get on with someone, get on with your life
+vs: get on with: continue, or be friendly with. | get along with: the American form for relationships. | get on: manage, or board.
+region: Mostly British English for relationships; American speakers say "get along with".
+related: carry on, proceed, get along, resume
+
+## Mark down
+use: Used for reducing a price, writing something down, or lowering a score. The noun "markdown" is a price cut. Also a text format in computing.
+= Reduce the price: to lower the cost of an item
+hi: किसी वस्तु की कीमत घटाना
+- The shop marked down winter coats by half.
+- We marked down the reserved instance count now that traffic has stabilised.
+= Write down: to record something
+hi: कोई बात लिख लेना
+- Mark down the date in your diary.
+- She marked down the name.
+= Give a lower score: to take marks off
+hi: कम अंक देना
+- The reviewer marked down the essay for poor grammar.
+- He was marked down for lateness.
+syn: reduce, discount, cut (price) | note, record (write) | penalise, downgrade (score)
+pairs: mark down prices, mark down an item, mark down a date, a markdown
+vs: mark down: reduce price, write, or lower a score. | mark up: raise a price, or add notes. | mark off: tick or separate.
+related: discount, reduce, note, penalise
+
+## crack up
+use: Informal. It means to burst into laughter. In British English it also means to have a breakdown under stress, so context matters.
+= Laugh uncontrollably: to burst out laughing
+hi: बेकाबू होकर हँस पड़ना
+- The comedian cracked us up all night.
+- She tries to keep a straight face, but she keeps cracking up.
+= Break down under stress: to lose control mentally
+hi: तनाव में मानसिक रूप से टूट जाना
+- He cracked up after months of overwork.
+- She was close to cracking up.
+syn: burst out laughing, crease up, fall about, howl (laugh) | break down, lose it (stress)
+pairs: crack up laughing, crack me up, crack up at a joke, crack up under pressure
+vs: crack up: laugh uncontrollably, or break down under stress. | crack down: act strictly. | crack on: continue working, British.
+related: burst out laughing, break down, crease up, lose it
+
+## Cut back
+use: Used for reducing spending, activity or amount. Often followed by "on". Also means trimming plants or shortening a film or text.
+= Reduce: to spend or do less
+hi: ख़र्च या गतिविधि घटाना
+- Due to budget constraints, we had to cut back on marketing spend.
+- The company decided to cut back on unnecessary meetings.
+= Trim: to prune a plant
+hi: पौधे की छँटाई करना
+- Cut back the roses in autumn.
+- He cut back the hedge.
+syn: reduce, cut down, scale back, trim (reduce) | prune (trim)
+pairs: cut back on spending, cut back on sugar, cut back costs, cut back staff
+vs: cut back: reduce. | cut down on: reduce the amount of something. | scale back: reduce plans.
+related: cut down, scale back, reduce, trim
+
+## hit up
+use: Informal and mostly American. It means to contact someone, or to ask them for something such as money or a favour. Also, "hit up a place" means visit it.
+= Contact: to message or call someone
+hi: किसी से संपर्क करना, कॉल या मैसेज करना
+- I'll hit you up later.
+- Hit me up when you reach home.
+= Ask for something: to request money or help
+hi: किसी से पैसे या मदद माँगना
+- He hit me up for some money.
+- She hit up her friends for a ride.
+= Visit: to go to a place
+hi: किसी जगह जाना
+- Let's hit up that new cafe.
+- We hit up the mall.
+syn: contact, message, ring, text (contact) | ask, tap, ping (ask) | visit, drop by (visit)
+pairs: hit me up, hit up a friend, hit up for cash, hit up a party
+vs: hit up: contact, ask, or visit. | hit on: flirt with someone. | hit back: respond to an attack.
+region: Mostly American informal English.
+related: ping, text, ask, hit on
+
+## Vouch for
+use: Used when you personally promise that something or someone is good or true. It carries your own reputation.
+= Guarantee: to say something is true or reliable
+hi: किसी की गुणवत्ता या सच्चाई की व्यक्तिगत गारंटी देना
+- I can vouch for his debugging skills; he found that race condition in an hour.
+- The reviewer vouched for the accuracy of the report.
+syn: guarantee, confirm, attest to, back
+pairs: vouch for someone, vouch for the quality, vouch for his honesty, vouch for the data
+vs: vouch for: personally guarantee. | vouch: give a voucher. | back up: support a claim.
+related: guarantee, attest, confirm, stand by
+
+## Blend them together
+use: A natural pairing: "blend" already means mix, and "together" adds emphasis. Used for cooking, ideas and styles.
+= Mix thoroughly: to combine things until they are one
+hi: दो या अधिक चीज़ों को इतना मिलाना कि अलग न दिखें
+- Add the fruit and milk, then blend them together.
+- Take both ideas and blend them together.
+syn: mix, combine, fuse, merge
+pairs: blend together, blend ingredients together, blend the colours together, blend styles together
+vs: blend together: mix until smooth. | blend in: fit in without standing out. | blend with: mix with something.
+related: mix, fuse, merge, combine
+
+## Sneak up on
+use: Used literally for approaching quietly, and figuratively for things that arrive before you are ready, like deadlines.
+= Approach quietly: to come near without being noticed
+hi: बिना किसी को पता चले चुपके से पास आना
+- Don't sneak up on me like that!
+- The cat sneaked up on the bird.
+= Arrive unexpectedly: for an event to come before you expect it
+hi: किसी घटना या समय-सीमा का बिना ध्यान दिए अचानक आ जाना
+- Deadlines always seem to sneak up on me.
+- Old age sneaks up on you.
+syn: creep up on, stalk, approach quietly (approach) | catch off guard, surprise (arrive)
+pairs: sneak up on someone, sneak up on you, deadlines sneak up, sneak up behind
+vs: sneak up on: approach unnoticed. | sneak in: enter quietly. | sneak out: leave quietly.
+related: creep up on, surprise, stalk, catch off guard
+
+## Lagging behind
+use: The base verb is "lag behind". It means moving or progressing more slowly than others. "Lag" can also be a noun for delay in technology.
+= Progress slowly: to be behind others
+hi: दूसरों से पीछे रह जाना
+- I'm way behind where I thought I'd be.
+- So far, I'm behind my own goals, but I'm still moving forward.
+= Fall short in comparison: to be worse than a standard or competitor
+hi: मुकाबले या मानक में पिछड़ना
+- Our sales are lagging behind last year's.
+- The country lags behind in technology.
+syn: fall behind, trail, straggle, be slow
+pairs: lag behind schedule, lag behind competitors, lag behind the others, lag behind in
+vs: lagging behind: progressing more slowly. | fall behind: nearly the same. | keep up: stay at the same pace.
+related: fall behind, trail, straggle, keep up
+
+## Mull over
+use: A thoughtful phrase. It means thinking carefully for some time before deciding. It is slightly informal.
+= Think carefully: to consider something deeply before deciding
+hi: फ़ैसला लेने से पहले किसी बात पर गहराई से सोचना
+- I need a day to mull over the offer before responding.
+- She mulled over the trade-offs all weekend before picking a vendor.
+syn: ponder, consider, think over, reflect on
+pairs: mull over an offer, mull over a decision, mull it over, mull over the options
+vs: mull over: think about something carefully. | think over: nearly the same. | chew over: think about for a long time.
+related: ponder, deliberate, reflect on, chew over
+
+## Roll back
+use: Common in software and policy. It means going back to an earlier version or state. As a noun it is "rollback".
+= Revert to an earlier state: to undo a change
+hi: किसी बदलाव को पलटकर पिछली स्थिति में लौटना
+- We rolled back the deploy the moment error rates spiked.
+- If the migration fails, roll back to the last known good state.
+= Reduce: to lower prices or powers
+hi: कीमतें या अधिकार घटाकर पहले जैसे करना
+- The government rolled back the tax increase.
+- Stores rolled back prices.
+syn: revert, undo, restore, reverse (revert) | reduce, cut (reduce)
+pairs: roll back a deploy, roll back a change, roll back a database, a rollback
+vs: roll back: undo a change. | roll out: launch gradually. | roll over: carry forward, or turn over.
+related: revert, undo, restore, rollback

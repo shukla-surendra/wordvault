@@ -19,10 +19,11 @@ export function Senses({ senses, usage }: { senses: Sense[]; usage: string }) {
                   <Text style={{ color: c.onPrimary, fontWeight: '800', fontSize: 12 }}>{i + 1}</Text>
                 </View>
               )}
-              <Text style={{ fontSize: 11, fontWeight: '800', color: c.tint, letterSpacing: 1.2, flexShrink: 1 }}>{s.label.toUpperCase()}</Text>
+              <Text style={{ fontSize: 11, fontWeight: '700', color: c.tint, letterSpacing: 1.2, flexShrink: 1 }}>{s.label.toUpperCase()}</Text>
             </View>
           )}
-          <Text style={{ fontSize: 18, lineHeight: 26, color: c.text, fontWeight: '500' }}>{s.meaning}</Text>
+          <Text style={{ fontSize: 16, lineHeight: 23, color: c.text }}>{s.meaning}</Text>
+          {s.hi ? <Text style={{ fontSize: 14, lineHeight: 20, color: c.sub }}>{s.hi}</Text> : null}
           {s.examples.length > 0 && <Sentences text={s.examples.join('\n')} />}
         </View>
       ))}

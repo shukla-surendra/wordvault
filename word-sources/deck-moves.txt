@@ -1,0 +1,90 @@
+# Which Phrasal verbs entries stay in the "Phrasal verbs" deck.
+# Rule: a verb + particle of at most three words stays (look into, take off, check in on).
+# Everything else moves to "Phrases and expressions" (idioms, sentences, nouns, collocations).
+# keep: = stays even though the rule would move it.  move: = moves even though the rule would keep it.
+keep: Upgrade to
+keep: Hang on
+keep: Rip apart
+keep: Cater to someone
+keep: Cater to
+keep: Put forward
+keep: Bring together
+keep: Put together
+keep: lay someone off
+keep: Occur to someone
+keep: Throw someone off
+keep: Come along
+keep: Abide by
+keep: Run by
+keep: come across
+keep: Even out
+keep: Get along
+keep: Hold/Held Up
+keep: Toggle between
+keep: Point to
+keep: put across
+keep: get across
+keep: Act upon
+keep: call upon
+keep: Cut across
+keep: Let Someone In
+keep: Lay aside
+keep: Set Aside
+keep: Split up
+keep: Come by
+keep: Get someone down
+keep: Fall / Fell Apart
+keep: clean up
+keep: Touch upon
+keep: Model after
+keep: Check against
+keep: Cling to
+keep: Take hold of
+keep: Stumble upon
+keep: Stumble across
+keep: Pull together
+keep: Tie together
+keep: Fool around
+keep: To put away
+keep: Yield to
+keep: Drop By
+keep: Argue against
+keep: Point towards
+keep: Pull (something) off
+keep: Commit to
+keep: Take someone down
+keep: Lean toward
+keep: Start off (start (something) off)
+keep: Dedicate oneself to
+keep: Nudge forward
+keep: Blend them together
+keep: Sprinkle them in
+keep: Run past
+keep: Run past someone
+keep: Sell me out
+keep: Lagging behind
+keep: Put up a fight
+keep: Get off on something
+keep: Pop into one’s head
+keep: Strike up a conversation
+keep: Take out to dinner
+keep: Chipping away | Chip away
+keep: Soak up some sun
+keep: Put up with slackness
+move: Caught off guard
+move: Fresh out of
+move: Insight into
+move: Spot on
+move: Synonymous With
+move: Optimize for
+move: Drifted off to sleep
+move: Stomping around
+move: Messed up
+move: Pent up
+move: Dolled up
+move: Sync out
+move: Soak up some sun
+move: Put up with slackness
+move: Back Over
+move: Sped down
+move: Vary out

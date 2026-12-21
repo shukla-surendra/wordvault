@@ -1,0 +1,225 @@
+Curdled | Literally milk gone sour; figuratively a mood or relationship that turns bitter: "her smile curdled".
+Illegibly | Usually with "write": "illegibly scrawled". Also describes documents or data nobody can interpret.
+Coordination signal | Management jargon: a status shared so others can plan, such as "blocked until Friday". Not a self-review.
+Bolted on | Critical tech phrase: "security was bolted on at the end" means added late and awkwardly.
+Retrospective | Agile meeting, often shortened to "retro". Focus is the team's process, not blaming people.
+Self-discrepancy theory | Psychology term (Higgins). Use it when explaining why gaps between who you are and who you should be cause distress.
+base rate | Statistics and forecasting: start from the base rate before adjusting for details. Ignoring it is "base rate neglect".
+Holding your ground | Positive in negotiations: staying firm politely. Fixed phrase, "hold your ground".
+Glosses over | Pattern: "gloss over a problem". Criticism of a report or speaker that skips awkward details.
+Definition of done | Agile term, often "DoD": a shared checklist such as tested, reviewed and documented.
+Stitch together | "Stitch together a timeline" from scattered facts. Suggests effort to join separate pieces.
+Amputated | Medical word; figuratively, a feature or project "amputated" is cut off completely.
+Illusion of independent corroboration | Used in investigations: five people repeat one rumour, so it looks confirmed but has a single source.
+exempt | Pattern: "exempt from" tax, rules or duties. Noun: an exemption.
+Leading indicator | Business language, opposite of "lagging indicator". Example: pipeline predicts sales; sales only confirm.
+Calibrated | Describes judgement matched to reality: "calibrated confidence", "calibrated tone". Praise for forecasters.
+In perpetuity | Legal and contract phrase: "licensed in perpetuity" means forever, with no end date.
+Frame (a situation) | "Control the frame" in negotiation or PR: be first to define the story. Verb and noun.
+Fact-reporting | Writing advice: state facts first, then add reasoning separately so readers can tell them apart.
+Principled | Positive: acting on consistent values. "A principled stand" can cost you something.
+Self-imposed | Often "self-imposed deadline" or "self-imposed exile". The limit comes from you, not others.
+Over-softening | Feedback advice: too many cushioning words ("maybe", "a bit") hide the actual message.
+career-limiting | Humorous warning: "that email was a career-limiting move". Used informally at work.
+Fault line | Geology word; in teams, the existing split along which conflict breaks, such as sales versus engineering.
+Blow (a budget/SLA) | "We blew the budget" or "blew the SLA" means we went far over. Informal and a little dramatic.
+Rubber-stamping | Criticism of reviewers who approve without checking: "just rubber-stamping the plan".
+Fake-humble | Describes answers like "my biggest weakness is working too hard". Interviewers dislike them.
+Tiered | "Tiered support" or "tiered pricing": levels, each with different depth or cost.
+Accrete / accretion | Formal: slow build-up by additions, such as "accreted features" in software or sediment in geology.
+False urgency | Warns against panicking over loud but unimportant tasks. Contrast with real, deadline-driven urgency.
+Sealed (an entry) | Used for journals, decision logs and records locked from editing until a later date.
+Actual–ought discrepancy | Psychology (Higgins): linked to guilt and agitation, as when "I'm not who I should be" feels heavy.
+resume-driven | Often "resume-driven development": picking a technology because it looks good on a CV.
+Curdles | Present tense of "curdle": "goodwill curdles into resentment" over time.
+delta | Engineering and business: the difference between two states: "what's the delta since last release?"
+Load-bearing (skill) | Metaphor from construction: a skill that, if missing, makes other skills collapse.
+Ships passing in the night | Fixed idiom for people who nearly meet but never connect, such as colleagues in different time zones.
+Leaning (noun) | "My leaning is option B" gives a soft position that you may still change.
+botch (v.) | Informal: "botch a job" or "botched repair". Implies careless, clumsy failure.
+Sanctioned | Two opposite meanings: officially approved, or punished by sanctions. Check context.
+Thematic Goal | From The Advantage (Lencioni): one shared top priority for the leadership team over a period.
+Meta-skill | Skills about skills, such as learning how to learn or knowing when to ask for help.
+Backed (an argument) | "Backed by data" means supported with evidence. Usually in the passive.
+Re-inflate | Restore detail after summarising: "re-inflate the summary into a full report".
+Train/serve skew | Machine learning: differences between training and production features cause worse live results.
+residue | What is left unexplained, or physical leftovers: "a residue of doubt".
+Overcorrection | Fixing a problem so hard that the opposite problem appears, like steering too far in a skid.
+Standing (to resolve) | Having the authority to settle something: "she lacks standing to decide". Also a legal term.
+Relitigate | Informal and critical: reopening an issue that was already settled, as in a meeting.
+Meta-learning | Learning how to learn: mapping topics and order before starting study. Educators use it often.
+Single point of failure | Reliability term, often "SPOF": one part whose failure stops everything, such as one server or person.
+Contingency | A backup plan: "contingency plan" or "contingency budget" for unplanned events.
+Reckon with | "Reckon with the consequences" means face them seriously. Often a stronger sense than "deal with".
+Sensory marker | Habit-building cue you can feel, such as a deep breath before speaking.
+Chesterton's fence | Don't remove a barrier until you know why it was built. Used in policy and code review debates.
+displace | Move a problem elsewhere or push something out: "displaced the workload to another team".
+Scribe | Meeting role: one person takes notes or writes the incident timeline live.
+Cold (unprepared) | Pattern: "cold call", "cold email", "go in cold". With no preparation or warm-up.
+gain (of a loop) | Engineering and systems thinking: how strongly feedback amplifies each cycle.
+Cluster (pattern) | A "cluster of incidents" suggests a shared cause rather than chance.
+denominator | Statistics: total count including failures. Ask, "What's the denominator?" to avoid success-only stories.
+Trajectory | Direction of travel: "a positive career trajectory". Used for rockets, careers and trends.
+Task conflict | Team research term: debate over the work, healthy in moderation. Different from "relationship conflict".
+Walked (a tree, mentally) | "Walk a tree" means to follow each branch of decisions or code step by step.
+Collector's fallacy | Hoarding notes, bookmarks and courses and thinking this equals learning the skill.
+Freelanced | Acting alone outside the agreed plan: "he freelanced the fix". Mildly critical.
+Stall | Pause in speech or motion; verb for engines and talks that stop: "negotiations stalled".
+Groveling | American spelling (British "grovelling"): apologising too humbly, almost begging.
+Backlog | Queue of unfinished work or tasks. "Clear the backlog" or "product backlog" in agile.
+Dressed up as | Idiom: "a sales pitch dressed up as advice" looks like something more respectable than it is.
+Documentation theater | Writing docs only to look careful after decisions are made. Compare "security theatre".
+Phantom (standard/obligation) | Rules people think exist but nobody wrote down, such as an imaginary approval step.
+Burying the lede | Journalism idiom: hiding the main point. Spelling "lede" (not "lead") is a journalist's term.
+Decision gate | Project management checkpoint where leaders decide to continue, adjust or stop.
+Dead air | Broadcasting term: unplanned silence. Also used for awkward quiet on calls.
+information set | Economics and decision theory: all facts available when deciding. Avoids unfair hindsight.
+Runway | Startup usage: months of cash left. In projects, time before a deadline.
+order of magnitude | "Off by an order of magnitude" means wrong by a factor of ten. Used for rough estimates.
+Rampant | Describes problems spreading unchecked: "rampant inflation", "rampant corruption".
+Calibrated / calibration | In speaking: adjusting tone to the listener. In science: tuning measurement tools.
+Fully-loaded cost | Finance term: salary plus benefits, equipment and overhead. Higher than pay alone.
+Padding | Adding hidden time to estimates; also filler text in documents. Usually mildly negative.
+Bolt onto | Phrasal verb: add a feature or rule to an existing system without redesigning it.
+Meeting sprawl | Complaint in modern workplaces: too many calls crowding out deep work.
+Self-flagellation | Harsh self-criticism, from an old religious penance. Often used with humour or concern.
+The grass is always greener | Full idiom: "the grass is always greener on the other side". Warns against envy.
+All bets are off | Idiom: earlier forecasts or rules no longer apply because conditions changed.
+Table stakes | Poker image: the minimum buy-in. "Security is table stakes" means every vendor must offer it.
+Unprompted | "Unprompted, she apologised" means without being asked. Praise for initiative.
+Context-blind | Describes advice or tools that ignore the situation, such as an AI that misses history.
+Airtight | "An airtight alibi, argument or contract" has no gaps. Positive, slightly dramatic.
+Anchored | In negotiation, an "anchored" price is the first figure that shapes later talk. Also, steady.
+Sacrificial | "Sacrificial lamb" is a person or thing given up to protect others. Also tech: "sacrificial draft".
+Falling between two stools | Idiom: failing at both options by trying a middle path. Often used in career talk.
+Discontinuous flip | Status jumps, such as green to red with no amber, which signals hidden problems.
+Defensive processing | Psychology: reacting to unwelcome facts by denying or avoiding instead of learning.
+Rock-solid | Informal praise: "a rock-solid plan" or "rock-solid reliability".
+Trail off | Voices "trail off" when a speaker fades mid-sentence, often from doubt.
+Backbone | Literally the spine; figuratively the main support, or courage: "a leader with backbone".
+Curated | Selected with care: "curated playlist", "curated list". Implies quality over quantity.
+alert fatigue | Operations term: too many alarms make people ignore the real ones. Also medical.
+Landed (information) | "Did that land?" asks whether the message was truly understood and accepted.
+Grind (of gears) | Metaphor for friction when parts, teams or processes mismatch. Also: a long, tiring effort.
+steelman (v.) | Opposite of "strawman". Restate the other side's best argument before replying.
+Indispensability trap | Being the only person who can do something feels powerful but blocks promotion and rest.
+Instrument (vs. verdict) | A metric is an input to judgement, not a final judgement; avoid treating a score as truth.
+Social-evaluative load | Anxiety caused by being judged while performing, such as presenting to executives.
+Air cover | Military term turned management: a senior person protects your risky work from criticism.
+degree of belief | Probabilistic thinking: "I'm 70% sure" instead of "I think so". Used in forecasting.
+Risk acceptance | Formal risk-management step: named owner signs off to live with a risk.
+Credibility multiplier | Phrases like "I was sceptical at first" can make claims seem more believable. Persuasion technique.
+Turf-drawing | Slightly negative: defending boundaries of who owns what. Often called "turf wars".
+Buried (in the middle) | Key points hidden in the middle of long emails or lists get missed. Put them first.
+Hallucination (AI) | An AI states made-up facts confidently. Always verify names, dates and citations.
+Durable artifact | A document, recording or wiki page that keeps answering a question. Better than repeating in chat.
+brownout | Partial service degradation: slow pages, not a full outage. Also an electrical dip in power.
+devil's advocate | Argue the opposite for testing an idea: "Let me play devil's advocate." Polite phrase before disagreeing.
+Notebook-to-production chasm | Data science: prototypes in notebooks need testing, monitoring and cleanup to be reliable.
+discount (v.) | Verb: treat a claim as less credible: "discount his story". Also to reduce a price.
+Hijack (attention) | A notification or worry can hijack your focus. Strong, slightly dramatic verb.
+quarantine (v., fig.) | Isolate risky work, code or people so problems can't spread. Originally 40 days for ships.
+wearing the costume of | Figurative: something pretending to be what it isn't, such as "a vendor wearing the costume of a partner".
+Systemic cause | In post-incident reviews: the underlying organisational conditions, not just the person who triggered it.
+Dilated | Pupils or time can dilate; here, something made to seem longer or bigger than reality.
+Load-bearing (defense/habit) | A habit that other protections depend on; removing it can cause collapse.
+loose ends | "Tie up loose ends" means finish small remaining tasks. Also leftovers in a story.
+Legible | Readable: handwriting or systems that others can understand from outside.
+Distributed seeding | Spreading one idea across many people so it appears everywhere. Used in office-politics analysis.
+Framing (a problem) | Turning a vague situation into a clear task: "frame the problem before solving it".
+Scoped out | "Scoped out of phase one" means deliberately excluded. Opposite: "in scope".
+Camped out | Settled in one place for a long time: "camped out in the meeting room all day".
+Commoditized | Products become interchangeable and compete on price alone. Adjective: commodity.
+Upsolving | Competitive programming: solving the contest problems you missed, after the contest.
+Disagree and then commit | Amazon-style rule: argue before the decision, then fully support it afterwards.
+Cognitive defusion | ACT therapy skill: treat thoughts as thoughts, not facts: "I'm having the thought that I'll fail".
+Barrel on | Informal: push forward without pausing, even when you should slow down.
+End-run | American football image: bypass the proper person or process. Mildly critical.
+Skeleton (reasoning) | The bare structure of an argument before details are added. Useful in outlines.
+Spike / timebox | Agile spike: short investigation with a fixed time limit to reduce uncertainty.
+Recruit(s) | Besides hiring people, "recruit" can mean engaging a body system or resource: "recruits more muscle fibres".
+Viable | "Viable option", "commercially viable". Able to work or survive financially.
+Load-bearing | A part so critical that removing it breaks the structure: "a load-bearing process".
+Independent artifact | A stored record such as a commit or document that stays true regardless of later retelling.
+De-risked | Project word: reduced chance of failure before committing big money or time.
+Context-switching cost | The hidden time lost refocusing after an interruption, often 20 minutes or more.
+Tacit knowledge | Know-how learned by doing and hard to write down, like how a senior engineer senses trouble.
+Bus factor | Dark but common engineering phrase: how many people could leave before the project fails.
+Parochial | Narrow-minded or limited to one local view: "parochial attitudes". Slightly critical.
+Well attested | Scholarly: many reliable sources confirm it. Often in history and linguistics.
+Dissect | Analyse in fine detail: "dissect a match" or "dissect a report". Origin is cutting up a body.
+Retroactive disclaiming | Saying "that wasn't my decision" only after it failed. A blame-avoidance habit.
+asymmetry check | Ask which mistake would cost more, and choose to avoid the worse one.
+Install (a habit) | Self-help verb: build a habit until it runs automatically, like software.
+Literacy | Beyond reading: "financial literacy", "data literacy" means working knowledge to take part.
+Scout (organizational) | Someone sent to learn about markets, competitors or technology first-hand.
+Economic buyer | Sales term: the person who controls budget and signs off. Different from the user or champion.
+Buildup | Too much preamble before the point: "the buildup was long". Also a gradual accumulation.
+Throughline | A theme connecting separate parts of a talk, book or career story. Writers and presenters use it.
+Stake (persuasion) | What the listener stands to gain or lose. People engage when they have a stake.
+Effort vs. duration | A 2-day task can take a week if you are interrupted. Estimate both separately.
+Write-ahead log | Database term: write intended changes first so state can be rebuilt after a crash.
+Nameable (gap) | A gap you can describe clearly, such as "we lack monitoring for payments". Vague worries are harder to fix.
+overconfidence | Common bias: rating your accuracy higher than your record supports. Fix by tracking outcomes.
+Core competency | Strategic term from Prahalad and Hamel: a rare capability that competitors can't easily copy.
+Internal rebuttal | Your inner voice rejecting a compliment or affirmation, such as "no, I'm not good at this".
+Brooks's law | From "The Mythical Man-Month": adding people to a late project makes it later.
+Hunting in pairs | Idiom for problems that arrive together and compound, such as delays and low morale.
+ack (v.) | Short for "acknowledge": click ack on a pager alert to say you saw it. Common in on-call work.
+Stockpile | Gather a large reserve: "stockpile supplies" or "stockpile goodwill". Also a noun.
+conspire | Used for events: "circumstances conspired against us". Personifies bad luck.
+Rain in a drought | Simile for something rare and welcome, such as a quick reply after weeks of silence.
+In the weeds | Too much detail for the audience: "let's not get in the weeds". Restaurant slang for being swamped.
+re-litigate | Variant spelling of "relitigate": argue again after a decision. Often used in a meeting.
+Recruit (a mechanism) | Science use: a muscle or brain area is "recruited" to perform a movement or task.
+Attribution | Crediting an idea or quote to its source: "proper attribution". Also psychology: assigning causes.
+articulable | Can be put into clear words. "An articulable concern" is more than a bad feeling.
+connective tissue | Transitions and linking sentences that keep a document coherent. Also real body tissue.
+Scope creep | Project term: requirements slowly grow without extra time or money.
+Catastrophizing | Thinking in worst-case terms: "If I miss this, my career is over."
+Unfolds | Events or a story reveal over time: "as the plot unfolds". Also to open something folded.
+Pencil out | "It doesn't pencil out" means the numbers don't work. American business English.
+Whisper campaign | Spreading damaging gossip quietly, without evidence in public. Negative and political.
+relabel | Rename or recategorise: "relabel the metric" so it measures what you mean.
+Exhibit (a pattern) | Formal verb: show a trait or behaviour clearly: "exhibit signs of stress". Also a museum item.
+Resourcing failure vs. execution failure | Post-mortem distinction: not enough people, or poor use of the people available.
+Masked (a symptom) | A painkiller can mask a symptom; a quick fix can mask a root cause.
+Eat (a meeting/time) | "Emails eat my mornings" means they consume time. Informal and complaining.
+Co-champion | A partner on another team who supports your change and gives it credibility.
+WBS (work breakdown structure) | Project management tool: split a project into deliverables and work packages. Often drawn as a tree.
+thundering herd | Operations term: many clients retry at once and overwhelm a server. Fix with jitter and backoff.
+Re-enter through the side door | Idiom: a rejected idea returns in disguise, such as under a new name.
+Downstream / upstream | Rivers flow downstream; causes are upstream: "fix the upstream problem, not the downstream symptom".
+Snap back (to) | Return quickly to the old state: "prices snapped back". Also to respond sharply.
+WIP limit | Kanban rule: a maximum number of tasks in progress, forcing finish before starting new ones.
+High-leverage | Describes small actions with large results: "high-leverage activities". Productivity buzzword.
+Declarative | Statement or style that says what is true, not asking: "declarative sentences". In coding: describe the goal.
+Premature | Too early: "premature optimisation" or "premature conclusion". Also premature baby.
+Gating question | A question that must be answered before going on, like "Do we have budget approval?"
+setpoint | Control theory: the target a thermostat or system aims for. Used for habits and metrics too.
+Buy-in | Real agreement to support a plan. "Get buy-in from stakeholders" is common office English.
+Co-opt | Win over opponents by including them, or take their ideas for your own use. Can sound manipulative.
+Operative story (vs. official story) | What really drives behaviour at work, which may differ from the policy document.
+Marginal cost vs. compounding tax | A quick question costs the asker little but costs the interrupted person repeatedly.
+unpriced | A risk with no value in the plan: "unpriced risk". Economics term.
+Falsifiable | Scientific idea that can be tested and possibly disproved. Popper's criterion.
+Rattled | Informal: shaken or nervous: "not rattled by the criticism". Often passive.
+Cry wolf | From Aesop: false alarms make people ignore real warnings. Idiom: "don't cry wolf".
+trailing indicator | Another word for lagging indicator: data that confirms what already happened.
+plausible vs. probable | Plausible sounds reasonable; probable is statistically likely. A story can be only the former.
+All-or-nothing (mindset) | Perfectionist thinking: missing one gym day means giving up completely.
+unimpeachable | Beyond criticism: "unimpeachable integrity" or "an unimpeachable source". Formal.
+likelihood | Statistics: how well the evidence fits a hypothesis. Different from "probability" in strict use.
+Stopgap | A temporary fix: "a stopgap measure" until a permanent solution is ready.
+Desirable difficulty | Learning science: practice that feels hard, like spaced recall, helps long-term memory.
+Crowding out | Economics and productivity: one thing uses up the space meant for another, such as meetings crowding out thinking.
+Workstream | A parallel branch of a project with its own owner, such as data or migration.
+steady state | Engineering and business: stable condition after the changes settle. "Steady-state operations".
+legibility | How easily outsiders can read and understand a system or document.
+Rationalization | Invented justification after the fact; psychology term for self-justifying stories.
+Terrain (metaphor) | Landscape of constraints that makes some actions easy or hard: "organisational terrain".
+Pile-on | Many people add criticism at once in a review or social media: "a pile-on".
+Non-answer | Politician's trick: replying without answering. "That was a non-answer."
+Unattributable (concern) | Feedback you cannot trace to a person. Leaders may hear it as "people are saying".
+Register | Linguistics: level of formality, such as a casual register for friends and a formal one for reports.
+First-class citizen | Programming metaphor: something treated as a full, equal part of the system, not an extra.

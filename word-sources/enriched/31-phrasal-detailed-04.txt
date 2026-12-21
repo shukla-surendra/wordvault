@@ -1,0 +1,476 @@
+## Cut across
+use: Used for something that affects or spans several groups, categories or areas. It can also mean taking a shortcut across a space.
+= Affect many areas: to span several teams, groups or categories
+hi: कई टीमों, समूहों या क्षेत्रों को एक साथ प्रभावित करना
+- This outage cuts across three services, so we need all three teams on the call.
+- The new compliance requirement cuts across every department.
+= Take a shortcut: to go straight over a place instead of around it
+hi: घूमकर जाने की जगह सीधे बीच से निकल जाना
+- We cut across the field to save time.
+- He cut across the car park.
+syn: span, affect, transcend, run through (many) | take a shortcut (shortcut)
+pairs: cut across teams, cut across party lines, cut across a field, cut across boundaries
+vs: cut across: span many areas, or take a shortcut. | cut through: pass through or penetrate. | cut in: interrupt or push in front.
+related: span, transcend, straddle, take a shortcut
+
+## Wire up
+use: Technical. You connect parts together, either with cables or in code. Also used informally: "wired up" can mean very energetic.
+= Connect components: to join parts physically or in code
+hi: उपकरणों या कोड के हिस्सों को आपस में जोड़ना
+- We wired up the new service to the existing metrics pipeline.
+- He wired up the webhook so failed payments trigger an alert.
+= Fit with equipment: to install wiring or a recording device
+hi: तार या रिकॉर्डिंग उपकरण लगाना
+- They wired up the stage for sound.
+- The informant was wired up by the police.
+syn: connect, hook up, plug in, integrate
+pairs: wire up a service, wire up a circuit, wire up the buttons, wire up the dependencies
+vs: wire up: connect parts. | hook up: connect equipment. | wire in: connect directly to the power supply.
+related: hook up, connect, integrate, plug in
+
+## Grow into
+use: Used when a person or thing becomes suitable for a role or size over time. It is positive and patient. Also used about children and clothes.
+= Become capable over time: to develop enough for a role
+hi: समय के साथ किसी भूमिका के लिए सक्षम होते जाना
+- He grew into the tech lead role over about six months.
+- The system was over-engineered for day one, but we grew into it.
+= Become big enough for: for a child to reach the size of clothes
+hi: बड़े होकर किसी कपड़े के नाप में आ जाना
+- The coat is big, but she will grow into it.
+- He's growing into his father's shoes.
+syn: develop into, mature into, become, settle into
+pairs: grow into a role, grow into the job, grow into your clothes, grow into a leader
+vs: grow into: become suitable over time. | grow out of: become too old or big for something. | grow up: become an adult.
+related: develop into, mature, grow out of, settle into
+
+## Put through
+use: In phone English it means to connect a caller. It also means to make someone experience something unpleasant, or to get something approved.
+= Connect by phone: to link a caller to the right person
+hi: फ़ोन पर किसी को सही व्यक्ति से जोड़ना
+- Please put me through to the manager.
+- The receptionist put the call through.
+= Make someone suffer: to cause someone to experience something hard
+hi: किसी को कठिन अनुभव से गुज़ारना
+- She was put through a tough onboarding process before her first shift.
+- They put him through hell.
+= Get approved: to process a request
+hi: किसी अनुरोध या लेन-देन को पास कराना
+- I'll put the order through today.
+- The payment was put through at noon.
+syn: connect, transfer (phone) | subject to, make someone endure (suffer) | process, approve (approved)
+pairs: put me through to, put someone through a test, put the order through, put through a call
+vs: put through: connect, make someone suffer, or process. | go through: experience or examine. | put up with: tolerate.
+related: connect, transfer, subject to, process
+
+## Let Someone In
+use: Often about entering a place. With "on" it means to share a secret: "let someone in on a secret". Also about opening up emotionally.
+= Allow entry: to let a person come inside
+hi: किसी को अंदर आने देना
+- Can you let me in? I forgot my badge.
+- The guard let us in at the gate.
+= Share a secret: to tell someone something private
+hi: किसी को अपना राज़ बताना
+- She finally let me in on her secret plan to leave the company.
+- Let me in on the joke.
+= Share feelings: to allow someone to be close
+hi: किसी को अपनी भावनाओं के करीब आने देना
+- He never lets anyone in.
+- She learned to let people in.
+syn: admit, allow in (entry) | confide in, tell (secret) | open up to, trust (feelings)
+pairs: let someone in, let me in on it, let someone in on a secret, let people in
+vs: let in: allow entry. | let in on: share a secret. | let on: reveal that you know something.
+related: admit, confide, open up, let on
+
+## Close down
+use: Used for businesses, services, websites and roads. It suggests an ending, either permanent or for a time.
+= Stop permanently: to shut a business for good
+hi: किसी कारोबार को हमेशा के लिए बंद करना
+- The firm has decided to close down its Chicago branch.
+- Many small businesses were forced to close down during the crisis.
+= Stop temporarily: to shut a service or road for a time
+hi: किसी सेवा या रास्ते को कुछ समय के लिए बंद करना
+- Police closed down the road after the accident.
+- The site is closed down for maintenance.
+syn: shut down, wind up, cease trading, fold (permanent) | block, suspend (temporary)
+pairs: close down a business, close down a branch, close down a website, close down a road
+vs: close down: shut a business or service. | shut down: nearly the same, also used for machines. | close up: lock a shop for the day.
+related: shut down, wind up, fold, suspend
+
+## Get on
+use: Very common. It means to board a bus or train, to manage or make progress, and to be friendly with someone. In British English "get on with" is the normal form for relationships.
+= Make progress or manage: to cope with a situation
+hi: प्रगति करना या किसी तरह काम चलाना
+- How are you getting on?
+- She is getting on well at school.
+= Be friendly: to have a good relationship
+hi: किसी के साथ अच्छे संबंध रखना
+- They seem to get on pretty well.
+- I get on with my neighbours.
+= Board: to step on a bus, train or plane
+hi: बस, ट्रेन या विमान में चढ़ना
+- We got on the train at noon.
+- Get on the bus at the next stop.
+syn: manage, cope, progress (progress) | get along, be friends (friendly) | board (board)
+pairs: get on well, get on with someone, get on a bus, get on with your work
+vs: get on: manage, be friendly, or board. | get along: be friendly, more American. | get on with: continue or have a good relationship with.
+region: British speakers say "get on with" for relationships; American speakers say "get along with".
+related: get along, manage, board, get on with
+
+## Go out
+use: Very common. It means leave home to socialise, date someone, or stop burning or working. The tide also "goes out".
+= Leave home to socialise: to go to a social place
+hi: मेल-जोल के लिए घर से बाहर जाना
+- I'm going out for dinner tonight.
+- Let's go out this weekend.
+= Be in a relationship: to date someone
+hi: किसी के साथ रिश्ते में होना
+- They have been going out for two years.
+- He's going out with my cousin.
+= Stop burning or working: for a light or fire to stop
+hi: रोशनी या आग का बुझ जाना
+- The candle went out just before midnight.
+- The lights went out across the city.
+syn: socialise, step out (socialise) | date, see someone (relationship) | die out, be extinguished (stop)
+pairs: go out for dinner, go out with someone, the lights went out, go out of fashion
+vs: go out: leave to socialise, date, or stop burning. | go off: explode or rot. | go away: leave or travel.
+related: step out, date, die out, be extinguished
+
+## Turn Over
+use: Used for turning a page, for flipping something, for handing something over and for business income. The noun "turnover" means revenue or staff change.
+= Flip to the other side: to turn a page or object over
+hi: पन्ना या वस्तु को पलटना
+- Turn over to the next page for the pricing details.
+- Turn the steak over after two minutes.
+= Hand over: to pass responsibility to someone
+hi: ज़िम्मेदारी किसी और को सौंपना
+- He turned the project over to the new lead after the reorg.
+- They turned the thief over to the police.
+= Earn in sales: for a business to have a given income
+hi: कारोबार की कुल बिक्री का एक निश्चित रकम होना
+- The shop turns over a million a year.
+- Annual turnover rose by ten percent.
+syn: flip, flip over (flip) | hand over, pass on (hand) | take in, generate (income)
+pairs: turn over the page, turn over a new leaf, turn over to the police, annual turnover
+vs: turn over: flip, hand over, or earn. | turn out: prove to be. | turn around: face the other way.
+related: flip, hand over, pass on, turnover
+
+## Think for oneself
+use: Often said as an encouragement: "think for yourself". It means do not just follow others. The pronoun changes with the person.
+= Form your own opinions: to make up your own mind
+hi: दूसरों की देखा-देखी की जगह अपनी राय खुद बनाना
+- It's important to think for yourself, not just follow the crowd.
+- She has always taught her kids to think for themselves.
+syn: be independent, make up your own mind, reason independently
+pairs: think for yourself, learn to think for yourself, encourage them to think for themselves, a free thinker
+vs: think for oneself: reason independently. | think twice: consider carefully before acting. | think over: consider carefully.
+related: be independent, make up your mind, free-thinking, question
+
+## Slipped off
+use: The base verb is "slip off". It can mean come off accidentally, remove easily, or leave quietly. The context shows which.
+= Come off accidentally: to fall off a surface or body
+hi: किसी चीज़ का अपने आप खिसककर उतर जाना
+- Her shoes slipped off when she ran.
+- The ring slipped off her finger.
+= Leave unnoticed: to go away quietly
+hi: बिना किसी को पता चले चुपचाप निकल जाना
+- He slipped off before the party ended; no one even noticed.
+- She slipped off to make a call.
+= Remove easily: to take off clothes quickly
+hi: कपड़े या जूते आसानी से उतार देना
+- He slipped off his shoes at the door.
+- She slipped off her coat.
+syn: come off, fall off (accident) | sneak away, steal away (quietly) | take off, remove (remove)
+pairs: slip off quietly, slip off your shoes, slip off the edge, slip off unnoticed
+vs: slip off: come off, leave quietly, or remove. | slip up: make a mistake. | slip away: leave unnoticed.
+related: slip away, sneak off, take off, fall off
+
+## Scale up
+use: Technical and business. "Scale up" can mean making one server bigger or growing a business or process. The opposite is "scale down".
+= Make bigger: to increase the size or capacity of something
+hi: किसी चीज़ का आकार या क्षमता बढ़ाना
+- We scaled the database up to a larger instance ahead of the launch.
+- The company plans to scale up production.
+= Grow a business: to expand successfully
+hi: कारोबार को सफलतापूर्वक बढ़ाना
+- A startup that scales up quickly attracts investors.
+- They scaled up from five staff to fifty.
+syn: expand, grow, increase, upsize
+pairs: scale up production, scale up a business, scale up the database, scale up quickly
+vs: scale up: make bigger. | scale out: add more machines. | scale down: reduce size.
+related: scale out, expand, grow, ramp up
+
+## Sponge up
+use: Used for soaking up liquid, and figuratively for absorbing knowledge quickly. Children are often said to "sponge up" language.
+= Absorb liquid: to soak up a spill
+hi: तरल को सोख लेना
+- She sponged up the spilled milk.
+- The bread sponged up the sauce.
+= Absorb knowledge: to learn quickly and easily
+hi: जानकारी को बहुत जल्दी और आसानी से सीख लेना
+- Children sponge up new words very quickly.
+- I tried to sponge up as much as I could from my mentor.
+syn: soak up, absorb, mop up (liquid) | take in, absorb, pick up (knowledge)
+pairs: sponge up a spill, sponge up knowledge, sponge up information, sponge up like a sponge
+vs: sponge up: absorb. | soak up: absorb, and the more common phrase. | sponge off: depend on someone for money.
+related: soak up, absorb, mop up, take in
+
+## Boil down to
+use: A common idiom. After a long discussion it lets you state the key point in one sentence: "it boils down to...".
+= Reduce to the main point: to be basically about one thing
+hi: सारी बात का असल में एक मुख्य मुद्दे पर आ जाना
+- It all boils down to one question: can we meet the SLA at this cost?
+- The disagreement boils down to a difference in priorities.
+syn: come down to, amount to, reduce to, be essentially
+pairs: boils down to, it all boils down to, boil it down to, what it boils down to
+vs: boil down to: be essentially. | boil down: reduce a liquid by boiling, or simplify. | come down to: nearly the same.
+origin: From cooking, where you boil a liquid until little remains and the flavour is strongest.
+related: come down to, amount to, distil, sum up
+
+## Lean on
+use: Used for relying on someone, and also for pressuring them. It can also be literal, leaning against something.
+= Rely on: to depend on someone for support
+hi: सहारे के लिए किसी पर निर्भर रहना
+- We leaned on the platform team heavily during the migration.
+- Don't be afraid to lean on your teammates when you're stuck.
+= Pressure: to press someone to act
+hi: किसी पर दबाव डालना
+- The boss leaned on him to finish early.
+- They leaned on the witness.
+syn: rely on, depend on, count on, turn to (rely) | pressure, push (pressure)
+pairs: lean on someone, lean on friends, lean on the wall, lean on a witness
+vs: lean on: rely on, or pressure. | lean toward: prefer an option. | lean in: move closer, or put in more effort.
+related: rely on, depend on, count on, pressure
+
+## Get into
+use: Very common. It means start enjoying an activity, enter a place, be accepted by a school, or become involved in a situation.
+= Start an interest: to become involved in a hobby or field
+hi: किसी शौक या क्षेत्र में दिलचस्पी लेने लगना
+- I'm thinking of getting into photography.
+- She recently got into yoga and loves it.
+= Be accepted: to be admitted to a place or school
+hi: किसी संस्था या जगह में प्रवेश पाना
+- She got into a top university.
+- How did you get into the building?
+= Become involved: to find yourself in a situation
+hi: किसी स्थिति या मुसीबत में पड़ जाना
+- He got into trouble at school.
+- They got into an argument.
+syn: take up, become interested in (interest) | be admitted, enter (accepted) | land in, be drawn into (involved)
+pairs: get into a habit, get into university, get into trouble, get into an argument
+vs: get into: begin an interest, be admitted, or become involved. | get on: board or manage. | get out of: avoid a duty.
+related: take up, enter, be admitted, become involved
+
+## Put Up
+use: Many meanings. It can mean build, display, give someone a bed, raise a price, or provide money. "Put up with" means tolerate.
+= Build or display: to erect a structure or show a notice
+hi: कुछ बनाकर खड़ा करना या कोई नोटिस लगाना
+- They put up a new fence around the garden.
+- Put up the poster on the board.
+= Give a place to stay: to host a guest
+hi: किसी मेहमान को ठहराना
+- He put us up for the night.
+- Can you put me up for a week?
+= Raise: to increase a price or rate
+hi: कीमत या किराया बढ़ाना
+- They put up the rent again.
+- The shop put up its prices.
+syn: erect, raise, display (build) | accommodate, host (stay) | increase, raise (raise)
+pairs: put up a fence, put up a guest, put up prices, put up with
+vs: put up: build, host, or raise. | put up with: tolerate. | put up a fight: resist strongly.
+related: erect, host, raise, put up with
+
+## Creep out
+use: Informal. It means to make someone feel uneasy. The common forms are "creeped out" and "creepy".
+= Make someone uneasy: to cause fear or discomfort
+hi: किसी को असहज या डरा हुआ महसूस कराना
+- That guy really creeps me out.
+- I felt creeped out being alone in the office at night.
+syn: unsettle, freak out, spook, disturb
+pairs: creep me out, creeped out, it creeps me out, a creepy feeling
+vs: creep out: make someone uneasy. | creep up on: approach quietly. | freak out: panic.
+related: spook, unsettle, freak out, give someone the creeps
+
+## Come down
+use: Used for falling prices, descending from a high place, and for things being passed down. "Come down to" means be basically about.
+= Decrease: for price, level or rate to fall
+hi: कीमत, स्तर या दर का घट जाना
+- Cloud prices have been coming down as competition increases.
+- Error rates came down significantly after the fix.
+= Move to a lower place: to descend or travel south
+hi: ऊपर से नीचे आना
+- Come down for dinner.
+- He came down from the mountain.
+= Be passed on: for something to be handed to later people
+hi: परंपरा के रूप में पीढ़ी-दर-पीढ़ी चले आना
+- The story comes down from our grandparents.
+- The recipe came down through the family.
+syn: fall, drop, decrease (decrease) | descend, climb down (lower) | be handed down (passed)
+pairs: prices come down, come down the stairs, come down to, come down with a cold
+vs: come down: fall, descend, or be passed on. | come down with: become ill with. | come down to: be basically about.
+related: fall, drop, descend, come down with
+
+## Goof up
+use: Informal and a little light. It means to make a silly or careless mistake. The noun is "goof-up".
+= Make a mistake: to blunder or mess up
+hi: गड़बड़ या बेवकूफ़ाना ग़लती कर देना
+- I goofed up and sent the wrong file.
+- Everyone goofs up once in a while.
+syn: mess up, screw up, slip up, blunder
+pairs: goof up a job, goof up badly, goof up the order, a goof-up
+vs: goof up: make a silly mistake. | goof around: waste time. | goof off: avoid work.
+region: Mostly American English. British speakers say "cock up" informally or "make a mistake".
+related: mess up, slip up, blunder, screw up
+
+## Tap into
+use: Used for using a resource, market or feeling that is available but not yet fully used. It has a positive tone.
+= Use a resource: to draw benefit from a source
+hi: किसी स्रोत, ज्ञान या बाज़ार का लाभ उठाना
+- We need to tap into the local market to grow.
+- She tapped into her artistic side and started painting again.
+= Connect to a supply: to attach to a pipeline or line
+hi: किसी आपूर्ति या लाइन से जुड़ना
+- They tapped into the main water pipe.
+- The spy tapped into the phone line.
+syn: draw on, exploit, make use of, harness (use) | connect to, intercept (supply)
+pairs: tap into a market, tap into your potential, tap into talent, tap into a source
+vs: tap into: make use of a resource. | dip into: use a small amount. | tap out: run out, or finish a game.
+related: draw on, harness, exploit, access
+
+## Step back
+use: Used in two ways. Literally, you move back. Figuratively, you look at a situation from a distance or leave some responsibility.
+= Look at the big picture: to view a problem from a distance
+hi: ब्योरे से हटकर बड़ी तस्वीर देखना
+- Let's step back and ask if this is even the right problem to solve.
+- Stepping back from the individual bugs, the pattern is clear.
+= Move backward: to take a step away
+hi: एक कदम पीछे हटना
+- He stepped back from the edge.
+- Please step back from the door.
+= Reduce involvement: to take less part
+hi: कम भागीदारी करना या पीछे हट जाना
+- She stepped back from daily management.
+- He stepped back to let others lead.
+syn: reflect, reconsider, zoom out (big picture) | retreat, move back (move) | withdraw, disengage (reduce)
+pairs: step back and look, step back from, take a step back, step back from the edge
+vs: step back: look at the big picture, move back, or reduce involvement. | step down: leave a post. | step aside: give way to another.
+related: zoom out, reconsider, take a step back, withdraw
+
+## Drop out (of)
+use: Used for leaving school, a course or a race before finishing. The noun "dropout" is a person who left school.
+= Leave before finishing: to quit a course or school
+hi: कोई पाठ्यक्रम या स्कूल पूरा करने से पहले छोड़ देना
+- He dropped out of college in his second year.
+- She dropped out of the certification program once the new job started.
+= Withdraw from a group or contest: to stop taking part
+hi: किसी समूह या प्रतियोगिता से हट जाना
+- Two runners dropped out of the race.
+- He dropped out of the group chat.
+syn: quit, leave, withdraw, abandon
+pairs: drop out of school, drop out of college, drop out of a race, a dropout
+vs: drop out: leave before finishing. | drop off: deliver, fall asleep, or decrease. | drop in: visit briefly.
+related: quit, withdraw, leave, pull out
+
+## Build in
+use: Used for making something part of a design from the start. As an adjective, "built-in" means included inside.
+= Include from the start: to make a feature part of a design
+hi: किसी विशेषता को शुरू से ही डिज़ाइन का हिस्सा बनाना
+- We built in rate limiting from day one instead of bolting it on later.
+- Retry logic was built in to the client.
+syn: incorporate, integrate, embed, include
+pairs: build in a safeguard, build in flexibility, built-in features, build in extra time
+vs: build in: include from the start. | build on: use as a base. | bolt on: add later.
+related: incorporate, embed, integrate, bolt on
+
+## Lay aside
+use: Formal. It means putting something aside for a time. It can also mean saving money or ending a quarrel.
+= Postpone: to leave a matter for later
+hi: किसी बात या फ़ैसले को बाद के लिए अलग रख देना
+- Let's lay that debate aside for now and focus on the launch blockers.
+- We laid the redesign aside until after the release.
+= Save: to keep money for the future
+hi: भविष्य के लिए पैसे अलग रखना
+- She laid aside a little each month.
+- They laid aside funds for repairs.
+syn: set aside, put aside, shelve, defer (postpone) | save, reserve (save)
+pairs: lay aside differences, lay aside a plan, lay aside money, lay aside for now
+vs: lay aside: put aside for a time. | set aside: nearly the same, more common. | lay off: dismiss from work.
+related: set aside, put aside, shelve, defer
+
+## Buffer up
+use: Technical and informal. It describes preparing extra capacity or stored data in advance, before heavy load.
+= Collect ahead of time: to store extra capacity or data before a spike
+hi: भारी लोड से पहले अतिरिक्त क्षमता या डेटा जमा कर लेना
+- We buffered up extra capacity before the product launch.
+- The queue buffers requests up during traffic bursts.
+syn: stock up, pre-load, queue up, build a cushion
+pairs: buffer up capacity, buffer up requests, buffer up data, buffer up for a spike
+vs: buffer up: collect ahead of time. | buffer: hold something temporarily. | stock up: collect supplies.
+related: stock up, queue, cushion, pre-load
+
+## Bring Over
+use: Means taking something or someone to a place, often your home or a nearby location. Also used for converting from one system to another.
+= Take to another place: to bring something or someone to a place
+hi: किसी चीज़ या व्यक्ति को एक जगह से दूसरी जगह लाना
+- Can you bring over your laptop tomorrow so we can pair?
+- He brought the whole team over to the new office.
+= Persuade to a side: to win someone to your view
+hi: किसी को अपने पक्ष में कर लेना
+- She brought him over to her way of thinking.
+- They brought many voters over.
+syn: bring along, fetch, carry (take) | win over, convince (persuade)
+pairs: bring over a friend, bring over a dish, bring someone over, bring over to our side
+vs: bring over: take to another place. | come over: visit. | bring round: persuade, or take someone to a place.
+related: bring along, win over, fetch, come over
+
+## Slip in
+use: Used for entering quietly, or adding something quietly. It is casual and friendly. "Slip in" can also mean sneak.
+= Enter quietly: to go in without being noticed
+hi: चुपके से अंदर आ जाना
+- Sorry I'm late; I just slipped in at the back.
+- He slipped in through the side door.
+= Add casually: to include something without much notice
+hi: बातों के बीच चुपके से कुछ जोड़ देना
+- If you don't mind, I'd like to slip in a quick question.
+- She slipped in a joke.
+syn: sneak in, creep in, tiptoe in (enter) | insert, add, work in (add)
+pairs: slip in quietly, slip in a comment, slip in the back, slip in a question
+vs: slip in: enter or add quietly. | slip up: make a mistake. | slip into: put on easily.
+related: sneak in, insert, slip into, tiptoe
+
+## Put out
+use: Many meanings: extinguish, publish, annoy or inconvenience, and produce. "Put out" as an adjective means annoyed.
+= Extinguish: to stop a fire or light
+hi: आग या रोशनी को बुझाना
+- Firefighters put out the blaze within an hour.
+- Put out the lights before you leave.
+= Publish: to release news or a product
+hi: कोई बयान या उत्पाद जारी करना
+- The company put out a statement yesterday.
+- They put out a new album.
+= Inconvenience: to annoy or cause extra trouble
+hi: किसी को परेशानी में डालना या नाराज़ करना
+- I hope I'm not putting you out.
+- She felt put out by the change.
+syn: extinguish, snuff out (fire) | publish, release (publish) | trouble, annoy (inconvenience)
+pairs: put out a fire, put out a statement, feel put out, put out a product
+vs: put out: extinguish, publish, or inconvenience. | put off: delay or discourage. | put up: build or host.
+related: extinguish, release, inconvenience, annoy
+
+## Pull in
+use: Used for attracting people or money, for earning, for bringing something into a system, and for vehicles arriving. A train "pulls in" to a station.
+= Attract: to draw people or money
+hi: लोगों या पैसे को अपनी ओर आकर्षित करना
+- The festival pulls in thousands of visitors.
+- The film pulled in millions at the box office.
+= Include from outside: to bring a resource or person into a project
+hi: बाहर से किसी संसाधन या व्यक्ति को शामिल करना
+- We pulled in the pretrained weights instead of training from scratch.
+- He pulled in an extra reviewer once the change grew.
+= Arrive at a stop: for a vehicle to come in
+hi: वाहन का ठिकाने पर आकर रुकना
+- The train pulled in at six.
+- A taxi pulled in at the kerb.
+syn: attract, draw, earn (attract) | bring in, involve (include) | arrive, draw in (vehicle)
+pairs: pull in the crowds, pull in money, pull in a dependency, the train pulled in
+vs: pull in: attract, include, or arrive. | pull over: stop at the roadside. | pull out: leave or withdraw.
+related: attract, draw, bring in, arrive

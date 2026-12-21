@@ -1,0 +1,369 @@
+## Walk away
+use: Common in business and negotiation: "walk away from a deal" means leave it without agreeing. It can also describe surviving an accident without harm.
+= Leave a bad situation or deal: to stop taking part when the terms are not good
+hi: बुरी स्थिति या सौदे को छोड़कर निकल जाना
+- Sometimes it's better to walk away from a deal than accept bad terms.
+- She walked away from the negotiation when they refused to move on price.
+= Escape unharmed: to survive an accident with little or no injury
+hi: दुर्घटना से बिना चोट के बच निकलना
+- He walked away from the crash without a scratch.
+- Both drivers walked away unhurt.
+syn: leave, withdraw, quit, pull out (leave) | survive, escape (unharmed)
+pairs: walk away from a deal, walk away from the table, walk away unharmed, walk away from a fight
+vs: walk away: leave a situation. | walk off: leave angrily, or leave a place on foot. | walk out: leave suddenly, often in protest.
+related: pull out, back out, walk out, bow out
+
+## Head off
+use: Used for stopping a problem early. In older English it also means to turn aside someone who is moving toward you.
+= Prevent early: to stop a problem before it becomes serious
+hi: किसी समस्या को गंभीर होने से पहले ही रोक देना
+- We headed off the outage by catching the memory leak in staging.
+- A quick message headed off a misunderstanding in the release.
+= Set off on a journey: to leave for a place
+hi: किसी जगह के लिए निकल पड़ना
+- We head off for the airport at six.
+- She headed off to work early.
+syn: prevent, forestall, avert, stop (prevent) | leave, set off (journey)
+pairs: head off a problem, head off trouble, head off a crisis, head off to work
+vs: head off: stop a problem early, or leave. | head for: move towards a place. | fend off: defend against an attack.
+related: forestall, avert, pre-empt, nip in the bud
+
+## Build around
+use: Used in design and planning: the central idea comes first and everything else is built to support it.
+= Design with a central idea: to make an idea the core that other parts depend on
+hi: किसी मुख्य विचार को केंद्र में रखकर रचना करना
+- The whole architecture is built around eventual consistency.
+- We built the roadmap around the one metric that matters to customers.
+= Construct around something physical: to put a structure around an object
+hi: किसी वस्तु के चारों ओर निर्माण करना
+- They built the new office around an old oak tree.
+- The house was built around a courtyard.
+syn: centre on, base on, organise around, structure around
+pairs: built around, build a team around, build a product around, build a system around
+vs: build around: make something the centre. | build on: use something as a foundation. | build up: increase gradually.
+related: centre on, revolve around, base on, build on
+
+## get out
+use: Very common. "Get out!" tells someone to leave. "Word got out" means a secret became public. "Get out of" can also mean avoid something.
+= Leave a place: to escape or exit
+hi: किसी जगह से बाहर निकलना या भाग निकलना
+- Get out of the house quickly; there's a gas leak!
+- I need to get out of the city for a weekend.
+= Become public: for a secret to become known
+hi: किसी राज़ का सबको पता चल जाना
+- News got out that we were planning the acquisition.
+- Once the story got out, everyone was talking about it.
+= Avoid a duty: "get out of" something
+hi: किसी ज़िम्मेदारी से बच निकलना
+- I can't get out of this meeting.
+- He tried to get out of doing the dishes.
+syn: leave, exit, escape (leave) | leak, spread (public) | avoid, dodge (duty)
+pairs: get out of here, get out of bed, word got out, get out of a meeting
+vs: get out: leave, become public, or avoid. | get away: escape from someone. | go out: leave home to go somewhere.
+related: leak, escape, exit, get away
+
+## Scale out
+use: Technical. Adding more machines or instances. The opposite is "scale in". "Scale up" means making one machine bigger.
+= Add more instances: to handle more load by adding servers
+hi: अधिक लोड संभालने के लिए और सर्वर या इंस्टेंस जोड़ना
+- We scaled out to ten replicas during the traffic spike.
+- The service is designed to scale out, not just up.
+syn: expand horizontally, add capacity, grow out
+pairs: scale out horizontally, scale out a cluster, scale out automatically, scale out the service
+vs: scale out: add more machines. | scale up: make one machine bigger. | scale in: reduce the number of machines.
+related: scale in, scale up, autoscale, horizontal scaling
+
+## Mash up
+use: Informal. As a noun, "mash-up" or "mashup" is a mix of songs, styles or software features. As a verb it is written as two words.
+= Combine different things: to blend songs, styles or data into one
+hi: अलग-अलग चीज़ों को मिलाकर एक नई चीज़ बनाना
+- That DJ did a crazy mash-up of 80s hits.
+- This movie is a mash-up of comedy and sci-fi.
+syn: blend, mix, combine, fuse
+pairs: a mash-up of, mash up two songs, mash up genres, a data mashup
+vs: mash up: combine. | mash: crush food into a soft mass. | mix up: confuse, or combine.
+related: blend, remix, fuse, mix up
+
+## Hand out
+use: Common. You can hand out papers, food or prizes. "Hand out advice" can sound critical.
+= Distribute: to give items to several people
+hi: कई लोगों में चीज़ें बाँटना
+- The teacher handed out the exam sheets.
+- Volunteers handed out water at the finish line.
+= Give freely: to give things or advice often
+hi: खुले हाथ से देना, जैसे सलाह या दंड
+- They don't hand out promotions; you have to earn them.
+- The judge handed out heavy fines.
+syn: distribute, pass out, give out, dish out
+pairs: hand out flyers, hand out prizes, hand out advice, a handout
+vs: hand out: give to several people. | hand over: give to one person. | hand in: submit to someone in charge.
+related: give out, distribute, pass around, hand over
+
+## Toggle between
+use: Mostly about screens and software. "Toggle" means switch something on or off, or between two options.
+= Switch back and forth: to change between two states or views
+hi: दो स्थितियों या दृश्यों के बीच आगे-पीछे बदलना
+- The dashboard lets you toggle between raw and aggregated metrics.
+- He toggled between the old and new UI to compare behaviour.
+syn: switch between, alternate, flip between, swap between
+pairs: toggle between views, toggle between tabs, toggle between modes, toggle on and off
+vs: toggle between: switch between two options. | toggle: switch one setting on or off. | switch over: change completely to another.
+related: switch, flip, alternate, swap
+
+## Stand in for
+use: Used when someone replaces another person for a short time. The noun is "stand-in".
+= Substitute for someone: to take their place for a time
+hi: थोड़े समय के लिए किसी की जगह काम करना
+- I'll stand in for you at the client call since you're out sick.
+- She stood in for the lead during the architecture review.
+syn: cover for, substitute for, fill in for, deputise for
+pairs: stand in for someone, stand in for the boss, stand in at the meeting, a stand-in
+vs: stand in for: replace someone briefly. | stand up for: defend someone. | stand by: wait ready, or support someone.
+related: fill in, cover for, substitute, deputise
+
+## Test out
+use: Slightly more informal than "test". Often about trying a new idea, tool or fix in a safe place first.
+= Try something to see if it works: to check an idea in practice
+hi: किसी विचार या सुधार को व्यवहार में आज़माकर जाँचना
+- Let's test out the fix on staging before touching production.
+- We tested out two caching strategies before picking one.
+syn: try out, trial, check, experiment with
+pairs: test out an idea, test out a theory, test out the waters, test out a new tool
+vs: test out: try to see if it works. | try out: nearly the same, more casual. | test for: check whether something is present.
+related: try out, trial, pilot, experiment
+
+## Dial down
+use: Used for reducing intensity, noise, emotion or rate. It comes from turning a dial on a radio or machine.
+= Reduce intensity: to make something less strong or fast
+hi: तीव्रता या गति कम करना
+- We dialed down the request rate to stop overwhelming the downstream service.
+- Let's dial down the alert sensitivity; it's paging on noise.
+syn: reduce, tone down, lower, turn down
+pairs: dial down the rhetoric, dial down the volume, dial down the pressure, dial down alerts
+vs: dial down: reduce gradually. | dial up: increase. | dial in: adjust precisely, or join by phone.
+related: tone down, turn down, reduce, ease off
+
+## Blow out
+use: Many uses. Literal: extinguish a flame. Informal: a huge win in sports, or a very large party.
+= Extinguish: to put out a flame by blowing
+hi: फूँककर बुझाना
+- He blew out the candle before leaving the room.
+- The wind blew out the match.
+= Win easily: to defeat an opponent by a large margin
+hi: विरोधी को बड़े अंतर से हराना
+- The home team blew out their rivals in the second half.
+- The final was a blowout.
+syn: extinguish, put out, snuff out (flame) | thrash, crush, rout (win)
+pairs: blow out a candle, blow out the birthday candles, a blowout, tyre blowout
+vs: blow out: extinguish or win easily. | blow up: explode or inflate. | blow over: be forgotten.
+related: put out, snuff out, thrash, crush
+
+## Root out
+use: Used for finding and removing a hidden cause or a problem completely, not just treating the symptom.
+= Eliminate the real cause: to find and remove a hidden problem
+hi: असली छिपी हुई समस्या को जड़ से खोजकर खत्म करना
+- We rooted out the flaky test by finding the shared state it depended on.
+- The new manager rooted out corruption in the department.
+syn: eradicate, eliminate, weed out, uncover
+pairs: root out corruption, root out the cause, root out bugs, root out waste
+vs: root out: find and remove completely. | weed out: remove unwanted items. | root for: support a person or team.
+origin: From the idea of pulling a plant out by its roots so that it cannot grow again.
+related: eradicate, weed out, stamp out, dig out
+
+## Chicken out
+use: Informal and a little teasing. It means losing courage at the last moment. It is not used in formal writing.
+= Lose your nerve: to decide not to do something because you are scared
+hi: डर के मारे आखिरी पल में पीछे हट जाना
+- He was going to go bungee jumping, but he chickened out at the last minute.
+- I was going to speak up in the meeting, but I chickened out.
+syn: back out, bottle it, lose your nerve, get cold feet
+pairs: chicken out of, chicken out at the last minute, don't chicken out, chicken out of the interview
+vs: chicken out: lose courage and not do it. | back out: withdraw from an agreement. | bottle out: British, to lose your nerve.
+origin: From "chicken", used since the 1800s as a word for a cowardly person.
+region: British speakers also say "bottle it" or "bottle out".
+related: back out, get cold feet, bottle it, wimp out
+
+## Build out
+use: Common in tech and business for finishing something that exists only in part: a feature, a team or a network.
+= Expand or complete: to develop more of what already exists
+hi: जो थोड़ा बना है उसे पूरा विकसित करना
+- We still need to build out the admin dashboard before the beta.
+- The team spent the sprint building out error handling for the payments flow.
+syn: expand, develop, flesh out, extend
+pairs: build out a team, build out a feature, build out a network, build out infrastructure
+vs: build out: develop more of something existing. | build up: increase gradually. | build in: make something part of a design.
+related: flesh out, expand, extend, scale up
+
+## bowl over
+use: Mostly passive in the sense of surprise: "I was bowled over by the news". It can be good or bad news, but it is usually positive.
+= Greatly impress or surprise: to leave someone amazed
+hi: किसी को बहुत प्रभावित या चकित कर देना
+- His kindness bowled me over.
+- We were bowled over by the size of the crowd.
+= Knock someone down: to push someone over by running into them
+hi: किसी को टक्कर मारकर गिरा देना
+- The excited children nearly bowled over the waiter.
+- He bowled her over in his hurry to leave.
+syn: amaze, stagger, astonish, overwhelm (impress) | knock over, knock down (push)
+pairs: bowled over by, completely bowled over, be bowled over, bowl someone over
+vs: bowl over: amaze, or knock down. | blow away: impress very strongly. | knock over: make something fall.
+origin: From cricket, where a bowler "bowls over" the batsman by hitting the stumps.
+related: blow away, stagger, overwhelm, floor
+
+## Write off
+use: Accounting: remove a debt or asset as lost. Everyday: decide that a person or idea has no chance, as in "don't write him off".
+= Treat as a loss: to cancel a debt or an asset in the accounts
+hi: किसी कर्ज़ या संपत्ति को हानि मानकर खाते से हटाना
+- The company had to write off a significant amount of bad debt.
+- The insurer wrote off the car after the accident.
+= Dismiss as hopeless: to decide something or someone will fail
+hi: किसी को या किसी विचार को बेकार मानकर नकार देना
+- Don't write him off just because his first proposal was rough.
+- Critics wrote off the idea as unrealistic.
+syn: cancel, scrap, cut (loss) | dismiss, discount, give up on (hopeless)
+pairs: write off a debt, write off a loss, write someone off, a write-off
+vs: write off: cancel a loss, or dismiss as hopeless. | write down: record on paper. | write up: write a full report.
+related: dismiss, discount, scrap, give up on
+
+## Pay off
+use: Very common. About debt it means finish paying. About effort it means give a good result. Slang: bribe someone.
+= Finish paying a debt: to clear what you owe
+hi: कर्ज़ पूरा चुका देना
+- I finally paid off my student loan last year.
+- They paid off the mortgage early.
+= Bring results: for an effort to be worth it
+hi: मेहनत का फल देना
+- The investment in better tooling paid off within the first quarter.
+- All that practice paid off when she won.
+= Bribe: to give someone money to keep quiet
+hi: चुप रहने के लिए रिश्वत देना
+- The witness had been paid off.
+- He paid off the inspector.
+syn: settle, clear, repay (debt) | succeed, work, bear fruit (results) | bribe, buy off (bribe)
+pairs: pay off a debt, pay off the mortgage, hard work pays off, a payoff
+vs: pay off: clear a debt, bring results, or bribe. | pay back: return money you borrowed. | pay up: pay what you owe, often unwillingly.
+related: repay, settle, bear fruit, pay up
+
+## Get back to
+use: Very common at work: "I'll get back to you" promises a later answer. It also means return to something you were doing.
+= Reply later: to respond to someone after a delay
+hi: बाद में किसी को जवाब देना
+- Let me check with the team and get back to you by end of day.
+- I never got back to him about the PR; I'll do it now.
+= Return to an activity: to start again after a break
+hi: किसी बाधा के बाद काम दोबारा शुरू करना
+- I need to get back to work.
+- Let's get back to the main topic.
+syn: reply, respond, call back, follow up (reply) | resume, return to (activity)
+pairs: get back to you, get back to me, get back to work, get back to normal
+vs: get back to: reply later, or return to something. | get back: return, or receive something again. | call back: phone again.
+related: reply, follow up, call back, circle back
+
+## Stumble into
+use: Used for chance entries into a job, a situation or a place. It suggests no plan.
+= Enter by accident: to get involved without planning
+hi: बिना योजना के अचानक किसी काम या स्थिति में जा पहुँचना
+- He stumbled into a career in tech after fixing a friend's computer.
+- She stumbled into the role of team lead when the previous one left.
+= Bump into something while walking: to knock against it
+hi: चलते हुए किसी चीज़ से टकरा जाना
+- I stumbled into the table in the dark.
+- He stumbled into the room, half asleep.
+syn: fall into, end up in, drift into (accident) | bump into, trip over (walk)
+pairs: stumble into a job, stumble into a career, stumble into trouble, stumble into the room
+vs: stumble into: enter by accident. | stumble upon: find by chance. | stumble over: trip on something, or make mistakes in speech.
+related: fall into, stumble upon, end up in, drift into
+
+## Pop up
+use: Informal. Used for things that appear suddenly: shops, ideas, windows on a screen. A "pop-up" shop or window is a noun.
+= Appear suddenly: to arrive or show without warning
+hi: अचानक प्रकट होना
+- New coffee shops keep popping up around the city.
+- That idea just popped up in my head.
+= Show as a window: for a message to appear on screen
+hi: स्क्रीन पर अचानक संदेश या विंडो का दिखना
+- A warning popped up on my screen.
+- Block the ads that pop up.
+syn: appear, spring up, emerge, crop up
+pairs: pop up out of nowhere, pop up on screen, a pop-up shop, a pop-up window
+vs: pop up: appear suddenly. | pop in: visit briefly. | crop up: appear unexpectedly, as a problem.
+related: crop up, spring up, show up, emerge
+
+## Push back on
+use: Common in meetings. It is polite and professional: you challenge a plan or request that you think is wrong or unrealistic.
+= Challenge or resist: to disagree with a request, plan or deadline
+hi: किसी योजना, माँग या समय-सीमा का विरोध करना
+- I pushed back on using a synchronous call here; it should be async.
+- She pushed back on the unrealistic deadline, and leadership listened.
+syn: object to, challenge, resist, question
+pairs: push back on a request, push back on the timeline, push back on a plan, push back hard
+vs: push back on: challenge a request. | push back: also means delay. | push through: force something to be approved.
+related: object, resist, challenge, pushback
+
+## Build On
+use: Used for developing something further from an existing base. "Build on" success or a foundation, not from scratch.
+= Use as a foundation: to develop further from what exists
+hi: जो पहले से है उसे आधार बनाकर आगे विकसित करना
+- We'll build on last year's success instead of starting from scratch.
+- The new feature builds on the caching layer we shipped last quarter.
+syn: develop, extend, expand, base on
+pairs: build on success, build on a foundation, build on the progress, build on top of
+vs: build on: use as a base. | build around: make something the centre. | build up: increase slowly.
+related: develop, extend, expand, build up
+
+## Bounce off
+use: "Bounce an idea off someone" is common at work. It means share an idea to get a reaction. It can also describe a physical hit and rebound.
+= Test an idea with someone: to get their reaction
+hi: किसी के सामने विचार रखकर उसकी प्रतिक्रिया लेना
+- I want to bounce this design off you before I write the RFC.
+- She bounced a few naming options off the team in Slack.
+= Hit and spring back: to rebound from a surface
+hi: किसी सतह से टकराकर लौट आना
+- The ball bounced off the wall.
+- Sound bounces off hard surfaces.
+syn: test, run past, try out, sound out (idea) | rebound, ricochet (hit)
+pairs: bounce an idea off someone, bounce ideas off each other, bounce off the wall, bounce off a surface
+vs: bounce off: test an idea, or rebound. | bounce back: recover after a setback. | bounce around: move from place to place.
+related: run by, sound out, rebound, bounce back
+
+## Fail over
+use: Technical. The system switches to a backup when the main one fails. The noun is "failover" and the verb is "fail over".
+= Switch to a backup: for a system to move to a spare automatically
+hi: मुख्य सिस्टम फेल होने पर अपने आप बैकअप पर चले जाना
+- The database fails over to the replica within seconds of a primary outage.
+- We tested the failover path quarterly to make sure it still works.
+syn: switch over, fall back, cut over, roll over
+pairs: fail over to the replica, fail over automatically, a failover test, fail over to a backup
+vs: fail over: switch to a backup. | fail back: return to the main system. | fall over: stop working suddenly.
+related: failover, fail back, redundancy, switch over
+
+## Log out
+use: Common in software. It means ending your session in an account. In technical writing it can also mean "write a line to a log".
+= Leave an account: to end a session on a system
+hi: अकाउंट या सिस्टम से बाहर निकलना
+- Make sure to log out of the admin console on the shared laptop.
+- You will be logged out after ten minutes of inactivity.
+= Write to a log: to record an event for later checking
+hi: घटना को लॉग में दर्ज करना
+- The service logs out request latency on every call.
+- Log out the error before you return.
+syn: sign out, log off (leave) | record, write down (record)
+pairs: log out of an account, log out of the app, get logged out, log out automatically
+vs: log out: end a session. | log in: start a session. | log off: nearly the same as log out.
+region: American speakers say "log out" and British speakers also say "log off".
+related: sign out, log off, log in, sign in
+
+## fall for
+use: Two uses. About a trick, it means believe it. About a person, it means fall in love. Often followed by "it" or "a person".
+= Be tricked by: to believe something false
+hi: धोखे या झूठ में आ जाना
+- Don't fall for that phishing email; it looks real but it isn't.
+- He fell for the oldest trick in the book.
+= Fall in love with: to start to love someone
+hi: किसी से प्यार हो जाना
+- He fell for her the moment they met.
+- She fell for him slowly.
+syn: be fooled by, be taken in by, believe (trick) | fall in love with, be smitten by (love)
+pairs: fall for a trick, fall for a scam, fall for someone, fall for it
+vs: fall for: be tricked or fall in love. | fall through: fail to happen. | fall behind: move slower than others.
+related: be taken in, be fooled, fall in love, get duped

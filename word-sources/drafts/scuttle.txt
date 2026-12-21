@@ -1,0 +1,21 @@
+## Scuttle
+pron: SKUHT-l
+use: Two unrelated meanings, so check the context. "Scuttle off" is small, quick movement. "Scuttle a plan" is formal and means to ruin it on purpose, usually in news and business writing.
+= Move quickly: to run with short, fast steps, often to escape or hide
+hi: छोटे, तेज़ कदमों से भागना
+- The cockroach scuttled under the fridge.
+- When the manager walked in, the interns scuttled back to their desks.
+= Ruin on purpose: to destroy a plan, deal or hope deliberately
+hi: योजना या सौदे को जानबूझकर बिगाड़ देना
+- A last-minute veto scuttled the merger.
+- One careless leak could scuttle the whole negotiation.
+= Sink a ship: to make a ship sink on purpose, by making holes in it
+hi: जहाज़ में छेद करके उसे जानबूझकर डुबो देना
+- The crew scuttled the ship so the enemy could not capture it.
+- The old boat was scuttled off the coast to form an artificial reef.
+syn: scurry, scamper, dash (movement) | wreck, sabotage, torpedo (plans)
+pairs: scuttle away, scuttle off, scuttle back, scuttle a deal, scuttle plans, scuttle talks
+vs: scurry: both are quick and small, but "scuttle" suggests hiding or sneaking, like a crab. | scuttlebutt: a different word meaning office gossip. | scuttle (noun): a coal bucket, unrelated to the verb.
+origin: The "sink" meaning comes from the nautical noun scuttle, a small hatch in a ship's hull or deck. Cutting one open sinks the ship. "Ruin a plan" grew from that by comparison.
+region: Used the same in British and American English. "Scuttle a plan" is common in news headlines.
+related: sabotage, thwart, derail, scupper (British: ruin a plan)

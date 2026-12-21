@@ -1,227 +1,404 @@
 ## Get someone through
 use: Very common when talking about hard times. Pattern: get + person + through + the difficult thing.
 = Help survive a hard time: to support someone until a difficult period is over
+hi: किसी को मुश्किल दौर से सही-सलामत निकालना
 - My family got me through a very tough year.
 - Music got her through the long nights in hospital.
 = Help manage a task: to guide someone until they finish or pass something
+hi: किसी को काम या परीक्षा पूरा करने में मदद करना
 - These notes will get you through the exam.
 - A senior engineer got me through my first on-call week.
+syn: help through, see through, support (hard time) | guide, coach, carry (task)
+pairs: get me through, get us through, get her through the week, get you through the exam
+vs: get through: you do the surviving yourself, for example "I got through the week". | pull through: recover from a serious illness or crisis.
+related: pull through, see someone through, tide someone over
 
 ## Take it in
 use: Say it when something is big, surprising or full of detail. "Take it all in" means notice everything.
 = Understand information: to absorb and process what you hear or read
+hi: सुनी या पढ़ी बात को समझना और आत्मसात करना
 - That's a lot of news. Give me a minute to take it in.
 - I explained the design, but I don't think he took it in.
 = Enjoy a sight or moment: to stop and really notice what is around you
+hi: किसी नज़ारे या पल को ठहरकर महसूस करना
 - We sat on the hill and took it all in.
 - Don't just take photos; take it in.
 = Make clothing tighter: to make a dress or trousers smaller
+hi: कपड़े को छोटा या तंग करवाना
 - The jacket is loose, so I'll ask the tailor to take it in.
+syn: absorb, digest, process (understand) | soak up, drink in (enjoy)
+pairs: take it all in, take in the view, take in information, hard to take in
+vs: take in: also means to deceive ("I was taken in by the scam") or to give shelter ("they took in a stray dog"). | take on: accept a job or responsibility.
+related: sink in, soak up, let it sink in, take on
 
 ## Lame
 use: Informal. Use it about excuses, jokes and ideas. Avoid using it about people: it can offend.
 = Weak or unconvincing: an excuse or argument that is not believable
+hi: कमज़ोर या बहाने जैसा, जो विश्वास न दिलाए
 - "The dog ate my homework" is a lame excuse.
 - He gave some lame reason for missing the meeting.
 = Boring or unimpressive: slang for something disappointing
+hi: फीका या निराशाजनक (बोलचाल)
 - The party was so lame that we left early.
 - That joke was pretty lame.
 = Unable to walk well: the older, literal meaning, now mostly used for animals
+hi: लंगड़ा, ठीक से चल न पाने वाला
 - The horse went lame after the race.
+syn: weak, feeble, flimsy (excuse) | dull, uncool, disappointing (slang)
+pairs: lame excuse, lame joke, lame duck, go lame
+vs: lame: describes things in slang. | limp: to walk unevenly because of an injury, and also a weak handshake. | lame duck: a leader close to leaving office with little power.
+origin: From Old English lama, meaning weak in the limbs. The slang sense "uncool" came much later.
+region: The "uncool" slang is most common in American English. British speakers often say "rubbish" or "pathetic".
+related: feeble, flimsy, pathetic, weak
 
 ## One way or another
 use: Shows determination, or says something will happen even if you don't know how.
 = By whatever means: you will make it happen somehow
+hi: किसी भी तरह से, चाहे जैसे हो
 - We'll ship this on Friday, one way or another.
 - One way or another, I'm going to learn English well.
 = In some form: true in some way, even if not the same way
+hi: किसी न किसी रूप में
 - Everyone is affected one way or another.
 - One way or another, the truth will come out.
+syn: somehow, by hook or by crook (means) | in some form, to some extent (form)
+pairs: one way or another, in one way or another, sooner or later
+vs: one way or the other: choose between two options, for example "I don't mind one way or the other". | one way or another: means you don't know which way, or it doesn't matter.
+related: by hook or by crook, come what may, sooner or later
 
 ## Get one's feet wet
 use: Friendly, informal. Good for new jobs, hobbies and tools. Change "one's" to my, your, his, her, their.
 = Start something new gently: to try a little before fully committing
+hi: किसी नए काम में धीरे-धीरे हाथ आज़माना
 - I took a small task first to get my feet wet.
 - Join a short course to get your feet wet with coding.
+syn: dip your toe in, ease in, try out (start) | learn the ropes (new job)
+pairs: get my feet wet, get your feet wet, get their feet wet, wet your feet
+vs: cold feet: sudden fear before a big step, such as a wedding. | get in over your head: take on more than you can handle.
+region: More common in American English; British speakers often say "dip your toe in".
+related: learn the ropes, dip your toe in, cold feet, ease into
 
 ## Call out
 use: In meetings, "I want to call out..." means "I want to point out...". "Call someone out" is stronger and means challenge them.
 = Point something out: to draw attention to an important point or risk
+hi: किसी ज़रूरी बात या जोखिम की ओर ध्यान दिलाना
 - I want to call out one risk before we start.
 - She called out the delay in her weekly update.
 = Criticise openly: to challenge someone's bad behaviour or mistake
+hi: किसी की गलती या बुरे व्यवहार पर खुलकर टोकना
 - He called me out for interrupting people.
 - Don't be afraid to call out unfair treatment.
 = Shout: to say something loudly
+hi: ज़ोर से पुकारना
 - Call out my name when you arrive.
 - Someone called out for help.
+syn: highlight, flag, point out (attention) | challenge, confront, criticise (blame) | shout, yell (voice)
+pairs: call out a risk, call out bad behaviour, call out for help, call-out culture
+vs: call off: cancel an event. | call on: ask someone to speak, or visit them. | call up: phone someone.
+related: flag up, point out, call off, call on
 
 ## Watch out
 use: A quick warning in speech. Add "for" to name the danger.
 = Warning: be careful right now
+hi: सावधान! अभी खतरा है
 - Watch out! There's a car coming.
 - Watch out, the floor is wet.
 = Stay alert for something: keep checking for a possible problem
+hi: किसी संभावित समस्या पर नज़र रखना
 - Watch out for hidden charges on the bill.
 - Watch out for that error when you restart the service.
+syn: look out, be careful, mind (warning) | keep an eye out, be on guard (alert)
+pairs: watch out for, watch out!, watch out for traffic, watch out for scams
+vs: watch out for: stay alert for something specific. | watch over: look after someone or something. | look out: almost the same, and also a warning shout.
+region: British speakers also say "mind" ("Mind the gap", "Mind your head").
+related: look out, beware, keep an eye on, heads-up
 
 ## Ensure
 use: More formal than "make sure". Common in emails and documents; in casual speech say "make sure".
 = Make certain: to guarantee that something happens
+hi: पक्का करना कि कोई बात ज़रूर हो
 - Please ensure the door is locked when you leave.
 - We added tests to ensure nothing breaks.
+syn: make sure, guarantee, secure | see to it
+pairs: ensure that, ensure compliance, ensure safety, ensure quality
+vs: ensure: make certain. | insure: buy insurance (in American English it also means ensure). | assure: tell a person something to calm them, as in "I assure you".
+origin: From Anglo-French enseurer, "to make sure", from "sure".
+related: guarantee, make sure, secure, assure
 
 ## Rudimentary
 use: Formal word for "very basic". Use it for knowledge, tools and first versions.
 = Very basic knowledge or skill: only the first level
+hi: बहुत प्राथमिक ज्ञान या कौशल
 - I have a rudimentary knowledge of Spanish.
 - With only rudimentary training, he managed well.
 = Simple or not fully developed: an early, rough form
+hi: सरल और अविकसित, शुरुआती रूप का
 - The first version had a rudimentary search.
 - They built a rudimentary shelter from branches.
+syn: basic, elementary, simple (knowledge) | crude, primitive, makeshift (tools)
+pairs: rudimentary knowledge, rudimentary understanding, rudimentary tools, rudimentary version
+vs: rudimentary: very basic, often unfinished. | elementary: basic and at the first level of a subject. | primitive: belonging to an early stage, and can sound negative.
+origin: From Latin rudimentum, meaning "first attempt or beginning".
+related: basic, elementary, crude, makeshift
 
 ## Lag behind
 use: Use for progress, speed or numbers that are slower than others or than the plan.
 = Move more slowly: to be physically behind a group
+hi: समूह से पीछे रह जाना
 - The little boy lagged behind his parents.
 - Keep up; don't lag behind.
 = Progress more slowly: to be less advanced than others or than expected
+hi: दूसरों या उम्मीद से पीछे चलना, पिछड़ना
 - Our documentation lags behind the code.
 - Sales are lagging behind last year's.
+syn: trail, fall behind, straggle (movement) | fall short, underperform (progress)
+pairs: lag behind schedule, lag behind competitors, lag behind the rest, lag behind in sales
+vs: lag behind: be slower than others. | lag: the delay between two things, as in "network lag". | fall behind: almost the same and more common in speech.
+related: fall behind, trail, keep up, catch up
 
 ## Surface (verb)
 use: Use when a problem, fact or feeling becomes visible after being hidden.
 = Become known: to appear or be discovered
+hi: छिपी बात का सामने आना
 - The bug only surfaced after the release.
 - New details surfaced during the meeting.
 = Bring something to attention: to raise an issue so others see it
+hi: किसी मुद्दे को सबके सामने लाना
 - Please surface any blockers early.
 - The dashboard surfaces the most important errors.
 = Come up from water: to rise to the top
+hi: पानी की सतह पर ऊपर आना
 - The diver surfaced after two minutes.
+syn: emerge, come to light, appear (known) | raise, highlight, expose (attention)
+pairs: surface again, surface issues, concerns surfaced, evidence surfaced
+vs: surface (noun): the outer layer of something, pronounced the same. | resurface: appear again, or lay a new road layer.
+related: emerge, come to light, resurface, bubble up
 
 ## Out of the way
 use: "Get something out of the way" means finish it first so it stops worrying you.
 = Finished: a task is done
+hi: निपट गया, पूरा हो चुका
 - Let's get the boring work out of the way first.
 - With the exams out of the way, I can relax.
 = Far from main places: remote
+hi: मुख्य जगहों से दूर, एकांत में
 - We found a small café that's a bit out of the way.
 = Not blocking: moved so it doesn't get in the way
+hi: रास्ते से हटा हुआ
 - Move your bag out of the way, please.
+syn: done, finished, dealt with (task) | remote, secluded, off the beaten track (place)
+pairs: get it out of the way, out of the way, keep out of the way, go out of your way
+vs: out of the way: not blocking, or remote. | in the way: blocking someone. | go out of your way: make an extra effort to help.
+related: off the beaten track, in the way, go out of your way
 
 ## Make out
 use: Mostly "can't make out" when something is hard to see, hear or understand.
 = See or hear with difficulty: to just manage to perceive something
+hi: मुश्किल से देख या सुन पाना
 - I couldn't make out what he said.
 - Can you make out the sign from here?
 = Understand someone: to work out what a person or thing is like
+hi: किसी को समझ पाना
 - I can't make him out at all.
 = Claim something: to say something is true when it may not be
+hi: ऐसा दिखाना या दावा करना कि कुछ सच है
 - He made out that he was busy.
 - It's not as hard as people make out.
+syn: spot, distinguish, hear (perceive) | work out, figure out (understand) | pretend, claim (claim)
+pairs: make out the words, make out a shape, can't make out, make out that
+vs: make out: see, understand or claim. | make up: invent something, or become friends again. | make out a cheque: British, to write a cheque to someone.
+region: In American slang, "make out" also means to kiss passionately, so context matters.
+related: work out, figure out, spot, pretend
 
 ## Take upon oneself
 use: Usually "took it upon myself to...". It means nobody asked. It can be praise or a mild complaint.
 = Accept a task without being asked: to decide on your own to do it
+hi: बिना कहे खुद ज़िम्मेदारी ले लेना
 - She took it upon herself to organise the files.
 - I took it upon myself to update the guide.
 = Do something that was not your place: used as a complaint
+hi: अपने अधिकार से बाहर जाकर कुछ कर देना (शिकायत के लहजे में)
 - He took it upon himself to cancel our booking.
+syn: volunteer, step up, take the initiative (praise) | presume, overstep (complaint)
+pairs: take it upon myself, take it upon yourself, took it upon himself to, take it upon ourselves
+vs: take upon yourself: do something unasked. | take on: accept work given to you, for example "I'll take on that project".
+related: take the initiative, step up, overstep, take on
 
 ## Lift and shift
 use: Tech and business jargon, mostly about moving to the cloud. Works as a noun or a verb.
 = Move without redesign: to move a system as it is to a new place
+hi: बिना बदलाव किए सिस्टम को नई जगह ले जाना
 - We did a lift and shift first and improved it later.
 - You can't just lift and shift this old application.
+syn: rehost, move as-is, migrate (tech)
+pairs: lift and shift migration, lift-and-shift approach, lift and shift to the cloud
+vs: lift and shift: move without changes. | refactor: change the design to work better in the new place. | rebuild: start again from scratch.
+related: rehost, migrate, refactor, replatform
 
 ## Predominantly
 use: Formal word for "mostly". In daily speech, "mainly" or "mostly" sounds more natural.
 = Mostly: for the largest part
+hi: मुख्य रूप से, ज़्यादातर
 - The team is predominantly made up of engineers.
 - The area is predominantly residential.
+syn: mostly, mainly, largely, chiefly
+pairs: predominantly female, predominantly white, predominantly rural, predominantly used
+vs: predominantly: the standard form. | predominately: a less common spelling that some writers avoid. | predominant: the adjective, as in "the predominant view".
+origin: From Latin prae- "before" and dominari "to rule", so it means "having the most influence".
+related: mainly, chiefly, largely, overwhelmingly
 
 ## Get through
 use: One of the most useful phrasal verbs. The meaning depends on what comes after "through".
 = Finish work: to complete an amount of something
+hi: काम का बड़ा हिस्सा निपटा देना
 - I have a lot of emails to get through today.
 - We got through the whole agenda.
 = Survive a hard time: to manage until it ends
+hi: मुश्किल दौर को पार करना
 - I don't know how I got through that week.
 - With your help, we'll get through this.
 = Reach by phone: to connect a call
+hi: फ़ोन पर संपर्क हो जाना
 - I tried calling but couldn't get through.
 = Make someone understand: use "get through to"
+hi: किसी को बात समझा पाना
 - I can't get through to him; he won't listen.
+syn: complete, work through, finish (work) | survive, endure, pull through (hard time) | connect, reach (phone)
+pairs: get through the day, get through to someone, get through to voicemail, get through an exam
+vs: get through: finish or survive. | get by: manage with just enough money or skill. | get over: recover from something.
+related: pull through, work through, get by, get over
 
 ## Crunched
 use: Informal office English. "Crunched for time" is the most common form. "Crunch numbers" means calculate.
 = Under pressure: short of time or resources
+hi: समय या संसाधनों की तंगी में
 - We're really crunched for time this week.
 - The team is crunched until the release.
 = Calculated or processed: from "crunch numbers"
+hi: आँकड़ों का हिसाब-किताब लगाना
 - I crunched the numbers and we can afford it.
 = Crushed noisily: broken with a sharp sound
+hi: करारी आवाज़ के साथ चरमराना
 - Dry leaves crunched under our feet.
+syn: pressed, squeezed, stretched (pressure) | calculated, processed, analysed (numbers)
+pairs: crunched for time, crunch the numbers, crunch time, crunched under foot
+vs: crunch time: the final, busiest stretch before a deadline. | crunch: an urgent shortage, such as "a cash crunch". | crush: to squash completely, with no required sound.
+region: "Crunched for time" is mostly American; British speakers say "pushed for time".
+related: pushed for time, pressed for time, number crunching, deadline
 
 ## Spread too thin
 use: Say "I'm spread too thin" to politely explain why you can't take on more.
 = Doing too much at once: your time and energy are divided over too many things
+hi: बहुत सारे कामों में बँटकर कमज़ोर पड़ना
 - I can't take another project; I'm spread too thin.
 - Don't spread yourself too thin.
 - With three clients, the team was spread too thin.
+syn: overstretched, overextended, stretched thin, overcommitted
+pairs: spread too thin, spread yourself too thin, spread thin, spread resources thin
+vs: spread too thin: too many tasks for one person or team. | burned out: exhausted after a long period of overwork. | overloaded: given more work than possible.
+origin: It likens your effort to butter spread over too much bread, so it becomes a thin layer.
+related: overstretched, overcommitted, burned out, at capacity
 
 ## Best way forward
 use: A polished phrase for meetings when asking for or suggesting a plan.
 = The most suitable next step: what we should do from here
+hi: आगे बढ़ने का सबसे अच्छा तरीका
 - What do you think is the best way forward?
 - The best way forward is to run a small test first.
+syn: best next step, best approach, recommended path
+pairs: the best way forward, a way forward, find a way forward, the only way forward
+vs: way forward: a route to progress. | the way ahead: nearly the same, and slightly more formal. | go forward with: continue with a plan.
+related: next steps, action plan, game plan, way ahead
 
 ## Substantiated
 use: Formal. Common about claims, complaints and research. The opposite is "unsubstantiated".
 = Proven with evidence: supported by facts
+hi: सबूतों से प्रमाणित
 - None of those claims have been substantiated.
 - The complaint was substantiated by the logs.
+syn: proven, confirmed, verified, backed up
+pairs: substantiated claim, substantiated allegation, substantiated by evidence, unsubstantiated rumour
+vs: substantiated: backed by evidence. | substantial: large in size or amount, a different word. | corroborated: confirmed by a second source.
+origin: From Latin substantia, meaning "substance" or "something solid", so substantiate means to give a claim substance.
+related: corroborate, verify, back up, unsubstantiated
 
 ## Impediments
 use: Formal word for "blockers". Common in agile team meetings.
 = Obstacles: things that slow or stop progress
+hi: बाधाएँ, रुकावटें
 - Are there any impediments to your work?
 - Slow approvals are our biggest impediment.
 = Speech difficulty: in the phrase "speech impediment"
+hi: बोलने में कठिनाई
 - He overcame a speech impediment as a child.
+syn: obstacles, blockers, hurdles, barriers
+pairs: impediment to progress, major impediment, remove impediments, speech impediment
+vs: impediment: a thing that gets in the way of progress. | impedance: an electrical term, not for people or tasks. | hindrance: similar, and more general.
+origin: From Latin impedire, which meant "to shackle the feet" (pes, "foot"). So an impediment holds you back.
+related: obstacle, blocker, hurdle, hindrance
 
 ## Chalant
 pron: shuh-LAHNT
 use: Playful slang, mostly online and among friends. It is a joke opposite of "nonchalant", so avoid it in formal writing or meetings; say "enthusiastic" or "invested" there.
 = Caring a lot: caring a lot, paying close attention or openly showing strong emotion
+hi: बहुत परवाह करने वाला और भावनाएँ खुलकर दिखाने वाला (मज़ाक में)
 - I'm not being dramatic, I'm just very chalant about this.
 - He acted cool at first, but he got really chalant when his team started losing.
+syn: invested, passionate, engaged, enthusiastic
+pairs: very chalant, so chalant, too chalant
+vs: chalant: a joke word for caring a lot. | nonchalant: calm and unconcerned, and the real standard word.
+origin: A playful back-formation from "nonchalant", which came from French and means "not caring" (Old French chaloir, "to be concerned").
+related: nonchalant, invested, passionate, engaged
 
 ## Bitterly unfair
 use: A strong phrase. "Bitterly" adds emotion; it also goes with disappointed, cold and regret.
 = Deeply unjust: so unfair that it hurts and causes anger
+hi: इतना अन्यायपूर्ण कि चुभे और गुस्सा आए
 - It was bitterly unfair that he lost his job after twenty years.
 - She felt the decision was bitterly unfair to the whole team.
+syn: deeply unjust, grossly unfair, outrageous
+pairs: bitterly unfair, bitterly disappointed, bitterly cold, bitterly regret, bitterly resent
+vs: bitterly: intense, usually unpleasant feeling or weather. | bitter (taste): sharp and not sweet, like black coffee. | bitter (person): angry and resentful for a long time.
+related: deeply unfair, unjust, outrageous, bitterly disappointed
 
 ## Grovel
 use: Negative: it means losing your dignity. Common form: "grovel to someone".
 = Beg humbly: to act very sorry or low to get forgiveness or a favour
+hi: माफ़ी या एहसान के लिए गिड़गिड़ाना
 - I made a mistake, but I'm not going to grovel.
 - He had to grovel to get his old job back.
 = Crawl on the ground: the literal meaning
+hi: ज़मीन पर रेंगना
 - He grovelled on the floor looking for his keys.
+syn: beg, plead, fawn, crawl (beg) | crawl, scrabble (ground)
+pairs: grovel to someone, grovel for forgiveness, grovelling apology, have to grovel
+vs: grovel: act too humble in front of someone. | apologise: say sorry in a normal way. | fawn: flatter someone to win favour.
+origin: From the old phrase "on grufe", meaning face down, which came from Old Norse. A grovelling person is as low as the ground.
+region: British spelling is "grovelling", American is "groveling".
+related: fawn, crawl, beg, kowtow
 
 ## Circumlocution
 pron: sur-kuhm-loh-KYOO-shuhn
 use: Formal. In daily talk say "beating around the bush".
 = Talking in a roundabout way: many words where a few would do
+hi: घुमा-फिराकर बात कहना
 - Cut the circumlocution and tell me what happened.
 - Politicians often use circumlocution to avoid a direct answer.
+syn: waffle, beating around the bush, evasion, verbosity
+pairs: avoid circumlocution, endless circumlocution, bureaucratic circumlocution
+vs: circumlocution: using too many words to say something. | euphemism: a softer word for something unpleasant. | tautology: saying the same thing twice in different words.
+origin: From Latin circum, "around", and locutio, "speaking". It literally means speaking around a subject.
+related: waffle, verbosity, euphemism, beat around the bush
 
 ## Conflated
 pron: kuhn-FLEY-tid
 use: Useful in discussions when someone mixes up two ideas. Pattern: conflate A with B.
 = Wrongly treated as one: two different things mixed up as the same
+hi: दो अलग चीज़ों को गलती से एक मान लेना
 - You've conflated being busy with being productive.
 - The report conflated two separate incidents.
+syn: confused, mixed up, merged, blurred
+pairs: conflate A with B, conflate the two, often conflated, conflated issues
+vs: conflate: treat two things as one. | confuse: mistake one thing for another. | combine: join things on purpose.
+origin: From Latin conflare, meaning "to blow together" or fuse, as in melting metals into one.
+related: confuse, mix up, blur, merge

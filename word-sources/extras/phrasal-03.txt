@@ -1,0 +1,287 @@
+## Spin down
+hi: किसी मशीन या सर्विस को धीरे-धीरे बंद करना
+syn: shut down, power down, wind down, stop
+pairs: spin down a server, spin down a drive, spin down a service, spin down instances
+vs: spin down: stop a machine or service gradually. | spin up: start a machine or service. | wind down: slowly reduce activity.
+related: spin up, shut down, wind down, power down
+
+## Run into
+hi: संयोग से किसी से मिल जाना | अचानक किसी समस्या का सामना करना | गाड़ी से टकराना
+syn: bump into, meet, come across (meet) | encounter, face, hit (problem) | collide with, hit (vehicle)
+pairs: run into an old friend, run into trouble, run into a problem, run into a wall
+vs: run into: meet by chance, face a problem, or hit something. | run out of: have no more of something. | run over: drive over someone or something.
+related: bump into, come across, encounter, run across
+
+## Sign up
+hi: किसी सेवा, कोर्स या सूची में नाम दर्ज कराना
+syn: register, enrol, join, subscribe
+pairs: sign up for a course, sign up for a newsletter, sign up to the gym, sign up online
+vs: sign up: register to join. | sign in: enter an account you already have. | sign off: end a message or approve something.
+region: British speakers often say "sign up to" and American speakers say "sign up for".
+related: register, enrol, subscribe, join
+
+## Reflect on
+hi: किसी बात पर, खासकर बीते अनुभव पर, गहराई से सोचना
+syn: think about, consider, ponder, review
+pairs: reflect on the past, reflect on a year, reflect on your progress, take time to reflect on
+vs: reflect on: think carefully about. | reflect upon: more formal version. | reflect badly on: make someone look bad.
+related: ponder, mull over, think back, consider
+
+## Save up (for)
+hi: किसी लक्ष्य के लिए धीरे-धीरे पैसे जमा करना
+syn: put aside, set aside, stash away, build up savings
+pairs: save up for a car, save up for a house, save up money, save up for a holiday
+vs: save up: keep money gradually for a goal. | save: keep money or avoid waste. | save on: spend less money on something.
+related: put aside, set aside, stash, build up
+
+## line up
+hi: कतार में खड़ा होना | इंतज़ाम या तैयारी करना
+syn: queue, form a row, stand in line (row) | arrange, organise, schedule (prepare)
+pairs: line up at the door, line up a meeting, line up speakers, line up with
+vs: line up: stand in a row, or arrange. | queue up: wait in a line, mostly British. | line up with: match or agree with.
+region: American speakers say "line up" or "stand in line"; British speakers say "queue".
+related: queue up, arrange, schedule, organise
+
+## Clean out
+hi: अंदर से खाली करके साफ़ करना | सारा पैसा या सामान ले जाना (बोलचाल में)
+syn: empty, clear out, declutter (empty) | rob, strip, take everything (informal)
+pairs: clean out the garage, clean out your desk, clean out a drawer, get cleaned out
+vs: clean out: remove everything inside and clean it, or take all someone's money. | clean up: tidy a place. | clear out: remove what you no longer need.
+related: clear out, declutter, empty, clean up
+
+## Put up a fight
+hi: डटकर विरोध करना, आसानी से हार न मानना
+syn: resist, fight back, struggle
+pairs: put up a good fight, put up a fight against, put up a brave fight, refuse to put up a fight
+vs: put up a fight: resist strongly. | put up with: tolerate. | give up: stop trying.
+related: fight back, resist, hold out, stand your ground
+
+## Wipe out
+hi: पूरी तरह नष्ट कर देना | बहुत थका देना (बोलचाल में)
+syn: destroy, eradicate, eliminate, annihilate (destroy) | exhaust, tire out (informal)
+pairs: wipe out a disease, wipe out debt, wiped out by a storm, feel wiped out
+vs: wipe out: destroy completely, or exhaust. | wipe off: remove from a surface. | wipe up: clean a spill.
+related: eradicate, destroy, exhaust, wipe away
+
+## Point out
+hi: किसी तथ्य या गलती की ओर ध्यान दिलाना
+syn: highlight, mention, draw attention to, indicate
+pairs: point out a mistake, point out that, point out the problem, as you pointed out
+vs: point out: draw attention to something. | point to: show that something is true. | point at: aim a finger at something.
+related: highlight, flag, call out, draw attention to
+
+## Throw someone off
+hi: किसी को उलझाकर उसकी लय बिगाड़ देना
+syn: confuse, distract, unsettle, disorient
+pairs: throw someone off balance, throw someone off track, throw someone off the scent, thrown off by a question
+vs: throw someone off: confuse or distract them. | throw off the trail: make people lose a track. | throw out: remove or reject.
+related: distract, confuse, put off, unsettle
+
+## get around
+hi: एक जगह से दूसरी जगह जाना | किसी समस्या से बचने का रास्ता निकालना | खबर या अफ़वाह का फैलना
+syn: travel, move around, commute (move) | avoid, bypass, circumvent (problem) | spread, circulate (news)
+pairs: get around the city, get around the rules, get around a problem, word gets around
+vs: get around: travel, avoid, or spread. | get around to: finally do something you've delayed. | go around: move in a circle, or be enough for everyone.
+related: bypass, circumvent, work around, get around to
+
+## Clap back
+hi: आलोचना का तुरंत तीखा जवाब देना
+syn: hit back, snap back, retort, respond sharply
+pairs: clap back at critics, clap back on social media, a clapback, quick to clap back
+vs: clap back: respond sharply and often wittily. | talk back: answer rudely to someone in authority. | hit back: respond to an attack.
+related: hit back, snap back, retort, fire back
+
+## Pick up on
+hi: अनकही बात को भाँप लेना
+syn: notice, sense, detect, spot
+pairs: pick up on a hint, pick up on the mood, pick up on a signal, pick up on small details
+vs: pick up on: notice something not said directly. | pick up: lift, collect or learn. | pick up from: continue from a point.
+related: notice, sense, detect, read between the lines
+
+## Get Off Work
+hi: दिन भर का काम खत्म करके निकलना
+syn: finish work, knock off, clock out, leave work
+pairs: get off work early, get off work at five, when do you get off work, get off work late
+vs: get off work: finish your working day. | get off: leave a vehicle or stop touching something. | knock off: British informal, to stop work.
+region: This phrase is most common in American English. British speakers often say "finish work" or "knock off".
+related: clock out, knock off, finish work, leave work
+
+## Check off
+hi: सूची में काम पूरा होने का निशान लगाना
+syn: tick off, cross off, mark as done, mark off
+pairs: check off a list, check off a task, check items off, check off the boxes
+vs: check off: mark as done (American English). | tick off: mark as done (British English). | check out: look at something or leave a hotel.
+region: American speakers say "check off"; British speakers say "tick off".
+related: tick off, cross off, tick, mark off
+
+## Take off
+hi: कपड़े या जूते उतारना | विमान का उड़ान भरना | कोई विचार या उत्पाद का तेज़ी से सफल होना | काम से छुट्टी लेना
+syn: remove, strip off (clothes) | lift off, depart (plane) | boom, succeed, soar (success) | leave, take time off (time away)
+pairs: take off your shoes, the plane takes off, take off like a rocket, take a day off
+vs: take off: remove, leave the ground, become successful, or take leave. | take out: remove from inside. | take over: gain control.
+related: lift off, remove, soar, boom
+
+## circle back
+hi: बाद में किसी विषय पर लौटकर दोबारा चर्चा करना
+syn: revisit, return to, follow up, come back to
+pairs: circle back later, circle back to this, circle back next week, let's circle back
+vs: circle back: return to a topic later. | follow up: take action after a meeting or message. | touch base: make brief contact.
+related: revisit, follow up, loop back, touch base
+
+## Take away
+hi: किसी से या कहीं से हटाना या ले जाना | खाना जो बाहर ले जाकर खाया जाए (ब्रिटिश) | सबक या सीख
+syn: remove, take, subtract (remove) | takeaway meal (British food) | lesson, key point (lesson)
+pairs: take away the pain, take away from, a takeaway, key takeaway
+vs: take away: remove something. | takeaway (British): food you buy to eat elsewhere. | takeout (American): the same as a British takeaway.
+region: British speakers say "takeaway" for food; American speakers say "takeout" or "to go".
+related: remove, subtract, takeaway, take out
+
+## Come along
+hi: किसी के साथ चलना, शामिल होना | प्रगति करना, विकसित होना
+syn: join, accompany, tag along (join) | progress, develop, improve (progress)
+pairs: come along with me, come along to the party, how is it coming along, come along nicely
+vs: come along: join someone, or make progress. | come on: hurry up, or encourage. | go along with: agree to a plan.
+related: tag along, join, progress, come on
+
+## taper off
+hi: धीरे-धीरे कम होना
+syn: decline, diminish, fade, ease off
+pairs: taper off slowly, sales taper off, the rain tapered off, taper off a drug
+vs: taper off: slowly decrease. | tail off: nearly the same, and more common in British English. | die down: become calmer or weaker.
+related: ease off, die down, tail off, decrease
+
+## blast into
+hi: बड़ी ताकत से अंदर घुसना या भेजना
+syn: burst into, rocket into, shoot into, crash into
+pairs: blast into space, blast into the room, blast into orbit, blast into the lead
+vs: blast into: enter or be sent with great force. | blast off: launch into the air. | blast out: play something very loudly.
+related: blast off, burst into, rocket, shoot into
+
+## Give away
+hi: मुफ़्त में दे देना | भूल से कोई राज़ खोल देना
+syn: donate, hand out, offer free (free) | reveal, leak, betray (secret)
+pairs: give away for free, give away a secret, give away the ending, give away prizes
+vs: give away: give free, or reveal. | give out: distribute, or stop working. | give in: stop resisting.
+related: hand out, donate, reveal, let slip
+
+## Keep out
+hi: अंदर न आना, या किसी को अंदर आने से रोकना
+syn: stay out, stay away, exclude
+pairs: keep out of the room, keep out of trouble, keep the cold out, a "Keep Out" sign
+vs: keep out: do not enter, or prevent entry. | keep off: stay away from a surface. | keep away: stay at a distance.
+related: stay out, stay away, exclude, keep off
+
+## get over
+hi: किसी बुरी बात से उबर जाना | किसी बात पर यकीन कर पाना या मान लेना
+syn: recover, move on, shake off (recover) | accept, believe (believe)
+pairs: get over an illness, get over a breakup, can't get over it, get over yourself
+vs: get over: recover from something bad. | get through: survive or finish something. | get over it: stop being upset about it, which can sound rude.
+related: recover, move on, shake off, get through
+
+## Queue up
+hi: कतार में अपनी बारी का इंतज़ार करना
+syn: line up, wait in line, stand in line
+pairs: queue up outside, queue up for tickets, queue up at the door, queue up for hours
+vs: queue up: wait in a line (British). | line up: wait in a line (American). | jump the queue: go ahead of others unfairly.
+region: British speakers say "queue up"; American speakers usually say "line up".
+related: line up, wait in line, stand in line, jump the queue
+
+## Take on
+hi: काम या ज़िम्मेदारी स्वीकार करना | किसी को नौकरी पर रखना | किसी से मुकाबला करना
+syn: accept, undertake, shoulder (work) | hire, employ, recruit (hire) | challenge, compete against (fight)
+pairs: take on a project, take on more staff, take on a rival, take on responsibility
+vs: take on: accept work, hire someone, or compete. | take over: take control. | take in: absorb or understand.
+related: undertake, hire, challenge, shoulder
+
+## lash out
+hi: गुस्से में शब्दों या हाथ से हमला करना
+syn: attack, snap, hit out, explode
+pairs: lash out at someone, lash out in anger, lash out verbally, lash out at critics
+vs: lash out: attack suddenly in anger. | hit out: criticise or strike strongly. | lash out on: British, to spend a lot of money.
+related: hit out, snap, explode, strike out
+
+## Hold/Held Up
+hi: देरी में फँस जाना | हथियार दिखाकर लूट लिया जाना
+syn: delayed, stuck (delay) | robbed, mugged (robbery)
+pairs: held up in traffic, held up at gunpoint, get held up, hold-up
+vs: held up: delayed, or robbed with a weapon. | hold up: support or delay. | hold-up (noun): a delay or armed robbery.
+related: delayed, robbed, stuck, mugged
+
+## lay off something
+hi: किसी चीज़ को खाना या इस्तेमाल करना कुछ समय के लिए छोड़ देना
+syn: avoid, give up, cut out, stay away from
+pairs: lay off the sugar, lay off the coffee, lay off alcohol, lay off the snacks
+vs: lay off something: stop using or eating it. | lay off someone: dismiss them from a job, or stop criticising them. | cut out: remove something from your diet.
+related: cut out, give up, steer clear of, avoid
+
+## Pan out
+hi: उम्मीद के मुताबिक अच्छा नतीजा निकलना
+syn: work out, turn out, succeed, develop
+pairs: pan out well, didn't pan out, see how it pans out, if it pans out
+vs: pan out: develop as hoped. | work out: end successfully, or exercise. | turn out: prove to be.
+origin: From gold mining. Miners "panned" river gravel in a pan, so a place that panned out gave gold.
+related: work out, turn out, play out, come off
+
+## Hang Out With
+hi: किसी के साथ खाली समय बिताना
+syn: spend time with, socialise with, chill with
+pairs: hang out with friends, hang out with colleagues, hang out with the team, hang out with the cool kids
+vs: hang out with: spend casual time with someone. | go out with: date someone. | meet up with: arrange to meet.
+related: socialise, spend time, hang around, meet up
+
+## Weed out
+hi: बेकार या अवांछित चीज़ों को छाँटकर निकालना
+syn: remove, eliminate, filter out, cull
+pairs: weed out the weak, weed out errors, weed out candidates, weed out the bad ones
+vs: weed out: remove what is unwanted. | filter out: remove using a rule or tool. | root out: find and remove something hidden.
+origin: From gardening, where you pull weeds out so the useful plants can grow.
+related: filter out, root out, cull, sift
+
+## Stand in
+hi: थोड़े समय के लिए किसी की जगह काम करना
+syn: substitute, cover, fill in, deputise
+pairs: stand in for someone, stand in at the meeting, a stand-in, stand in as host
+vs: stand in: replace someone temporarily. | fill in: cover for someone, or complete a form. | stand up for: defend someone.
+related: fill in, cover, substitute, deputise
+
+## Hop out
+hi: जल्दी से बाहर निकल आना, खासकर गाड़ी से
+syn: jump out, get out, climb out, leap out
+pairs: hop out of the car, hop out of bed, hop out of the pool, hop out and
+vs: hop out: get out quickly. | hop in: get in quickly. | hop on: get on a bus, a train or a call.
+related: jump out, get out, hop in, hop on
+
+## Pull over
+hi: सड़क के किनारे गाड़ी रोकना
+syn: stop, park, draw up, stop at the side
+pairs: pull over to the side, pull over and stop, get pulled over, pull over here
+vs: pull over: stop at the side of the road. | pull up: stop a vehicle somewhere. | pull out: drive out into traffic.
+related: pull up, park, stop, get pulled over
+
+## Abide by
+hi: नियम या फ़ैसले का पालन करना
+syn: obey, follow, comply with, adhere to
+pairs: abide by the rules, abide by the law, abide by the decision, abide by an agreement
+vs: abide by: obey or accept a rule. | abide (alone): tolerate, as in "I can't abide rudeness". | comply with: do what a rule requires.
+related: comply with, adhere to, obey, stick to
+
+## Pick up
+hi: किसी चीज़ को उठाना | किसी को गाड़ी से लेना | बिना सीखे आसानी से सीख लेना | गतिविधि का बढ़ जाना
+syn: lift, grab (lift) | collect, fetch (person) | learn, absorb (learn) | improve, increase (improve)
+pairs: pick up the phone, pick up a friend, pick up a language, business picks up
+vs: pick up: lift, collect, learn or improve. | pick out: choose. | pick on: bully someone.
+related: collect, learn, lift, improve
+
+## Revert back
+hi: पिछली स्थिति में लौट जाना
+syn: go back, return, revert, change back
+pairs: revert back to, revert back to normal, revert back to the old version, revert back to default
+vs: revert back: return to an earlier state. | revert: the same meaning and shorter, since "revert" already means go back. | reverse: change to the opposite.
+related: revert, return, roll back, undo
+
+## Give up
+hi: कोशिश छोड़ देना | आदत छोड़ना | अपनी सीट या समय किसी को दे देना
+syn: quit, stop trying, surrender (stop trying) | quit, stop (habit) | offer, yield (let someone have)
+pairs: give up smoking, give up hope, give up your seat, never give up
+vs: give up: stop trying, stop a habit, or let someone have something. | give in: stop resisting and agree. | give out: stop working, or hand out.
+related: quit, surrender, drop, give in

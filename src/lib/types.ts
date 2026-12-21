@@ -1,4 +1,14 @@
-export type Sense = { label: string; meaning: string; examples: string[] };
+export type Sense = { label: string; meaning: string; examples: string[]; hi?: string };
+
+/** Optional extra sections of a detailed entry. */
+export type Extra = {
+  syn?: { label: string; words: string[] }[]; // similar words, grouped by meaning
+  pairs?: string[]; // common word partners
+  vs?: { word: string; note: string }[]; // look-alikes and how they differ
+  origin?: string;
+  region?: string; // British vs American
+  related?: string[];
+};
 
 export type Word = {
   id: string;
@@ -10,6 +20,7 @@ export type Word = {
   particle: string; // "up", "off"…, phrasal verbs only
   senses: Sense[]; // detailed meanings, for enriched words only
   usage: string; // when and how to say it
+  extra?: Extra; // synonyms, word pairs, origin… for detailed entries only
   deck: string; // e.g. "Vocabulary", "Idioms", "My list"
   createdAt: number; // also decides the order new words are introduced
   // Spaced-repetition state
@@ -32,6 +43,7 @@ export type Settings = {
   voice: string | null; // text-to-speech voice id; null = best available
   slowSpeech: boolean;
   theme: 'system' | 'light' | 'dark';
+  darkStyle: 'violet' | 'midnight' | 'forest' | 'ember' | 'black'; // colour variant used in dark mode
 };
 
 export type Stats = {

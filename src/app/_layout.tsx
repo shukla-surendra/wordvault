@@ -69,7 +69,7 @@ function AppTabs({ fontsReady }: { fontsReady: boolean }) {
 function Themed({ fontsReady }: { fontsReady: boolean }) {
   const { data } = useStore();
   return (
-    <ThemeProvider mode={data.settings.theme}>
+    <ThemeProvider mode={data.settings.theme} darkStyle={data.settings.darkStyle}>
       <AppTabs fontsReady={fontsReady} />
     </ThemeProvider>
   );

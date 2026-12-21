@@ -1,0 +1,451 @@
+## Hangs off
+use: Used for something attached to a thing by one edge, or something that depends on another part of a system. The base verb is "hang off".
+= Be attached to: to hang from the edge of something
+hi: किसी चीज़ के किनारे से लटकना
+- A small key chain hangs off his bag.
+- Ivy hangs off the old wall.
+= Depend on: to be built on or connected to one central part
+hi: किसी एक मुख्य हिस्से पर टिका या जुड़ा होना
+- Everything hangs off that one database.
+- The whole schedule hangs off the launch date.
+syn: dangle from, hang from (attached) | depend on, rely on (depend)
+pairs: hang off the edge, hang off a hook, hang off the wall, hang off a central service
+vs: hang off: be attached to, or depend on. | hang on: wait, or hold tightly. | hang out: spend time somewhere.
+related: dangle, depend on, hinge on, hang from
+
+## Sneaking around
+use: The base verb is "sneak around". It suggests secrecy and often wrongdoing, so it can sound accusing.
+= Move secretly: to go quietly so nobody sees or hears
+hi: चुपके से इधर-उधर घूमना ताकि कोई देख या सुन न ले
+- What are you doing sneaking around in here?
+- He was sneaking around the back of the house.
+= Do things secretly: to hide what you are doing from others
+hi: छिपकर कुछ करना
+- She felt he was sneaking around behind her back.
+- They were sneaking around to avoid being caught.
+syn: creep around, skulk, prowl, tiptoe
+pairs: sneak around the house, sneak around at night, sneak around behind someone's back, stop sneaking around
+vs: sneaking around: moving or acting secretly. | sneak in: enter without being noticed. | sneak up on: approach without being noticed.
+related: skulk, creep, tiptoe, sneak out
+
+## Shimmied out
+use: The base verb is "shimmy out". It describes a wriggling movement, either from tight clothes or a narrow gap. It can also mean slipping away from a duty in an informal way.
+= Wriggle out of something tight: to slip out of clothing or a narrow space
+hi: तंग कपड़े या संकरी जगह से हिलते-डुलते निकल आना
+- She shimmied out of her jeans.
+- He shimmied out through the narrow window.
+= Slip away: to leave a situation quietly
+hi: चुपचाप किसी बैठक या ज़िम्मेदारी से निकल जाना
+- He shimmied out of the meeting before questions started.
+- She shimmied out of the chore.
+syn: wriggle out, squirm out, slip out, wiggle out
+pairs: shimmy out of, shimmy out of a dress, shimmy out of a window, shimmy out of a meeting
+vs: shimmy out: wriggle out. | shimmy up: climb by wriggling. | shimmy: dance with shaking shoulders.
+related: wriggle out, squirm out, slip out, wiggle
+
+## Spread out
+use: Used for people, things or work that are placed over a wider area or time. In technical English it means distributing load.
+= Distribute widely: to place things across a wide area or over time
+hi: किसी चीज़ को बड़े क्षेत्र या समय में फैलाना
+- We spread the batch jobs out across the night to avoid peak-hour cost.
+- Traffic is spread out across three regions for redundancy.
+= Open and lay flat: to unfold or extend something
+hi: किसी चीज़ को खोलकर फैला देना
+- She spread out the map on the table.
+- The group spread out to search the field.
+syn: distribute, scatter, disperse, fan out
+pairs: spread out the work, spread out the cost, spread out a blanket, spread out over time
+vs: spread out: distribute widely. | spread: cover or move over a surface. | space out: put gaps between things.
+related: distribute, disperse, space out, fan out
+
+## Settle in
+use: Used for getting comfortable in a new home, job or place. People can also settle in for something long: "settle in for the night".
+= Become comfortable in a new place: to get used to it
+hi: नई जगह में आराम से रम जाना
+- It took some time to settle in at the new office.
+- He settled in quickly and made new friends on the team.
+= Get ready for a long period: to prepare to stay for a while
+hi: लंबे समय के लिए आराम से बैठ जाना
+- We settled in for a long evening of films.
+- Settle in; this will take a while.
+syn: adjust, get used to, acclimatise, make yourself at home
+pairs: settle in quickly, settle in nicely, settle in for the night, settle into a routine
+vs: settle in: get comfortable in a new place. | settle down: become calm or live a stable life. | settle for: accept something less than hoped.
+related: adjust, acclimatise, get used to, settle down
+
+## Head on
+use: Used as an adverb in "face it head on" and as an adjective in "head-on collision". It means directly, with no avoiding.
+= Confront directly: to deal with a problem boldly
+hi: किसी समस्या का सीधे और हिम्मत से सामना करना
+- We need to face this problem head on.
+- She dealt with criticism head on.
+= Front to front: facing directly toward each other
+hi: आमने-सामने, सीधी टक्कर में
+- The two cars collided head on.
+- A head-on collision is very dangerous.
+syn: directly, boldly, squarely, straight on (confront) | front to front (collision)
+pairs: face it head on, tackle it head on, collide head on, a head-on collision
+vs: head on: directly. | head off: stop a problem early. | head out: leave for a place.
+related: directly, squarely, confront, tackle
+
+## SKIMMED (THROUGH)
+use: The base verb is "skim through". It means reading fast for the main idea, not details. A "skim" of a page gives the gist.
+= Read quickly: to get the main points without studying the text
+hi: मुख्य बातें समझने के लिए जल्दी-जल्दी पढ़ना
+- I only skimmed through the report.
+- She skimmed through the notes before the call.
+syn: glance through, scan, flick through, browse
+pairs: skim through a report, skim through an email, skim through a book, skim the headlines
+vs: skim through: read quickly for the main idea. | scan: look for specific information. | read through: read all the way carefully.
+related: scan, browse, flick through, glance through
+
+## Hook Up
+use: Many meanings. Technical: connect equipment. Social: arrange to meet. In slang it can also mean a casual romantic or physical encounter, so context matters.
+= Connect equipment: to join a device to another
+hi: किसी उपकरण को दूसरे से जोड़ना
+- Can you help me hook up the TV to the sound system?
+- I just hooked up my phone to the car's Bluetooth.
+= Meet up: to arrange to see someone
+hi: किसी से मिलने की योजना बनाना
+- Let's hook up for coffee this weekend.
+- We hooked up after the conference.
+= Arrange for someone: to get something for a friend (informal)
+hi: किसी के लिए कुछ जुगाड़ कर देना
+- Can you hook me up with a discount?
+- She hooked him up with a job.
+syn: connect, plug in, wire up (equipment) | meet up, get together (meet) | arrange, set up (arrange)
+pairs: hook up a printer, hook up the TV, hook up with friends, hook me up
+vs: hook up: connect, meet, or arrange. | hook up with: meet, or become romantically involved with. | hook on: attach to something.
+related: connect, plug in, meet up, set up
+
+## Warm up
+use: Used for exercise, machines, caches and conversations. In sports it is a noun: a "warm-up" before play. Also means get warmer.
+= Prepare the body: to do gentle exercise before activity
+hi: कसरत से पहले शरीर को हल्का गर्म करना
+- Warm up before you run to avoid injury.
+- The players warmed up for ten minutes.
+= Prepare a system: to get a machine or service ready for heavy use
+hi: भारी इस्तेमाल से पहले मशीन या सिस्टम को तैयार करना
+- We warm the cache up before traffic hits the new instance.
+- The model needs a few seconds to warm up before latency stabilises.
+= Become warmer: to rise in temperature
+hi: गर्म होना
+- The room will warm up soon.
+- Warm up the soup for a minute.
+syn: stretch, loosen up (body) | prime, preload (system) | heat up (warmer)
+pairs: warm up the engine, warm up the cache, warm up before exercise, a warm-up
+vs: warm up: prepare, or become warmer. | warm to: start to like someone. | heat up: become hot.
+related: heat up, loosen up, prime, cool down
+
+## Balance out
+use: Used when one thing offsets another so the total stays even. Often about numbers, loads or feelings.
+= Offset: for two things to cancel each other so the result is even
+hi: दो चीज़ों का एक-दूसरे को संतुलित कर देना
+- Extra headcount on support balanced out the backlog.
+- The gains balanced out the losses.
+= Distribute evenly: to share work or load fairly
+hi: भार या काम को बराबर बाँटना
+- The load balancer balances out traffic across all healthy instances.
+- Try to balance out the workload across the team.
+syn: offset, even out, cancel out, compensate (offset) | distribute evenly, spread (share)
+pairs: balance out the books, balance out the load, balance each other out, balance out over time
+vs: balance out: offset or share evenly. | even out: become level. | balance against: compare two things.
+related: even out, offset, cancel out, level out
+
+## Speed up
+use: Common. It works with a thing or process, as in "speed up the process", and also without an object, as in "the car sped up".
+= Go faster: for movement to become quicker
+hi: तेज़ गति से चलना
+- The car sped up on the highway.
+- Can you speed up a bit? We're running late.
+= Make faster: to make work or progress quicker
+hi: किसी काम या प्रक्रिया को तेज़ करना
+- We need to speed up the process.
+- A better index will speed up the query.
+syn: accelerate, hurry up, quicken, hasten
+pairs: speed up the process, speed up delivery, speed up the car, speed things up
+vs: speed up: go or make faster. | slow down: go or make slower. | hurry up: act more quickly.
+related: accelerate, hasten, hurry up, quicken
+
+## Break out
+use: Used for sudden starts of fire, war or disease, for escaping prison, and for separating part of a whole. In tech it can mean splitting a service out.
+= Start suddenly: for something bad to begin
+hi: किसी बुरी चीज़, जैसे आग या बीमारी, का अचानक शुरू हो जाना
+- The disease broke out in the city within weeks.
+- A fire broke out in the building.
+= Escape: to get free from a place
+hi: किसी जगह से भाग निकलना
+- Three prisoners broke out last night.
+- She broke out of her routine.
+= Separate: to split something into its own part
+hi: किसी चीज़ को अलग हिस्से के रूप में निकालना
+- We broke the monolith out into separate services.
+- The report breaks out the costs by region.
+syn: erupt, flare up, start (start) | escape, flee (escape) | split off, separate (separate)
+pairs: war broke out, a fire broke out, break out of prison, break out the data
+vs: break out: start suddenly, escape, or separate. | break in: enter by force. | break out in: suddenly show, as in "break out in a rash".
+related: erupt, escape, flare up, split out
+
+## Stream out
+use: Technical. Data flows continuously to another system, with no waiting for a full batch.
+= Send continuously: to push logs or data to another system as it is produced
+hi: लॉग या डेटा को लगातार दूसरे सिस्टम तक भेजते रहना
+- We stream logs out to the SIEM in near real time.
+- Metrics stream out to the dashboard as soon as they're recorded.
+= Flow out in numbers: for people or things to leave in a steady flow
+hi: लोगों या चीज़ों का लगातार बाहर निकलना
+- Fans streamed out of the stadium.
+- Light streamed out of the open door.
+syn: push out, forward, export, send continuously
+pairs: stream out logs, stream out data, stream out in real time, stream out of the building
+vs: stream out: send or flow out continuously. | stream in: arrive continuously. | export: send data out once.
+related: stream in, push out, export, forward
+
+## Fend off
+use: Used for defending against an attack, a question, a rival or a problem. It often carries the sense of staying safe by effort.
+= Defend against: to keep a threat or attacker away
+hi: किसी हमले या खतरे को दूर रखना
+- He managed to fend off the stray dog with a stick.
+- The company fended off a takeover bid.
+= Avoid a problem: to prevent something unwanted from affecting you
+hi: किसी समस्या से खुद को बचाए रखना
+- We need to fend off these performance issues before the next release.
+- She fended off questions about her plans.
+syn: ward off, repel, parry, hold off
+pairs: fend off an attack, fend off a challenge, fend off questions, fend off competition
+vs: fend off: defend against. | fend for yourself: look after yourself. | ward off: keep away, especially bad luck or illness.
+related: ward off, repel, parry, stave off
+
+## Nudge forward
+use: Gentle push to make progress. Often used for decisions, talks or projects that are stuck.
+= Push gently to progress: to help something move on a little
+hi: किसी रुकी हुई चीज़ को हल्के धक्के से आगे बढ़ाना
+- A quick reminder nudged the approval forward by a day.
+- She nudged the stalled negotiation forward with a smaller ask.
+syn: push on, advance, prod, move along
+pairs: nudge the project forward, nudge a decision forward, nudge the talks forward, a gentle nudge
+vs: nudge forward: gently help progress. | push forward: make strong progress. | nudge: touch or push lightly.
+related: prod, advance, prompt, push along
+
+## Retry on
+use: Technical. It describes the conditions that trigger an automatic second attempt, such as "retry on timeout".
+= Re-run automatically after failure: to try an operation again when it fails
+hi: असफल होने पर किसी क्रिया को अपने आप दोबारा चलाना
+- The client retries on any 5xx response, up to three times.
+- We added a backoff so it doesn't retry on failure too aggressively.
+syn: try again, re-attempt, repeat, rerun
+pairs: retry on failure, retry on timeout, retry on error, retry with backoff
+vs: retry on: try again under a given condition. | retry: try again. | fall back: switch to an alternative.
+related: retry, backoff, rerun, fall back
+
+## Ask around
+use: Informal and useful. It means asking several people the same question, not looking it up in a book.
+= Ask several people: to gather opinions or information from others
+hi: कई लोगों से पूछकर जानकारी या राय जुटाना
+- I asked around before picking a vendor; three teams had already tried them.
+- Ask around the team before assuming nobody's solved this.
+syn: canvass, poll, check with people, sound out
+pairs: ask around the office, ask around for advice, ask around town, I'll ask around
+vs: ask around: ask several people. | ask about: enquire about a subject. | ask after: enquire about someone's health.
+related: canvass, poll, sound out, check around
+
+## Sync up
+use: Common at work. It means to meet or contact someone to share updates, or for data to match across systems. The noun is "sync".
+= Meet to share updates: to talk and get aligned
+hi: एक-दूसरे को अपडेट देने के लिए मिलना या बात करना
+- Let's sync up quickly before the client call so we're aligned on messaging.
+- Can we sync up tomorrow?
+= Make data match: for systems to bring their data into line
+hi: सिस्टमों के डेटा का एक जैसा हो जाना
+- The two regions sync up every few minutes.
+- Your phone will sync up when you connect.
+syn: catch up, touch base, align, regroup (meet) | synchronise, match, update (data)
+pairs: sync up with the team, sync up later, sync up data, sync up calendars
+vs: sync up: meet or match data. | sync with: make something match another. | catch up: talk and share news.
+related: touch base, align, synchronise, regroup
+
+## Open up
+use: Many uses. About places, it means to open. About people, it means to speak honestly. About business, it means to begin offering something.
+= Make accessible: to make something open or available
+hi: किसी चीज़ को खोलकर उपलब्ध कराना
+- We opened up port 443 for the new external integration.
+- The new road opens up the region.
+= Speak honestly: to share your feelings
+hi: खुलकर दिल की बात कहना
+- She finally opened up about why the timeline felt unrealistic.
+- He doesn't open up easily.
+= Begin trading: for a shop or business to open
+hi: दुकान या कारोबार का शुरू होना
+- The new store opens up next month.
+- They opened up a branch downtown.
+syn: unlock, expose, make available (access) | confide, speak freely (honest) | start trading, launch (trade)
+pairs: open up about, open up a market, open up opportunities, open up the door
+vs: open up: make accessible, speak honestly, or begin trading. | open: nearly the same for doors. | open out: widen or unfold.
+related: unlock, confide, expose, open out
+
+## Fire up
+use: Informal. A computer, engine or grill can be "fired up". People can also be fired up with excitement or anger.
+= Start a machine or program: to turn on and run something
+hi: किसी मशीन या प्रोग्राम को चालू करना
+- Let me fire up the server before the demo.
+- He fired up the grill.
+= Excite: to make someone enthusiastic or angry
+hi: किसी को उत्साहित या क्रोधित करना
+- Her speech fired up the whole team.
+- The unfair decision fired up the fans.
+syn: start, launch, switch on, boot up (start) | energise, motivate, rouse (excite)
+pairs: fire up the engine, fire up the laptop, fire up the crowd, feel fired up
+vs: fire up: start, or excite. | fire off: send quickly, as in "fire off an email". | fire away: start asking questions.
+related: start up, boot up, rouse, energise
+
+## Swap out
+use: Common in tech and daily life. You replace one item with another, often a worn or outdated one.
+= Replace: to remove one item and put another in its place
+hi: एक चीज़ हटाकर उसकी जगह दूसरी रखना
+- We swapped out the old model once the new one beat it on every metric.
+- Swap out the mock service for the real one before the integration test.
+syn: replace, exchange, substitute, switch out
+pairs: swap out a part, swap out the battery, swap out a library, swap out for
+vs: swap out: replace one item with another. | swap in: put in as a replacement. | swap with: exchange with another person.
+related: replace, substitute, switch out, swap in
+
+## Traipsing out
+use: The base verb is "traipse". It is a bit old-fashioned and shows tiredness or reluctance. Used mostly in British English.
+= Walk wearily: to walk somewhere in a tired or unwilling way
+hi: थके या अनिच्छुक कदमों से कहीं चलकर जाना
+- We traipsed out into the rain.
+- She traipsed out of the meeting, clearly frustrated.
+syn: trudge, plod, trek, tramp
+pairs: traipse out into the rain, traipse around town, traipse through the mud, traipse up the stairs
+vs: traipse: walk wearily. | trudge: walk with heavy steps. | trek: make a long hard journey.
+region: Mostly British, and also used in American English with a similar feeling.
+related: trudge, plod, trek, tramp
+
+## Push through
+use: Common for effort and willpower. It also means pushing a plan or law through an approval process.
+= Continue despite difficulty: to keep going when it is hard
+hi: कठिनाई, थकान या तनाव के बावजूद आगे बढ़ते रहना
+- I was exhausted, but I pushed through.
+- We need to push through this phase.
+= Force approval: to get a plan or law accepted quickly
+hi: किसी योजना या कानून को जल्दी मंज़ूर करा लेना
+- They pushed the bill through parliament.
+- He pushed the change through before the deadline.
+syn: persevere, soldier on, power through, keep going (continue) | force through, rush through (approve)
+pairs: push through the pain, push through the crowd, push through a reform, push it through
+vs: push through: continue despite difficulty, or force approval. | push on: continue travelling or working. | power through: nearly the same as push through.
+related: power through, persevere, soldier on, press on
+
+## Opt out
+use: Common in privacy, benefits and programmes. The opposite is "opt in". An "opt-out" is the right to leave.
+= Choose not to take part: to decide to leave or avoid something
+hi: किसी चीज़ में भाग न लेने का फ़ैसला करना
+- Users can opt out of the beta programme at any time.
+- He opted out of the on-call rotation this quarter due to travel.
+syn: withdraw, decline, pull out, unsubscribe
+pairs: opt out of a scheme, opt out of emails, opt out of tracking, an opt-out clause
+vs: opt out: choose not to take part. | opt in: choose to take part. | opt for: choose something.
+related: opt in, withdraw, unsubscribe, decline
+
+## get across
+use: Used for making an idea understood. It often shows a gap: "My point didn't get across".
+= Communicate successfully: to make an idea understood
+hi: अपनी बात सफलतापूर्वक समझा देना
+- He got his point across clearly during the meeting.
+- Your meaning didn't really get across in that last message.
+= Cross to the other side: to move over a place
+hi: किसी जगह के पार पहुँचना
+- We got across the river by boat.
+- It's hard to get across town in the rush hour.
+syn: convey, communicate, put across, explain (communicate) | cross, traverse (cross)
+pairs: get your point across, get the message across, get across a message, get across the road
+vs: get across: make an idea understood, or cross. | put across: nearly the same, with more focus on how you explain it. | come across: seem, or find.
+related: convey, put across, communicate, make clear
+
+## Single out
+use: Used for choosing one person or thing from a group, either for praise or for blame. The context shows which.
+= Choose one from many: to pick someone or something for attention
+hi: समूह में से किसी एक को ख़ास तौर पर चुनना
+- The profiler singled out one function as the source of 80% of the latency.
+- She singled him out for praise.
+= Pick out for blame: to treat one person unfairly
+hi: किसी एक को ग़लती या सज़ा के लिए अलग से निशाना बनाना
+- Don't single out one engineer in the postmortem; it was a team failure.
+- He felt singled out by the manager.
+syn: pick out, choose, identify, highlight (choose) | target, blame (blame)
+pairs: single out for praise, single out one person, singled out for criticism, single out a problem
+vs: single out: pick one from many. | pick out: choose, or see in a crowd. | point out: draw attention to a fact.
+related: pick out, isolate, identify, highlight
+
+## Draw out
+use: Used for getting someone to talk, for making something longer, and for taking money out. The context makes the meaning clear.
+= Encourage to speak: to help someone share more
+hi: किसी को खुलकर बोलने या समझाने के लिए प्रेरित करना
+- Good interview questions draw out how someone actually thinks.
+- She drew the quieter engineer out during the workshop.
+= Make longer: to extend something in time
+hi: किसी चीज़ को लंबा खींचना
+- The talks were drawn out for months.
+- Don't draw out the goodbye.
+= Withdraw money: to take cash from an account
+hi: खाते से पैसे निकालना
+- He drew out all his savings.
+- She drew out some cash.
+syn: elicit, coax, prompt (speak) | prolong, extend (longer) | withdraw (money)
+pairs: draw out information, draw out a shy person, a long drawn-out process, draw out money
+vs: draw out: encourage to speak, extend, or withdraw. | drag out: make something last too long. | draw up: prepare a document.
+related: elicit, coax, prolong, withdraw
+
+## Goof around
+use: Informal and mostly American. It is playful and harmless. It can also mean wasting time when you should be working.
+= Behave in a silly way: to joke and play
+hi: मज़ाक और शरारत में मस्ती करना
+- We were just goofing around after work.
+- The kids were goofing around in the pool.
+= Waste time: to do nothing useful
+hi: ज़रूरी काम की जगह समय बर्बाद करना
+- Stop goofing around and finish your homework.
+- He's been goofing around all week.
+syn: mess around, fool around, clown around, play around
+pairs: goof around with friends, stop goofing around, goof around at work, goof off
+vs: goof around: be silly or waste time. | goof off: avoid work. | goof up: make a mistake.
+region: Mostly American English. British speakers say "mess about" or "muck about".
+related: mess around, fool around, horse around, goof off
+
+## Put on
+use: Very common. It means wear, gain weight, switch on, stage a show or pretend. The context tells you which.
+= Wear: to dress yourself in clothing
+hi: कपड़े या सामान पहनना
+- Julie had put on a cotton dress for the interview.
+- Put on your coat; it's cold.
+= Gain weight: to become heavier
+hi: वज़न बढ़ना
+- I've put on a few pounds since I stopped commuting by bike.
+- He put on weight over the winter.
+= Stage or switch on: to present a show or to turn a device on
+hi: कार्यक्रम प्रस्तुत करना | उपकरण चालू करना
+- The school put on a play.
+- Put on the lights.
+= Pretend: to act in a way that is not real
+hi: दिखावा करना
+- She put on a brave face.
+- He put on an accent.
+syn: wear, don (wear) | gain, add (weight) | stage, produce, switch on (stage) | feign, fake (pretend)
+pairs: put on a coat, put on weight, put on a show, put on a brave face
+vs: put on: wear, gain, stage, or pretend. | take off: remove. | put up: build or display.
+related: wear, don, stage, gain
+
+## Weigh In
+use: Used when someone gives an opinion in a discussion, especially late or with authority. In sport it means being weighed before a contest.
+= Give your opinion: to join a discussion with your view
+hi: चर्चा में अपनी राय या सलाह देना
+- We're deciding which framework to use; can you weigh in?
+- I'd like to weigh in on the design before we finalise it.
+= Be weighed before a contest: for an athlete to be checked at a fixed weight
+hi: मुकाबले से पहले खिलाड़ी का वज़न जाँचा जाना
+- The boxers weighed in on Friday.
+- He weighed in at 70 kilos.
+syn: contribute, chip in, offer an opinion, speak up (opinion)
+pairs: weigh in on a debate, weigh in with an opinion, weigh in on the issue, the weigh-in
+vs: weigh in: give an opinion. | weigh up: compare options. | weigh on: worry someone.
+related: chime in, chip in, speak up, contribute

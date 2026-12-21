@@ -1,0 +1,255 @@
+## Upgrade to
+hi: बेहतर संस्करण या स्तर पर जाना
+syn: move up to, switch to, step up to, advance to
+pairs: upgrade to the latest version, upgrade to premium, upgrade to business class, upgrade to Windows 11
+vs: upgrade to: move to a better version. | update: bring something to the latest state of the same version. | upgrade (noun): a better version or seat.
+related: update, move up, switch to, downgrade
+
+## Rake up
+hi: पत्ते या मलबा बटोरना | पुरानी, अप्रिय बातें फिर उखाड़ना
+syn: gather, collect (leaves) | dredge up, bring up again, revive (old matters)
+pairs: rake up leaves, rake up the past, rake up old scandals, rake over the coals
+vs: rake up: bring back old unpleasant matters. | dig up: find hidden information. | rake in: earn a lot of money quickly.
+related: dredge up, dig up, bring up, stir up
+
+## Update on
+hi: ताज़ा जानकारी या प्रगति की रिपोर्ट देना
+syn: brief, inform, keep posted, report on
+pairs: an update on, update someone on, provide an update on, quick update on
+vs: update on: give the latest news. | update with: add new information to something. | fill in: tell someone what they missed.
+related: brief, fill in, keep posted, catch up
+
+## Stream in
+hi: लगातार अंदर आना, बहकर आना
+syn: pour in, flood in, flow in, pile in
+pairs: people stream in, light streams in, data streams in, messages stream in
+vs: stream in: enter continuously. | stream out: leave in a continuous flow. | pour in: arrive in large numbers or quantities.
+related: pour in, flood in, flow in, roll in
+
+## Route through
+hi: किसी बिंदु से होकर भेजना
+syn: send via, pass through, channel through, direct through
+pairs: route traffic through, route the request through, route calls through, route through a proxy
+vs: route through: send by way of a point. | reroute: send by a different path. | route to: send to a final destination.
+related: reroute, pass through, funnel, channel
+
+## Pivot away
+hi: एक योजना छोड़कर दिशा बदल लेना
+syn: change course, switch direction, shift away, move away
+pairs: pivot away from, pivot away from the product, pivot away from the plan
+vs: pivot away: leave one strategy for another. | pivot to: switch to a new direction. | pivot (noun): a major change in strategy.
+related: pivot, change course, shift focus, switch gears
+
+## Read out
+hi: लिखी बात को ज़ोर से पढ़कर सुनाना
+syn: read aloud, recite, announce
+pairs: read out loud, read out the names, read out the results, read out a statement
+vs: read out: read aloud so others can hear. | read through: read the whole thing. | read up on: learn about a subject by reading.
+related: read aloud, recite, announce, read through
+
+## Figure out
+hi: सोच-विचार से हल निकालना या समझना | किसी के व्यवहार का कारण समझना
+syn: work out, solve, crack, determine (solve) | understand, make sense of (person)
+pairs: figure out how, figure out why, figure out a problem, figure someone out
+vs: figure out: solve or understand by thinking. | find out: learn a fact from a source. | work out: nearly the same, and more common in British English.
+related: work out, find out, make sense of, crack
+
+## Aim for
+hi: किसी चीज़ को लक्ष्य बनाना
+syn: target, strive for, go for, aspire to
+pairs: aim for perfection, aim for the top, aim for 90%, aim for a promotion
+vs: aim for: set something as your goal. | aim at: point a weapon, or direct an effort at someone. | aim to: intend to do something.
+related: strive for, target, go for, shoot for
+
+## Fill in
+hi: फ़ॉर्म भरना | किसी को छूटी हुई बात बताना | किसी की जगह थोड़े समय के लिए काम चलाना
+syn: complete, fill out (form) | brief, update (news) | cover, stand in, substitute (replace)
+pairs: fill in a form, fill in the blanks, fill me in, fill in for someone
+vs: fill in: complete a form in British English, give news, or cover for someone. | fill out: complete a form in American English. | fill up: make something full.
+region: British speakers say "fill in a form"; American speakers usually say "fill out a form".
+related: fill out, brief, stand in for, cover
+
+## Throw off
+hi: किसी को उलझाकर ध्यान भटकाना | कपड़े या बोझ जल्दी से उतार फेंकना
+syn: confuse, distract, unsettle (confuse) | shed, cast off, remove (quickly)
+pairs: throw someone off, throw off balance, throw off the scent, throw off a cold
+vs: throw off: confuse, or remove quickly. | throw away: put something in the rubbish. | throw up: vomit, or produce.
+related: distract, confuse, unsettle, shake off
+
+## Scale back
+hi: आकार या महत्वाकांक्षा घटाना
+syn: reduce, cut back, scale down, downsize
+pairs: scale back plans, scale back production, scale back spending, scale back operations
+vs: scale back: make smaller or less ambitious. | scale down: nearly the same, and often used for systems. | scale up: make bigger.
+related: scale down, cut back, wind down, rein in
+
+## Trailed off
+hi: आवाज़ का धीमा होते-होते रुक जाना, वाक्य अधूरा छूट जाना
+syn: faded, petered out, died away, tailed off
+pairs: her voice trailed off, the sentence trailed off, he trailed off into silence, trail off mid-sentence
+vs: trail off: fade away gradually. | tail off: nearly the same, often about amounts or numbers. | trail behind: follow slowly behind.
+related: fade, peter out, die away, tail off
+
+## Put forward
+hi: विचार के लिए कोई प्रस्ताव या नाम रखना
+syn: propose, suggest, nominate, submit
+pairs: put forward a proposal, put forward a candidate, put forward an idea, put forward a case
+vs: put forward: propose for consideration. | bring forward: move to an earlier time. | put off: delay.
+related: propose, nominate, advance, bring up
+
+## Map out
+hi: विस्तार से योजना बनाना और कदम दिखाना
+syn: plan, outline, chart, lay out
+pairs: map out a plan, map out a strategy, map out the route, map out your career
+vs: map out: plan in detail. | draw up: write a document or plan. | lay out: arrange or explain clearly.
+related: lay out, chart, outline, plan out
+
+## Tune out
+hi: ध्यान देना बंद कर देना, अनसुना करना
+syn: ignore, zone out, switch off, disengage
+pairs: tune out the noise, tune out of the meeting, tune out a speaker, tune everything out
+vs: tune out: stop paying attention. | tune in: start paying attention or listen to a broadcast. | zone out: stop paying attention without realising.
+related: zone out, switch off, ignore, tune in
+
+## Look into
+hi: जाँच-पड़ताल करके तथ्य पता करना
+syn: investigate, check, examine, explore
+pairs: look into a problem, look into the matter, look into options, I'll look into it
+vs: look into: investigate. | look at: view or consider. | look for: search for something.
+related: investigate, check, dig into, follow up
+
+## Go Over
+hi: दोबारा जाँचना या पढ़ना | किसी बात का लोगों में प्रतिक्रिया पाना
+syn: review, check, revise, rehearse (review) | be received, land (reaction)
+pairs: go over the details, go over the report, go over again, go over well
+vs: go over: review, or be received. | go through: examine item by item. | go over to: move to another place or side.
+related: review, run through, go through, revisit
+
+## Turn On
+hi: उपकरण चालू करना | किसी पर अचानक हमला कर देना
+syn: switch on, start, power up (device) | attack, round on (suddenly)
+pairs: turn on the light, turn on the computer, turn on notifications, turn on someone
+vs: turn on: start a device, or attack someone. | turn off: stop a device, or put someone off. | turn up: increase, or arrive.
+related: switch on, power up, turn off, round on
+
+## Bring together
+hi: लोगों या चीज़ों को एक साथ जोड़ना
+syn: unite, combine, join, assemble
+pairs: bring people together, bring together a team, bring together ideas, bring the family together
+vs: bring together: cause people or things to join. | pull together: work as a team. | put together: assemble or create something.
+related: unite, combine, assemble, gather
+
+## Hold up
+hi: देरी कराना | गिरने से रोकना, सहारा देना | जाँच में भी सही साबित होना
+syn: delay, detain, slow (delay) | support, prop up (support) | stand up, survive (test)
+pairs: hold up traffic, hold up a wall, hold up under pressure, the argument holds up
+vs: hold up: delay, support, or stay valid. | hold up (noun): a delay, or an armed robbery. | hold out: last, or offer.
+related: delay, prop up, stand up, hold out
+
+## Serve up
+hi: खाना परोसना | जानकारी या सामग्री पेश करना
+syn: dish up, plate up (food) | provide, present, deliver (content)
+pairs: serve up dinner, serve up a meal, serve up content, serve up a surprise
+vs: serve up: put food on plates, or present something. | serve out: hand out portions. | serve as: have a particular role.
+related: dish up, present, deliver, plate up
+
+## Shut off
+hi: पानी, बिजली या इंजन को बंद करना
+syn: turn off, cut off, switch off, stop
+pairs: shut off the water, shut off the power, shut off the engine, shut off the supply
+vs: shut off: stop a supply or machine. | shut down: close a business or system completely. | shut out: keep someone out.
+related: turn off, cut off, shut down, switch off
+
+## Load up
+hi: सामान या कार्य से भर देना
+syn: fill, pack, stock up, pile on
+pairs: load up the car, load up your plate, load up on snacks, load up the page
+vs: load up: fill with things. | load up on: take a lot of something. | upload: send a file to a server.
+related: fill up, stock up, pack, pile on
+
+## Tie in
+hi: विचारों को जोड़ना, मेल खाना या संबंधित होना
+syn: connect, link, relate, match
+pairs: tie in with, tie in to the theme, ties in nicely, a tie-in
+vs: tie in: connect or relate. | tie up: fasten, or occupy. | tie in (noun): a product linked to a film or brand.
+related: link, connect, relate, line up
+
+## Turn Out
+hi: अंत में कुछ साबित होना, नतीजा निकलना | किसी कार्यक्रम में पहुँचना
+syn: prove, end up, emerge (result) | attend, show up, come (event)
+pairs: it turned out that, turn out well, turn out to be, voters turned out
+vs: turn out: prove to be, or attend. | turn up: arrive, or be found. | work out: end well, or exercise.
+related: end up, prove, show up, pan out
+
+## lay someone off
+hi: खर्च कटौती के कारण किसी को नौकरी से हटाना
+syn: dismiss, let go, make redundant, cut
+pairs: lay someone off, be laid off, lay off thousands, lay workers off
+vs: lay someone off: end a job because of cost cutting. | fire: end a job because of poor work or behaviour. | make redundant: the British term.
+region: British speakers say "make someone redundant"; American speakers say "lay someone off".
+related: let go, make redundant, downsize, furlough
+
+## Chalk out
+hi: मुख्य कदमों की रूपरेखा बनाना
+syn: outline, plan, draw up, sketch out
+pairs: chalk out a plan, chalk out a strategy, chalk out a route
+vs: chalk out: plan in outline, mostly in Indian English. | map out: plan in more detail. | draw up: write a plan or document.
+region: Common in Indian English; in other varieties people say "map out" or "draw up".
+related: map out, outline, draw up, sketch out
+
+## Occur to someone
+hi: अचानक किसी के मन में आना
+syn: strike, cross someone's mind, dawn on
+pairs: it occurred to me, it never occurred to him, an idea occurred to her, occur to someone that
+vs: occur to: come into your mind. | occur (alone): happen. | dawn on: gradually become clear to someone.
+related: cross your mind, dawn on, strike, come to mind
+
+## Hook on
+hi: हुक से टाँगना या जोड़ना | किसी चीज़ का आदी या बहुत शौकीन हो जाना
+syn: attach, fasten, hang (hook) | be addicted, be obsessed, be keen on (addicted)
+pairs: hook on to the wall, hooked on coffee, hooked on a series, get hooked on
+vs: hook on: attach, or get addicted. | hook up: connect devices, or meet someone. | hook in: attract and keep attention.
+related: hooked, hook up, get addicted, be keen on
+
+## Put together
+hi: अलग-अलग हिस्सों से कुछ बनाना या तैयार करना
+syn: assemble, build, create, compile
+pairs: put together a team, put together a plan, put together a report, put together furniture
+vs: put together: assemble or create. | put up: build, or raise. | pull together: unite to work as a team.
+related: assemble, compile, build, bring together
+
+## Fill up
+hi: किसी चीज़ को पूरी तरह भरना या भर जाना
+syn: top up, fill, load
+pairs: fill up the tank, fill up with petrol, fill up a glass, fill up quickly
+vs: fill up: make or become completely full. | fill in: complete a form or replace someone. | top up: add a little to something nearly full.
+related: top up, fill, stock up, load up
+
+## Go ahead
+hi: आगे बढ़ना, अनुमति देना
+syn: proceed, carry on, begin, start
+pairs: go ahead and, go ahead with, the go-ahead, go ahead of someone
+vs: go ahead: proceed or give permission. | go on: continue. | go ahead (noun, "the go-ahead"): official permission.
+related: proceed, carry on, green light, get started
+
+## Hang out
+hi: आराम से समय बिताना, खासकर दोस्तों के साथ
+syn: spend time, chill, relax, socialise
+pairs: hang out with friends, hang out at the mall, hang out together, a hangout
+vs: hang out: spend casual time. | hang around: wait or stay without a clear purpose. | hang up: end a call.
+related: chill, spend time, hang around, catch up
+
+## let out
+hi: कोई आवाज़, भावना या जानवर बाहर छोड़ना | मकान या कमरा किराये पर देना (ब्रिटिश)
+syn: release, emit, give off (release) | rent out, lease (British)
+pairs: let out a sigh, let out a scream, let out the dog, rooms to let out
+vs: let out: release, or rent (British). | let in: allow someone to enter. | let off: not punish.
+region: In British English, "let out" a house also means to rent it. In American English, people say "rent out".
+related: release, rent out, let in, give out
+
+## Pull Up
+hi: गाड़ी रोकना, पहुँचना | स्क्रीन पर कुछ खोलना | आलोचना करके टोकना (ब्रिटिश)
+syn: stop, draw up, arrive (vehicle) | open, call up, bring up (screen) | criticise, tell off (British)
+pairs: pull up outside, pull up a file, pull up a chair, pull someone up on
+vs: pull up: stop a vehicle, open on screen, or criticise. | pull over: drive to the side of the road and stop. | pull out: leave, or take out.
+related: pull over, draw up, call up, tell off

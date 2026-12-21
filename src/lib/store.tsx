@@ -10,7 +10,7 @@ export { normalizeTerm } from './seed';
 const KEY = 'wordvault:v2';
 const OLD_KEY = 'wordvault:v1';
 
-const defaultSettings = (): Settings => ({ newPerDay: 20, meaningFirst: false, decks: null, voice: null, slowSpeech: false, theme: 'system' });
+const defaultSettings = (): Settings => ({ newPerDay: 20, meaningFirst: false, decks: null, voice: null, slowSpeech: false, theme: 'system', darkStyle: 'violet' });
 const defaultStats = (): Stats => ({ day: dayKey(), newSeenToday: 0, reviewedToday: 0, streak: 0, lastReviewDay: null });
 const emptyPersisted = (): Persisted => ({ version: 2, userWords: [], progress: {}, hidden: [], settings: defaultSettings(), stats: defaultStats() });
 
@@ -60,7 +60,7 @@ function hydrate(p: Persisted): AppData {
     if (!s || s.term !== w.term) return { ...w, senses: [], usage: '' };
     // The detailed meanings only apply while the user hasn't rewritten the text.
     const sameText = w.meaning === s.meaning && w.example === s.example;
-    return { ...w, pron: s.pron, category: s.category, particle: s.particle, usage: s.usage, senses: sameText ? s.senses : [] };
+    return { ...w, pron: s.pron, category: s.category, particle: s.particle, usage: s.usage, ...(s.extra ? { extra: s.extra } : {}), senses: sameText ? s.senses : [] };
   });
   SEED.forEach((e, i) => {
     const id = seedId(e.term);

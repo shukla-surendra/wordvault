@@ -29,6 +29,9 @@ CATEGORIES = ROOT / 'word-sources/phrasal-categories.txt'
 ENRICHED = ROOT / 'word-sources/enriched'
 MEANINGS = ROOT / 'word-sources/meanings.txt'
 TIPS = ROOT / 'word-sources/tips'
+EXTRAS = ROOT / 'word-sources/extras'
+DECK_MOVES = ROOT / 'word-sources/deck-moves.txt'
+PHRASES_DECK = 'Phrases and expressions'
 OUT = ROOT / 'src/data/words.json'
 
 MAX_MEANING = 600
@@ -397,6 +400,35 @@ def particle_of(term: str) -> str:
     return words[1] if words[1] in PARTICLES else ''
 
 
+EXTRA_KEYS = ('syn:', 'pairs:', 'vs:', 'origin:', 'region:', 'related:')
+
+
+def parse_extra(extra: dict, key: str, value: str) -> None:
+    """Extra sections of a detailed entry:
+
+        syn: scurry, scamper (movement) | wreck, sabotage (plans)
+        pairs: scuttle away, scuttle a deal
+        vs: scurry: how it differs. | scuttlebutt: how it differs.
+        origin: / region: one or two sentences
+        related: sabotage, thwart
+    """
+    if not value:
+        return
+    if key == 'syn':
+        groups = []
+        for part in value.split(' | '):
+            m = re.match(r'^(.*?)\s*\(([^()]+)\)$', part.strip())
+            words, label = (m.group(1), m.group(2)) if m else (part.strip(), '')
+            groups.append({'label': label.strip(), 'words': [x.strip() for x in words.split(',') if x.strip()]})
+        extra['syn'] = groups
+    elif key == 'vs':
+        extra['vs'] = [{'word': w.strip(), 'note': n.strip()} for w, _, n in (p.partition(': ') for p in value.split(' | ')) if n.strip()]
+    elif key in ('pairs', 'related'):
+        extra[key] = [x.strip() for x in value.split(',') if x.strip()]
+    else:
+        extra[key] = value
+
+
 def load_enriched() -> dict[str, dict]:
     """Hand-written rich entries, which replace the notes' meaning and sentences:
 
@@ -414,7 +446,7 @@ def load_enriched() -> dict[str, dict]:
             line = raw.strip()
             if line.startswith('## '):
                 entry = out[norm(line[3:])] = {'term': line[3:].strip(), 'usage': '', 'senses': []}
-            elif line.count(' | ') >= 3 and line[0] not in '-=#' and not line.startswith(('use:', 'pron:')):
+            elif line.count(' | ') >= 3 and line[0] not in '-=#' and not line.startswith(EXTRA_KEYS + ('use:', 'pron:', 'hi:')):
                 # Compact one-line entry: term | meaning | sentence | sentence
                 term, meaning, *examples = [p.strip() for p in line.split(' | ')]
                 usage = ''
@@ -428,6 +460,11 @@ def load_enriched() -> dict[str, dict]:
                 entry['pron'] = line[5:].strip()
             elif line.startswith('use:'):
                 entry['usage'] = line[4:].strip()
+            elif line.startswith('hi:') and entry['senses']:  # Hindi gloss of the meaning above it
+                entry['senses'][-1]['hi'] = line[3:].strip()
+            elif line.startswith(EXTRA_KEYS):
+                key, _, value = line.partition(':')
+                parse_extra(entry.setdefault('extra', {}), key, value.strip())
             elif line.startswith('= '):
                 label, sep, meaning = line[2:].partition(': ')
                 if not sep:  # "= just the explanation", no label
@@ -467,6 +504,8 @@ def apply_enriched(words: list[dict]) -> None:
         if e and e['senses']:
             w['pron'] = e.get('pron') or w['pron']
             w['senses'], w['usage'] = e['senses'], e['usage']
+            if e.get('extra'):
+                w['extra'] = e['extra']
             # Plain-text versions for the word list, search and editing.
             hindi = re.search(r'[\u0900-\u097F][\u0900-\u097F\u200c\u200d ]{1,30}', w['meaning'])
             if hindi and norm(w['term']) not in WRONG_HINDI:  # keep the notes' Hindi gloss
@@ -475,6 +514,33 @@ def apply_enriched(words: list[dict]) -> None:
             w['example'] = '\n'.join(x for s in e['senses'] for x in s['examples'])
     if rich:
         print('! enriched entries with no matching word:', ', '.join(e['term'] for e in rich.values()))
+
+
+def apply_extras(words: list[dict]) -> None:
+    """word-sources/extras/*.txt adds Hindi lines and extra sections to words that already have meanings:
+
+        ## Track down
+        hi: Hindi for meaning 1 | Hindi for meaning 2 | - (a dash skips one)
+        syn: / pairs: / vs: / origin: / region: / related:   (same as detailed entries)
+    """
+    by_term = {norm(w['term']): w for w in words}
+    for path in sorted(EXTRAS.glob('*.txt')):
+        w = None
+        for raw in path.read_text(encoding='utf-8').splitlines():
+            line = raw.strip()
+            if line.startswith('## '):
+                w = by_term.get(norm(line[3:]))
+                if w is None:
+                    print('! extras with no matching word:', line[3:].strip())
+            elif w is None or not line:
+                continue
+            elif line.startswith('hi:'):
+                for sense, hi in zip(w['senses'], line[3:].split(' | ')):
+                    if hi.strip() not in ('', '-'):
+                        sense['hi'] = hi.strip()
+            elif line.startswith(EXTRA_KEYS):
+                key, _, value = line.partition(':')
+                parse_extra(w.setdefault('extra', {}), key, value.strip())
 
 
 def apply_tips(words: list[dict]) -> None:
@@ -487,9 +553,10 @@ def apply_tips(words: list[dict]) -> None:
                 tips[norm(term)] = tip.strip()
     for w in words:
         tip = tips.pop(norm(w['term']), None)
-        if tip and not w['senses']:
-            examples = [e for e in w['example'].split('\n') if e]
-            w['senses'] = [{'label': '', 'meaning': w['meaning'], 'examples': examples}]
+        if tip and not w['usage']:
+            if not w['senses']:
+                examples = [e for e in w['example'].split('\n') if e]
+                w['senses'] = [{'label': '', 'meaning': w['meaning'], 'examples': examples}]
             w['usage'] = tip
     if tips:
         print('! tips with no matching word:', ', '.join(list(tips)[:10]))
@@ -508,6 +575,26 @@ def add_categories(words: list[dict]) -> None:
             w['category'] = topics.get(norm(w['term']), 'Uncategorised')
             if w['category'] != 'Idioms & expressions':
                 w['particle'] = particle_of(w['term'])
+
+
+def split_phrasal_deck(words: list[dict]) -> None:
+    """Keeps real phrasal verbs in 'Phrasal verbs'; idioms, sentences and nouns go to their own deck.
+
+    Rule: a verb + particle of at most three words stays. word-sources/deck-moves.txt lists exceptions.
+    """
+    keep, move = set(), set()
+    for line in DECK_MOVES.read_text(encoding='utf-8').splitlines():
+        if line.startswith('keep:'):
+            keep.add(norm(line[5:]))
+        elif line.startswith('move:'):
+            move.add(norm(line[5:]))
+    for w in words:
+        if w['deck'] != 'Phrasal verbs':
+            continue
+        key = norm(w['term'])
+        stays = key in keep or (key not in move and w['category'] != 'Idioms & expressions' and bool(w['particle']) and len(key.split()) <= 3)
+        if not stays:
+            w['deck'], w['category'], w['particle'] = PHRASES_DECK, '', ''
 
 
 def describe_section(meaning: str) -> str:
@@ -594,10 +681,12 @@ def main() -> None:
 
     final = [{k: w[k] for k in ('term', 'meaning', 'example', 'pron', 'category', 'deck')} | {'particle': ''} for w in words.values()]
     add_categories(final)
+    split_phrasal_deck(final)
     final = [w for w in final if norm(w['term']) not in NOT_WORDS]
     apply_meanings(final)
     apply_enriched(final)
     apply_tips(final)
+    apply_extras(final)
     # The app introduces new words in file order: my list, then the enriched entries, then a stable mix.
     mine = [w for w in final if w['deck'] == 'My list']
     rest = [w for w in final if w['deck'] != 'My list']
