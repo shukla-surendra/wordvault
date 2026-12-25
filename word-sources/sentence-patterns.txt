@@ -1,0 +1,353 @@
+# Sentence patterns: the grammar and the ready-made frames that everyday, technical and business English is built from.
+# They get their own deck ("Sentence patterns") and practice card on the Review screen.
+#
+#   == Section
+#   pattern | when to use it | everyday example | technical example | business example | use: tip (optional)
+
+== Tenses: every day
+Present simple: I do / I don't / do you? | Facts, habits and how things work | I wake up at six. | The service doesn't store passwords. | Do you work with the sales team? | use: The most used tense. Use it to explain how any system works. Remember the -s: "it runs", not "it run".
+Present continuous: I'm doing / I'm not doing / are you doing? | Something happening now or around now | I'm cooking, so I'll call you back. | The server isn't responding. | Are you working on the report this week? | use: Used every day. Use it for temporary things. Don't use it with know, want, need or understand: "I know", not "I'm knowing".
+Past simple: I did / I didn't / did you? | A finished action at a finished time | We went to the market yesterday. | The job didn't run last night. | Did you send the invoice on Monday? | use: Used every day. The main tense for stories and incidents. After "did", use the base verb: "did you go", not "did you went".
+Present perfect: I've done / I haven't done / have you done? | A past action that matters now | I've lost my keys. | We haven't fixed the bug yet. | Have you spoken to the client? | use: Used every day, especially for updates. Never add a finished time: "I've sent it", but "I sent it yesterday".
+Future with will: I'll do / I won't do / will you do? | A decision made now, a promise or a prediction | I'll help you with that bag. | The cache won't fix this problem. | Will you join the call tomorrow? | use: Used every day. Best for quick offers and promises. For plans you already have, use "going to".
+Future with going to: I'm going to do | A plan you already have, or something you can see coming | I'm going to visit my parents this weekend. | The disk is going to fill up tonight. | We're not going to change the price this year. | use: Used every day, though it isn't on the classic list of 12 tenses. In fast speech it sounds like "gonna"; don't write that at work.
+
+== Tenses: often
+Past continuous: I was doing | An action in progress when something else happened | I was driving when you called. | The backup was running when the server crashed. | What were you discussing when I joined? | use: Used often in stories. The long action takes "was doing"; the short one takes the past simple.
+Present perfect continuous: I've been doing | An action that started earlier and is still going on, or has just stopped | I've been waiting for an hour. | We've been seeing errors since Monday. | How long have you been working here? | use: Used often. Use "for" with a length of time and "since" with a starting point. Not "I am working here since 2020".
+Past perfect: I had done | The earlier of two past actions | The train had left before I arrived. | Someone had changed the setting before the outage. | We hadn't agreed on the budget when the project started. | use: Used in stories and incident reports. You need it only when the order isn't already clear.
+Future continuous: I'll be doing | An action that will be in progress at a future time | This time tomorrow I'll be flying home. | The system will be running in read-only mode tonight. | Will you be using the meeting room at three? | use: Used fairly often. "Will you be using…?" is a very polite way to ask about plans.
+
+== Tenses: rare but useful
+Future perfect: I'll have done | Something finished before a future time | I'll have eaten by the time you arrive. | By Friday, we'll have moved all the data. | By June, we'll have hired ten people. | use: Not common, but good for deadlines. It nearly always comes with "by".
+Past perfect continuous: I had been doing | A long action that continued up to a past moment | She was tired because she had been working all night. | Memory had been growing for hours before it crashed. | We had been negotiating for months when they pulled out. | use: Rare in conversation. It helps to explain the background of an incident.
+Future perfect continuous: I'll have been doing | How long something will have lasted at a future time | Next month I'll have been living here for ten years. | By midnight, the job will have been running for twelve hours. | In May, she'll have been leading the team for five years. | use: Very rare. Understand it when you hear it, but you almost never need to say it.
+
+== Talking about time without mistakes
+I did it yesterday / I've done it | Choosing between a finished time and a result now | I saw that film last week. I've seen it twice. | We deployed it on Monday. We've deployed it, so you can test it. | I met her in March. I've met her before. | use: If you say when, use the past simple. If the time isn't important, use the present perfect.
+I'm meeting her at five | A fixed arrangement in the future | I'm seeing the dentist tomorrow. | We're releasing version two on Thursday. | We're meeting the client at ten. | use: The most natural form for things already in your calendar.
+It starts at nine | A timetable or fixed schedule | The film starts at eight. | The nightly job runs at two. | The contract ends in March.
+I used to…, but now… | A past habit or situation that has changed | I used to smoke, but now I run. | We used to deploy by hand, but now it's automatic. | They used to be our biggest customer, but now they're the third biggest.
+I'm used to doing… | Something is normal for me now | I'm used to getting up early. | The team is used to working with old code. | I'm used to presenting to large groups. | use: Use -ing after "be used to". Don't confuse it with "I used to work", which means you don't any more.
+I'm getting used to… | Something is slowly becoming normal | I'm getting used to the cold weather. | We're getting used to the new tool. | The customers are getting used to the new process.
+I was going to…, but… | A plan that didn't happen | I was going to call you, but my phone died. | We were going to upgrade it, but the tests failed. | I was going to raise that point, but we ran out of time.
+I'm about to… | Something will happen in the next few moments | I'm about to leave the house. | I'm about to restart the server. | We're about to sign the contract.
+I've just… | Something happened a moment ago | I've just had lunch. | I've just pushed the fix. | I've just spoken to finance.
+I've already… / I haven't… yet | What is done and what is still waiting | I've already eaten, but the kids haven't eaten yet. | We've already tested the login, but we haven't tested payments yet. | They've already signed, but we haven't received the copy yet.
+By the time…, … | One thing is finished before another | By the time I got home, everyone was asleep. | By the time we noticed, the disk was full. | By the time the meeting starts, I'll have the numbers.
+It's been two years since… | How much time has passed | It's been two years since we last met. | It's been six months since the last outage. | It's been a while since we reviewed the prices.
+
+== Conditionals: if this, then that
+If you heat ice, it melts (zero) | Always true: a rule or cause and effect | If I drink coffee at night, I don't sleep. | If the check fails, the system sends an alert. | If a customer pays late, we charge a fee. | use: Both parts use the present. Perfect for explaining how a system behaves.
+If it rains, I'll stay home (first) | A real possibility in the future | If I finish early, I'll call you. | If we add an index, the query will run faster. | If they accept the offer, we'll start in May. | use: Don't put "will" after "if": say "if it rains", not "if it will rain".
+If I had time, I'd learn it (second) | Imaginary or unlikely now | If I had a car, I'd drive you there. | If we had more memory, this wouldn't happen. | If I were the client, I'd ask for a discount. | use: The verb looks past, but the meaning is now. Good for polite ideas and "what if" design talks.
+If I had known, I'd have told you (third) | Imagining a different past | If I had left earlier, I wouldn't have missed the bus. | If we had tested the backup, we wouldn't have lost the data. | If they had told us sooner, we could have helped. | use: Essential for incident reviews. The past can't change, so this is for lessons and regrets.
+If I had studied, I'd have a better job now (mixed) | A different past would change the present | If I had slept well, I wouldn't be so tired now. | If we had planned for growth, we wouldn't be rebuilding this today. | If we had signed that deal, we'd be in a stronger position now. | use: Some people call mixed conditionals the "fourth conditional". Past condition, present result.
+If I were more careful, I wouldn't have lost it (mixed) | A general fact explains a past result | If I weren't so shy, I would have spoken to her. | If the code were simpler, we would have found the bug sooner. | If they were better organised, they would have met the deadline.
+Unless… | If not: the only exception | I'll walk unless it rains. | Don't restart it unless I tell you to. | We'll go ahead unless someone objects. | use: "Unless" already means "if not", so don't add another "not".
+As long as… | Only on this condition | You can borrow it as long as you bring it back. | It's safe as long as nobody shares the key. | We can agree as long as the price stays the same.
+In case… | Preparing for a possible problem | Take an umbrella in case it rains. | We keep a second copy in case the first one fails. | I'll bring printed copies in case the screen doesn't work. | use: "In case" is about preparing before. "If" is about reacting after.
+Otherwise… | What happens if you don't | Leave now, otherwise you'll be late. | Close the connection, otherwise it stays open. | We need approval today, otherwise we'll lose the slot.
+What if…? | Exploring a possibility | What if we go by train? | What if two users click at the same time? | What if they say no?
+Suppose… / Let's say… | Setting up an imaginary case | Suppose you won a lot of money. What would you do? | Let's say the network goes down. Where does the data go? | Suppose the client cancels. Do we still get paid?
+Even if… | The condition makes no difference | I'd go even if it was raining. | The data is safe even if the server dies. | Even if we start today, we won't finish by Friday.
+Whether or not… | True in both cases | I'm going whether or not you come. | It logs the request whether or not it succeeds. | We have to pay whether or not we use it.
+If it weren't for… | Naming the one thing that changes everything | If it weren't for you, I'd be lost. | If it weren't for the cache, the site would be very slow. | If it weren't for that one client, we'd be losing money.
+Should you need… / Had we known… | Formal "if" for emails and documents | Should you need anything, just call me. | Had we known about the limit, we would have chosen another tool. | Should you have any questions, please contact me. | use: Formal and mostly written. In conversation, say "if you need" or "if we had known".
+I wish I had… / I wish I could… | Wanting the present to be different | I wish I had more free time. | I wish we could see the logs. | I wish we had a bigger budget. | use: Use a past form for a present wish: "I wish I knew", not "I wish I know".
+I wish I had done… / If only… | Regret about the past | I wish I had listened to you. | If only we had kept a backup. | I wish we had asked for a longer contract.
+
+== Modals: ability, permission and duty
+I can… / I can't… | Ability or possibility now | I can swim, but I can't dive. | The tool can read files, but it can't edit them. | I can join on Tuesday, but I can't join on Wednesday.
+I could… / I was able to… | Ability in the past | I could run fast when I was young. | We were able to restore the data in an hour. | We were able to close the deal last week. | use: For one successful event, say "was able to" or "managed to", not "could".
+I'll be able to… | Ability in the future | You'll be able to see the sea from here. | After the upgrade, users will be able to pay by phone. | I'll be able to confirm the date tomorrow. | use: Don't say "will can".
+I have to… / I've got to… | Something is necessary because of a rule or situation | I have to pick up the kids at four. | We have to renew the certificate every year. | I've got to finish this slide before lunch. | use: More common than "must" in conversation.
+You must… / You mustn't… | A strong rule, or something forbidden | You must try this cake! | You mustn't store passwords in plain text. | All visitors must sign in. | use: "Must" can sound strong when you say it to a colleague. "Need to" is softer.
+You don't have to… | It isn't necessary, but you can | You don't have to wait for me. | You don't have to restart it after a change. | You don't have to attend; it's optional. | use: Very different from "mustn't", which means it's forbidden.
+We need to… / There's no need to… | Something is or isn't necessary | We need to buy milk. | We need to update the library, but there's no need to change the code. | There's no need to print it. | use: The safest everyday way to talk about duty at work.
+You should… / You shouldn't… | Advice or the right thing to do | You should see a doctor. | We shouldn't deploy on a Friday evening. | You should copy your manager in on that email.
+You'd better… | Strong advice with a warning | You'd better hurry or you'll miss the bus. | We'd better take a backup first. | We'd better tell them before they hear it from someone else. | use: It can sound like a threat, so be careful with senior people.
+I'm supposed to… | What is expected, often when reality is different | I'm supposed to be on a diet. | The job is supposed to run every hour, but it doesn't. | We're supposed to get their answer today.
+You're allowed to… / You're not allowed to… | What the rules permit | You're not allowed to park here. | Only admins are allowed to delete users. | We're not allowed to share salary details.
+Would you rather…? / I'd rather… | Preference between choices | I'd rather stay home tonight. | I'd rather fix it properly than patch it again. | Would you rather meet in person or online?
+
+== Modals: how sure am I?
+It must be… | Almost certain, from the evidence | You must be tired after that trip. | It must be a network problem, because everything else works. | They must be happy with the results.
+It can't be… | Almost certain that it isn't | That can't be right. | It can't be the database; I've just checked it. | It can't be easy to manage two teams. | use: The opposite of "must be" is "can't be", not "mustn't be".
+It might be… / It could be… | Possible, but not certain | It might rain later. | It could be a memory leak. | They might be waiting for our reply.
+It's likely to… / It's unlikely to… | Probable or not probable | It's likely to be busy on Sunday. | This change is unlikely to break anything. | Prices are likely to go up next year.
+It's bound to… | Certain to happen | He's bound to forget. | With no limit, it's bound to run out of space. | There are bound to be questions about the cost.
+It must have… | Almost certain about the past | I must have left my phone at home. | Someone must have changed the password. | They must have missed our email.
+It might have… / It could have… | A possible explanation of the past | She might have taken the earlier train. | The timeout might have caused the failure. | They might have misunderstood the offer.
+It can't have… | Almost certain that it didn't happen | He can't have finished already. | The script can't have run, because there's no log. | They can't have seen the contract yet.
+I should have… / I shouldn't have… | A mistake or regret in the past | I should have brought a coat. | We should have added an alert. | I shouldn't have sent that email so quickly. | use: Say "should have", never "should of".
+I could have… | Possible in the past, but it didn't happen | I could have taken a taxi, but I walked. | We could have used a queue, but we kept it simple. | We could have asked for more money.
+I would have…, but… | What you wanted to do and what stopped you | I would have called, but it was late. | I would have tested it, but the environment was down. | We would have accepted, but the terms changed.
+You needn't have… / You didn't need to… | Something wasn't necessary | You needn't have cooked; we've eaten. | We didn't need to restart it after all. | You didn't need to come in for that.
+
+== Passive: when the action matters more than the person
+It is done | A process or general fact | Rice is grown here. | Each request is checked by the gateway. | Salaries are paid on the last day of the month. | use: Very common in technical English, because who does it is often not important.
+It was done | A finished action when the person isn't important | My bike was stolen. | The bug was introduced last week. | The meeting was cancelled. | use: Useful for talking about mistakes without blaming anyone.
+It is being done | In progress now | My car is being repaired. | The data is being copied right now. | Your application is being reviewed.
+It has been done | Finished, with a result now | The room has been cleaned. | The issue has been fixed. | The invoice has been paid.
+It will be done / It can be done | Future or possible | You'll be told tomorrow. | The setting can be changed at any time. | The results will be announced on Friday.
+It had been done | Finished before another past moment | The food had been eaten before we arrived. | The file had been deleted before we took the backup. | The decision had been made before the meeting.
+It got done | An informal passive, often for something unexpected | My phone got broken. | The process got killed. | Our proposal got rejected. | use: Fine in conversation, but use "was" in reports.
+It needs doing | Something requires action | The car needs washing. | This function needs rewriting. | The contract needs updating. | use: "Needs washing" means the same as "needs to be washed".
+It is said that… / It's believed that… | Reporting a general opinion | It's said that the house is haunted. | It's believed that the fault began in the network. | It's expected that sales will rise.
+
+== Getting other people to do things
+I had it done | You arranged for someone else to do it | I had my hair cut. | We had the system tested by another team. | We had the contract checked by a lawyer.
+I got them to do it | You persuaded or asked someone | I got my son to clean his room. | I got the vendor to fix the driver. | We got them to lower the price. | use: "Get" needs "to": "I got him to help".
+They made me do it | You had no choice | My parents made me study. | The error made us check every server. | The delay made them cancel the order. | use: "Make" has no "to": "made me wait", not "made me to wait".
+They let me do it | You had permission | She let me use her phone. | This setting lets you change the limit. | My manager let me work from home. | use: "Let" has no "to". Very useful for explaining features: "It lets you…".
+It helps us do it | Something makes a task easier | He helped me move house. | The log helps us find the cause. | This report helps us plan the budget.
+It allows us to… / It prevents us from… | What a thing makes possible or impossible | The new road allows us to get there faster. | The lock prevents two users from editing at once. | The contract prevents us from raising the price.
+I want you to… | What you expect from someone | I want you to be happy. | I want the job to stop after an hour. | I'd like you to lead this project. | use: Not "I want that you". "I'd like you to" is more polite.
+
+== Reporting what people said
+She said (that)… | Passing on a statement | She said she was tired. | He said the build had failed. | The client said they needed more time. | use: The verb usually moves one step into the past: "I'm tired" becomes "she said she was tired".
+She told me (that)… | Saying who received the message | He told me he was leaving. | They told us the server was down. | She told the team that the date had changed. | use: "Tell" needs a person. Say "told me", never "said me".
+He asked if… | Reporting a yes/no question | She asked if I was hungry. | He asked if we had tested it. | They asked if we could give a discount.
+She asked what / why / when… | Reporting a question with a question word | He asked where I lived. | She asked why the job was slow. | They asked when we would deliver. | use: Use normal word order: "asked where I lived", not "asked where did I live".
+He asked me to… / He told me not to… | Reporting a request or an order | Mum asked me to buy bread. | She told me not to touch the config. | They asked us to send a new quote.
+She suggested doing… | Reporting an idea | He suggested going by bus. | She suggested adding a cache. | They suggested moving the meeting. | use: Not "suggested me to go". Say "suggested going" or "suggested that I go".
+He promised to… / He refused to… / He agreed to… | Reporting a decision | She promised to call. | The vendor agreed to fix it by Monday. | They refused to sign the document.
+According to… | Giving the source | According to the news, it'll rain. | According to the logs, it stopped at noon. | According to finance, we're under budget. | use: Don't use it for yourself. Say "in my opinion", not "according to me".
+Apparently… | Something you heard but haven't checked | Apparently, they're moving house. | Apparently, someone changed the port. | Apparently, the deal is off.
+
+== Questions of every kind
+Is it…? / Do you…? / Have you…? | A question with a yes or no answer | Is it far? | Does it support large files? | Have you met the new manager?
+What / when / where / why / how…? | A question for information | Where do you live? | Why does it stop after an hour? | When do you need the report?
+Who told you? / What caused it? | Asking who or what did something | Who ate my lunch? | What caused the outage? | Who approved the budget? | use: No "did" here: "What caused it?", not "What did cause it?"
+How long…? / How often…? / How much…? | Asking about quantity, time or frequency | How often do you exercise? | How long does the build take? | How much does it cost per month?
+Could you tell me…? / Do you know…? | A polite, indirect question | Could you tell me where the station is? | Do you know why it was turned off? | Could you tell me when the contract ends? | use: Use normal word order after it: "where the station is", not "where is the station".
+…, isn't it? / …, don't you? | Checking something you believe is true | It's cold, isn't it? | It runs every night, doesn't it? | You've worked with them before, haven't you?
+Which one…, A or B? | Offering a choice | Which one do you want, tea or coffee? | Which one is faster, the old version or the new one? | Do you prefer a call or an email?
+What is it like? | Asking for a description | What's your new flat like? | What's the new framework like to work with? | What's the client like?
+What…for? / How come…? | Asking about purpose or a surprising reason, informally | What's this button for? | How come it works on your machine? | How come we weren't invited? | use: After "how come", use normal word order: "How come you're late?"
+Don't you…? / Isn't there…? | Showing surprise or a gentle suggestion | Don't you like it? | Isn't there a simpler way? | Shouldn't we ask legal first?
+What do you mean by…? | Asking for an explanation of a word or idea | What do you mean by "soon"? | What do you mean by "stateless"? | What do you mean by "flexible pricing"?
+What happens when…? | Asking about behaviour | What happens when you press this? | What happens when the queue is full? | What happens when the trial ends?
+How would you go about…? | Asking for someone's method | How would you go about finding a flat here? | How would you go about testing this? | How would you go about winning them back?
+
+== Joining ideas: reason, result and purpose
+…because… / …since… | Giving a reason | I stayed home because I was ill. | We use a queue because traffic comes in bursts. | Since the budget is fixed, we have to choose.
+Because of… / due to… | A reason that is a noun, not a sentence | We were late because of the traffic. | It failed due to a missing file. | Sales fell because of the holiday. | use: "Because" takes a sentence; "because of" takes a noun.
+…, so… | A result | It was raining, so we stayed in. | The cache was empty, so the first request was slow. | They didn't reply, so I called them.
+As a result, … / That's why… | A stronger, clearer result | I missed the train. That's why I'm late. | The key expired. As a result, all logins failed. | We lost two people. As a result, the date has moved.
+…so that… | Purpose, followed by a sentence | Speak up so that everyone can hear. | We log every step so that we can trace errors. | Send it today so that they can review it before Monday.
+…to… / in order to… | Purpose, followed by a verb | I'm calling to say thanks. | Run this command to see the logs. | We cut costs in order to protect jobs.
+It's so… that… / It's such a… that… | A strong quality with a result | It's so hot that I can't sleep. | The file is so large that it won't open. | It was such a good offer that we signed at once.
+The more…, the more… | Two things change together | The more you practise, the easier it gets. | The more users we have, the slower it becomes. | The sooner we start, the sooner we finish.
+It depends on… | The answer changes with the situation | It depends on the weather. | It depends on how much data you have. | It depends on what the client wants. | use: Say what it depends on straight away, or it sounds as if you're avoiding the question.
+By doing… | Method | You can save money by cooking at home. | We made it faster by removing one step. | We won them back by calling every week.
+
+== Joining ideas: contrast, choice and detail
+Although… / Even though… | A surprising contrast | Although it was late, we kept talking. | Even though the test passed, the bug is still there. | Although they liked it, they didn't buy it. | use: Don't use "although" and "but" in the same sentence.
+Despite… / In spite of… | A surprising contrast with a noun or -ing | Despite the rain, we had fun. | Despite adding memory, we still see errors. | In spite of the delay, the client is happy. | use: Not "despite of".
+However, … / On the other hand, … | A contrast between two sentences | I like the flat. However, it's expensive. | It's fast. On the other hand, it's hard to maintain. | The quality is good. However, the delivery was late.
+…, whereas… / …, while… | Comparing two different things | I like tea, whereas my wife likes coffee. | This one keeps data in memory, whereas that one writes to disk. | Sales grew in May, while costs stayed flat.
+Instead of… / rather than… | Choosing one thing and not another | Let's walk instead of driving. | We retry later instead of failing at once. | We should call them rather than send another email.
+Either…or… / neither…nor… | Two choices, or none | We can either eat here or go out. | Neither the app nor the server shows an error. | Either we raise the price or we cut the cost.
+Not only…, but also… | Adding a stronger second point | He's not only kind but also funny. | It's not only faster but also cheaper. | We not only kept the client but also won a new project.
+Apart from… / except for… | Naming the exception | Everyone came except for Tom. | Apart from one test, everything passes. | Apart from the price, they're happy with it.
+The person who… / the thing that… | Saying exactly which one you mean | The woman who lives next door is a doctor. | The service that sends emails is down. | The person who signs the contract is on leave.
+…, which means… / …, which is why… | Adding a comment about the whole idea | He's away, which means we're free tonight. | The key is cached, which is why the change isn't visible. | They pay late, which means we have to wait. | use: A very natural way to connect cause and effect in one sentence.
+The place where… / the time when… / the reason why… | Details about place, time or reason | This is the place where we met. | That's the point where the data gets lost. | That's the reason why we changed suppliers.
+…, whose… | Showing that something belongs to someone | I have a friend whose brother is a pilot. | We need to find the team whose service is failing. | It's for clients whose contracts end this year.
+As soon as… / once… | Immediately after | Call me as soon as you land. | Once the build finishes, the tests start. | I'll send it as soon as it's approved. | use: Use the present, not "will": "as soon as it's ready".
+Until… / by… | Up to a time, or not later than a time | I'll wait until six. | It retries until it succeeds. | Please reply by Friday. | use: "Until Friday" means all the time up to Friday. "By Friday" is a deadline.
+While… / during… | At the same time | I listen to music while I cook. | Don't close the window while it's saving. | Nobody spoke during the presentation. | use: "While" takes a sentence; "during" takes a noun.
+As far as I know, … | Limiting how sure you are | As far as I know, they're still married. | As far as I know, nobody uses this endpoint. | As far as I know, the offer is still open.
+
+== Emphasis and natural sentence shapes
+What I need is… / What we did was… | Putting the focus on the important part | What I need is a holiday. | What we did was split the job in two. | What the client wants is certainty.
+It was…that… | Correcting or pointing at one thing | It was Anna that called, not Maria. | It was the config that broke it, not the code. | It was the price that worried them.
+The thing is, … | Introducing the real issue, informally | I'd love to come. The thing is, I'm working. | The thing is, we can't test this locally. | The thing is, they've already chosen someone else.
+I do… / It does… | Strong emphasis or gentle contradiction | I do like it, honestly. | It does work, but only on small files. | We did send the invoice; I have the email.
+There is… / There are… | Saying that something exists | There's a shop on the corner. | There are two copies of each file. | There's a problem with the contract. | use: Start with "there is" when you introduce something new. Not "In this system has two parts".
+There's no point in… | Something isn't useful | There's no point in waiting. | There's no point in retrying if the key is wrong. | There's no point in arguing about it now.
+It's hard to… / It's worth… | Giving an opinion about an action | It's hard to park here. | It's worth checking the logs first. | It's important to reply the same day. | use: Use -ing after "worth": "worth checking".
+It takes me an hour to… | Time or effort needed | It takes me an hour to get to work. | It takes ten minutes to rebuild the index. | It took us a year to win that client.
+It's too…to… / It isn't…enough to… | More or less than you need | It's too cold to swim. | The machine isn't big enough to run it. | It's too early to say.
+I find it hard to… | A personal difficulty or feeling | I find it hard to wake up early. | I find it easier to read the code than the document. | I find it difficult to say no to clients.
+I keep…ing | Something repeats, often annoyingly | I keep forgetting his name. | The server keeps restarting. | They keep changing the requirements.
+So do I / Neither do I / Me too | Agreeing briefly | "I love this song." "So do I." | "I don't trust this result." "Neither do I." | "I think it's too expensive." "Me too."
+I think so / I hope not / I doubt it | A short answer without repeating the question | "Is he coming?" "I think so." | "Will it break anything?" "I hope not." | "Will they agree?" "I doubt it."
+Never have I… / Not only did we… | Formal emphasis for speeches | Never have I seen such a sunset. | Not only did it fail, but it also deleted the logs. | Rarely do we get a chance like this. | use: Rare and dramatic. The word order changes like a question.
+Click… / Don't click… / Make sure… | Instructions | Turn left at the bank. | Make sure the service is stopped before you copy the files. | Don't forget to attach the invoice. | use: Direct is fine for steps. For a request to a person, add "please" or "could you".
+
+== Comparing and measuring
+It's bigger than… / It's more useful than… | Comparing two things | My room is bigger than yours. | The new version is more stable than the old one. | This quarter was better than the last one. | use: Not "more better" or "more faster".
+It's as…as… / It isn't as…as… | Equal, or less than | He's as tall as his father. | It isn't as fast as we expected. | Their offer isn't as good as ours.
+It's the most… / It's the best… | First in a group | It's the best cake I've ever had. | This is the slowest part of the system. | She's the most experienced person in the team.
+It's twice as…as… | Comparing with numbers | This bag is twice as heavy as mine. | The new disk is three times as fast as the old one. | It costs twice as much as last year.
+It's far better / It's slightly better | Showing how big the difference is | I feel far better today. | The new query is slightly faster. | It's by far the cheapest option.
+It's the same as… / It's different from… / It's similar to… | Same or not the same | Your phone is the same as mine. | Staging is slightly different from production. | Their process is similar to ours.
+It went up by… / It fell from…to… | Describing change with numbers | My rent went up by ten per cent. | Response time fell from two seconds to one. | Sales have gone up by a fifth. | use: "By" is the size of the change; "to" is the final number.
+Most of… / a few of… / hardly any… | Talking about quantity | Most of my friends live here. | A few of the tests are failing. | Hardly any customers complained. | use: "A few" is positive (some); "few" is negative (not enough).
+Around… / roughly… / at least… / up to… | Approximate numbers and limits | It takes around an hour. | It can handle up to a thousand users. | We need at least three quotes.
+On average, … / It tends to… | General behaviour | On average, I sleep seven hours. | It tends to slow down in the evening. | Customers tend to call on Mondays.
+It looks like… / It seems… | An impression from what you see | It looks like rain. | It seems the connection is timing out. | It looks like we'll need more time.
+It's like… / It's as if… | Explaining with a comparison | It's like riding a bike. | It's as if the server forgets who you are. | It's as if we were starting again. 
+
+== Describing things, parts and systems
+It's a kind of… that… | Defining something simply | It's a kind of soup that you eat cold. | It's a kind of database that keeps everything in memory. | It's a kind of contract that renews every month.
+It's used for… / You use it to… | Purpose of a thing | It's used for opening bottles. | It's used for storing temporary data. | You use it to track your expenses.
+It's made up of… / It consists of… | Parts of a whole | A week is made up of seven days. | The system consists of three services. | The team is made up of five engineers. | use: Not "consists in" or "is consisting of".
+It's connected to… / It sits between…and… | Position and relationships | The kitchen is connected to the garden. | The proxy sits between the user and the server. | My role sits between sales and engineering.
+On the left… / At the top… / In the middle… | Walking through a picture, room or diagram | On the left, you'll see the kitchen. | In the middle, there's the queue. | At the top, you can see the yearly total.
+First…, then…, after that…, finally… | Steps in order | First, boil the water, then add the rice. | First, it checks the token, then it reads the data, and finally it sends the reply. | First we agree on the scope, and after that we talk about price.
+Whenever… / Every time… | Something repeats together with something else | Whenever I see her, she's smiling. | Every time we deploy, the cache is cleared. | Whenever there's a complaint, we call the customer.
+It belongs to… / …is responsible for… | Ownership | This bag belongs to me. | This service is responsible for sending emails. | Who is responsible for the budget?
+It has nothing to do with… | Removing a wrong connection | It has nothing to do with you. | The error has nothing to do with our change. | My decision has nothing to do with money.
+
+== When you get stuck
+I don't know the exact word, but it's… | You forgot or don't know a word | I don't know the exact word, but it's the thing you open bottles with. | I don't know the exact word, but it's the part that decides where traffic goes. | I don't know the exact word, but it's the fee you pay when you cancel early. | use: The most important rescue sentence in this list. Describe it and keep talking; don't stop.
+It's the thing you use to… | Describing an object by its purpose | It's the thing you use to clean windows. | It's the tool you use to watch the logs. | It's the form you use to claim expenses.
+It's the opposite of… | Explaining with the opposite | It's the opposite of shy. | It's the opposite of caching: we fetch it fresh every time. | It's the opposite of a discount.
+It's similar to…, except that… | Explaining something new through something known | It's similar to tennis, except that you play it indoors. | It's similar to a queue, except that everyone gets every message. | It's similar to renting, except that you own it at the end.
+How do you say…? / What do you call…? | Asking for the word | How do you say this in English? | What do you call the part that starts first? | What do you call the money you pay in advance?
+What I'm trying to say is… | Your sentence came out badly | What I'm trying to say is that I miss you. | What I'm trying to say is that the design is fine, but the timing is wrong. | What I'm trying to say is that we need more people.
+Let me start again. | Restarting a confusing explanation | Sorry, let me start again. We met in Delhi, not Mumbai. | Let me start again from the user's side. | That was confusing. Let me start again.
+It's hard to explain, but basically… | Giving a rough idea first | It's hard to explain, but basically we fell out. | It's hard to explain, but basically two jobs are fighting for one file. | It's hard to explain, but basically they pay us only if it works.
+Let me show you instead. | Words aren't enough | It's easier to see. Let me show you instead. | I could describe the screen, but let me show you instead. | The table is clearer. Let me show you instead.
+Not exactly, but close. | Correcting someone's guess | "Is it like a cake?" "Not exactly, but close." | "So it's a backup?" "Not exactly, but close. It's a live copy." | "So you're the manager?" "Not exactly, but close."
+I've lost my train of thought. | You forgot what you were saying | Sorry, I've lost my train of thought. | I've lost my train of thought. We were talking about the second server, right? | Give me a second. I've lost my train of thought.
+Bear with me for a second. | Asking people to wait while you think or search | Bear with me for a second. I'm looking for my keys. | Bear with me for a second while the page loads. | Bear with me for a second. I'm finding the right slide.
+I'm not sure how to put this, but… | Saying something difficult or sensitive | I'm not sure how to put this, but you have food on your face. | I'm not sure how to put this, but the design won't scale. | I'm not sure how to put this, but the client isn't happy.
+Did I explain that clearly? | Checking whether your message arrived | Did I explain that clearly, or should I try again? | Did I explain that clearly? I can draw it. | Did I explain that clearly? It's an unusual contract.
+
+== When you didn't understand
+Sorry, could you say that again? | You didn't hear | Sorry, could you say that again? It's noisy here. | Sorry, could you say that again? You broke up for a second. | Sorry, could you say that again? I missed the date.
+Could you speak a bit more slowly? | The speaker is too fast | Could you speak a bit more slowly, please? | Could you speak a bit more slowly? I'm writing down the steps. | Could you speak a bit more slowly? I want to get the numbers right.
+So you're saying that…? | Repeating the idea to check it | So you're saying that the shop is closed? | So you're saying that the data was never saved? | So you're saying that they want a refund? | use: Use a friendly tone, because it can sound like a challenge.
+Sorry, I didn't quite catch… | You missed one part | Sorry, I didn't quite catch your name. | Sorry, I didn't quite catch the last step. | Sorry, I didn't quite catch the amount.
+I follow you up to…, but… | Showing exactly where you got lost | I follow you up to the bridge, but where do I turn? | I follow you up to the login, but what happens next? | I follow you up to the discount, but how did you get the total?
+Could you give me an example? | The idea is too abstract | I'm not sure I understand. Could you give me an example? | Could you give me an example of a bad request? | Could you give me an example of a client like that?
+Just to double-check, … | Confirming a detail | Just to double-check, we're meeting at six? | Just to double-check, this won't delete anything? | Just to double-check, the price includes tax?
+
+== Everyday: asking, offering and inviting
+Can you…? / Could you…, please? | A normal request | Can you pass the salt? | Could you restart it, please? | Could you send me the file, please? | use: "Could" is a little more polite than "can".
+Would you mind…ing? | A careful, polite request | Would you mind opening the window? | Would you mind reviewing my change? | Would you mind moving the call to four? | use: The polite answer that means yes is "Not at all".
+Is it OK if I…? / Do you mind if I…? | Asking for permission | Is it OK if I sit here? | Do you mind if I share my screen? | Is it OK if I leave ten minutes early?
+Would you like…? / Shall I…? | Offering something or offering help | Would you like some tea? | Shall I restart it? | Shall I send you a summary?
+I was wondering if… | A very polite request | I was wondering if you could help me move. | I was wondering if you had time to look at this error. | I was wondering if we could discuss my role.
+Do you want to…? / How about…? | Inviting and suggesting | Do you want to grab a coffee? | How about pairing on this after lunch? | How about meeting on Thursday?
+Let me… | Offering to act now | Let me carry that for you. | Let me check the logs. | Let me ask my manager and get back to you.
+I'd love to, but… | Refusing an invitation kindly | I'd love to, but I'm busy tonight. | I'd love to, but I'm on call this weekend. | I'd love to, but I already have a meeting then.
+That works for me. / That doesn't work for me. | Answering about a plan or a time | Seven o'clock? That works for me. | Deploying at noon? That works for me. | Sorry, Monday doesn't work for me. Could we try Tuesday?
+
+== Everyday: feelings and reactions
+I'm sorry about… / I'm sorry for…ing | Apologising | I'm sorry for being late. | I'm sorry about the noise in the alerts. | I'm sorry for the confusion in my last email.
+It was my fault. I'll… | Taking responsibility and fixing it | It was my fault. I'll buy you a new one. | It was my fault. I'll roll it back now. | It was my mistake. I'll call the client today.
+Thanks for…ing | Thanking someone for an action | Thanks for coming. | Thanks for reviewing it so quickly. | Thanks for letting me know.
+No worries. / Don't worry about it. | Answering an apology | No worries. It happens to everyone. | Don't worry about it. We caught it in time. | No worries, we can do it tomorrow.
+I'm sorry to hear that. | Reacting to bad news | I'm sorry to hear that. Is she all right? | I'm sorry to hear that. Did you lose any work? | I'm sorry to hear that. Take the time you need.
+That's great news! / Well done! | Reacting to good news | You passed? That's great news! | Zero errors? Well done! | You won the deal? That's great news!
+I'm looking forward to… | Positive feelings about the future | I'm looking forward to seeing you. | I'm looking forward to trying the new version. | I'm looking forward to working with you. | use: Use -ing after "to" here: "looking forward to seeing", not "to see".
+I'm worried that… / I'm worried about… | Sharing a fear | I'm worried about my exam. | I'm worried that the disk will fill up. | I'm worried that we'll lose the client.
+I'm fed up with… / It's frustrating that… | Complaining | I'm fed up with this weather. | It's frustrating that the test fails at random. | It's frustrating that nobody replies. | use: "Fed up" is informal. "Frustrating" is safe at work.
+It turned out better than I expected. | Comparing the result with your expectation | I was nervous, but it turned out better than I expected. | The migration turned out better than I expected. | The meeting turned out better than I expected.
+I'm in two minds about… | You can't decide | I'm in two minds about moving house. | I'm in two minds about this library. | I'm in two minds about the offer.
+I don't feel like…ing | You don't want to do it now | I don't feel like cooking tonight. | I don't feel like debugging this at midnight. | I don't feel like arguing about it.
+
+== Everyday: small talk
+How's it going? / How have you been? | Starting a friendly conversation | Hi! How have you been? | How's it going with the new laptop? | How's it going? Busy week? | use: The usual answer is short: "Good, thanks. You?"
+What have you been up to? | Asking about recent life | I haven't seen you for ages. What have you been up to? | What have you been up to since you changed teams? | What have you been up to since the last conference?
+How was your…? | Asking about a past event | How was your weekend? | How was your first week on call? | How was your trip to the client?
+Do you have any plans for…? | Asking about the future | Do you have any plans for the weekend? | Do you have any plans for the hack day? | Do you have any plans for the holidays?
+Speaking of…, … | Changing the topic naturally | Speaking of food, are you hungry? | Speaking of tests, did yours pass? | Speaking of clients, I met one yesterday.
+By the way, … | Adding something not connected | By the way, your sister called. | By the way, I fixed that small bug too. | By the way, Friday is a holiday.
+Anyway, I should get going. | Ending a conversation politely | Anyway, I should get going. It's late. | Anyway, I should get going. My build has finished. | Anyway, I should get going. I have a call in five minutes.
+It was nice talking to you. | Saying goodbye | It was nice talking to you. See you soon. | It was nice talking to you. Send me that link! | It was nice talking to you. Let's stay in touch.
+
+== Opinions, advice and disagreement
+I think… / I feel that… / In my opinion, … | Giving an opinion | I think it's too expensive. | In my opinion, the simple design is safer. | I feel that we're moving too fast.
+I'm not sure that… / I don't think… | A soft negative opinion | I don't think it's a good idea. | I'm not sure that this will scale. | I don't think they'll accept it. | use: Say "I don't think it is", not "I think it isn't". It sounds more natural.
+I agree with…, but… | Partly agreeing | I agree with you, but it's too late now. | I agree with the plan, but not with the date. | I agree with most of it, but the cost worries me. | use: Say "I agree", never "I am agree".
+I see it differently. | Disagreeing calmly | I see it differently. I think he was trying to help. | I see it differently. The tool isn't the problem. | I see it differently. This is a chance, not a risk.
+If I were you, I'd… | Friendly advice | If I were you, I'd say sorry. | If I were you, I'd start with the logs. | If I were you, I'd ask for it in writing.
+Have you tried…ing? / Why don't you…? | Suggesting a solution | Why don't you take a day off? | Have you tried restarting it? | Why don't you ask for more time?
+It might be better to… | A gentle suggestion | It might be better to wait. | It might be better to split this into two changes. | It might be better to call them.
+I'm fine with either. | You have no preference | Pizza or pasta? I'm fine with either. | Tabs or spaces? I'm fine with either. | Morning or afternoon? I'm fine with either.
+It's a matter of… | Naming what really decides it | It's a matter of taste. | It's a matter of time before it fails. | It's a matter of trust.
+On the one hand…, on the other hand… | Showing both sides | On the one hand I want to go, on the other hand I'm tired. | On the one hand it's fast, on the other hand it's hard to test. | On the one hand it's risky, on the other hand the market is growing.
+
+== Telling a story or an incident
+It all started when… | Opening a story | It all started when I missed my flight. | It all started when someone changed one setting. | It all started when the client asked for one small change.
+At first…, but then… | A change in the story | At first I hated it, but then I got used to it. | At first it looked like the network, but then we saw the disk. | At first they said no, but then they called back.
+Just as I was…, … | Two things meet at one moment | Just as I was leaving, the phone rang. | Just as we were finishing the deploy, the alerts started. | Just as we were signing, they changed the price.
+All of a sudden, … | A surprise | All of a sudden, the lights went out. | All of a sudden, every request started to fail. | All of a sudden, they stopped replying.
+It turned out that… | The surprising truth | It turned out that we had met before. | It turned out that the clock was wrong. | It turned out that they had no budget.
+I ended up…ing | The final result, often not planned | We ended up staying until midnight. | I ended up rewriting the whole script. | We ended up giving them a discount.
+I managed to… | Success after difficulty | I managed to find a ticket. | We managed to recover all the files. | I managed to change their mind.
+Luckily, … / Unfortunately, … | Showing if it was good or bad | Luckily, nobody was hurt. | Unfortunately, the backup was a week old. | Luckily, the client understood.
+In the end, … | The conclusion of a story | In the end, we took a taxi. | In the end, it was a one-line fix. | In the end, they renewed the contract. | use: "In the end" means finally, after everything. "At the end" is the last part of something.
+Looking back, … | What you learned | Looking back, I was too young. | Looking back, we should have added a test. | Looking back, it was the right decision.
+
+== Technical: explaining a problem
+It's supposed to…, but instead it… | Expected and actual behaviour | The heater is supposed to turn off, but instead it gets hotter. | It's supposed to retry, but instead it stops. | The form is supposed to go to finance, but instead it goes to sales. | use: The clearest one-sentence bug report there is.
+It works when…, but it fails when… | Showing exactly where the problem is | The remote works when I'm close, but it fails when I sit down. | It works when one user logs in, but it fails when two do. | The process works when orders are small, but it fails when they're urgent.
+It only happens when… | Naming the condition | My knee hurts, but it only happens when I run. | It only happens when the file is empty. | The delay only happens when the manager is away.
+It started after… | Linking a problem with a moment | The noise started after the repair. | The errors started after the last release. | The complaints started after the price change.
+I've narrowed it down to… | Reporting progress in an investigation | I've narrowed it down to two flats. | I've narrowed it down to the login service. | We've narrowed it down to three suppliers.
+I've ruled out… | Saying what isn't the cause | The doctor has ruled out anything serious. | I've ruled out the network, because other services are fine. | We've ruled out price as the reason.
+The reason it…is that… | Giving the cause | The reason I'm late is that the train stopped. | The reason it fails is that the key has expired. | The reason they left is that nobody called them. | use: "The reason is that…" is better than "the reason is because…".
+My guess is that… / I suspect… | Sharing a theory that isn't proven | My guess is that she forgot. | I suspect the cache is out of date. | My guess is that they're comparing prices.
+To reproduce it, … | Giving steps to see a problem | To reproduce it, open the door and wait. | To reproduce it, log in twice from the same account. | To reproduce it, enter an order with no address.
+As a workaround, … | A temporary solution | As a workaround, we use the back door. | As a workaround, you can clear the cache by hand. | As a workaround, we send the invoices by email.
+We fixed it by… | Explaining the solution | We fixed it by changing the battery. | We fixed it by adding a time limit. | We fixed it by giving one person the final decision.
+To stop this happening again, … | Prevention | To stop this happening again, I've made a spare key. | To stop this happening again, we've added an alert. | To stop this happening again, two people will check each quote.
+
+== Technical: explaining a design or a process
+When…happens, it triggers… | An event and its effect | When smoke is detected, it triggers the alarm. | When a file arrives, it triggers the import job. | When a deal closes, it triggers a welcome email.
+It takes…and turns it into… | Input and output | The machine takes fruit and turns it into juice. | The service takes raw logs and turns them into charts. | The team takes customer feedback and turns it into a plan.
+It checks whether…, and if so, … | A decision inside a process | He checks whether the door is locked, and if so, he goes to bed. | It checks whether the user is an admin, and if so, it shows the menu. | Finance checks whether it's under the limit, and if so, they approve it.
+It gets…from…and sends it to… | Movement of data or things | The shop gets bread from a bakery and sends it to cafes. | The gateway gets the request from the browser and sends it to the server. | My team gets orders from sales and sends them to the warehouse.
+In parallel… / one after another | Order of work | We cooked and cleaned in parallel. | The tests run in parallel, but the deploys run one after another. | We interviewed the candidates one after another.
+By default, … | What happens if you change nothing | By default, the phone rings twice. | By default, the logs are kept for thirty days. | By default, the contract renews every year.
+The maximum is… / It's limited to… | Limits | Each guest is limited to two bags. | Uploads are limited to ten megabytes. | The discount is limited to new customers.
+It scales… / It copes with… | Behaviour under growth | The kitchen copes well with big groups. | It scales by adding more servers. | Our support team can't cope with more than fifty calls a day.
+If we compare…with… | Comparing two designs | If we compare the bus with the train, the train is faster. | If we compare the first design with the second, the second is easier to test. | If we compare this offer with the last one, it's much better.
+The downside is… / The upside is… | One bad or good side | The upside is the view; the downside is the noise. | The downside is that we have to run it ourselves. | The upside is a lower price.
+We need X before we can Y. | A dependency | We need flour before we can bake. | We need the schema before we can write the code. | We need a signed contract before we can start.
+Once it's done, you'll see… | The visible result | Once it's done, you'll see a green light. | Once it's done, you'll see the new version number. | Once it's done, you'll see the payment in your account.
+
+== Business: meetings and planning
+The purpose of this meeting is to… | Opening a meeting | The purpose of this family meeting is to plan the holiday. | The purpose of this meeting is to choose a database. | The purpose of this meeting is to agree on next year's budget.
+Can we move on to…? | Going to the next topic | Can we move on to the food? | Can we move on to the open bugs? | Can we move on to the next item? We have ten minutes left.
+Sorry to interrupt, but… | Interrupting politely | Sorry to interrupt, but your taxi is here. | Sorry to interrupt, but we have an outage. | Sorry to interrupt, but could I add one thing?
+What do you think, …? | Bringing someone into the discussion | What do you think, Mum? | What do you think, Sam? You know this code best. | What do you think, Priya? You haven't had a chance to speak.
+Who's going to…? / Who owns…? | Making responsibility clear | Who's going to bring the drinks? | Who owns this service? | Who's going to tell the client?
+Can you get it done by…? | Asking for a deadline | Can you get the car fixed by Friday? | Can you get the review done by noon? | Can you get the draft done by the end of the week?
+It'll take about…, assuming… | Giving an estimate with a condition | It'll take about an hour, assuming there's no traffic. | It'll take about three days, assuming the access works. | It'll take about a month, assuming legal agrees. | use: Always say the condition. It protects you if things change.
+We're on track to… / We're behind schedule | Reporting against the plan | We're on track to arrive at six. | We're on track to release on Thursday. | We're behind schedule by about a week.
+Could you keep me posted on…? | Asking for updates | Could you keep me posted on how she is? | Could you keep me posted on the migration? | Could you keep me posted on the negotiation?
+I'll get back to you by… | Promising an answer later | I'll get back to you by tonight about dinner. | I'll get back to you by noon with the test results. | I'll get back to you by Thursday with a price.
+So we've agreed that… | Confirming a decision | So we've agreed that I cook and you clean. | So we've agreed that we stop all changes on Friday. | So we've agreed that marketing pays half.
+Let's put that on hold until… | Delaying something | Let's put the trip on hold until summer. | Let's put that on hold until the release is out. | Let's put that on hold until we know the budget.
+
+== Business: persuading, negotiating and saying no
+I'd suggest that we… | Making a proposal | I'd suggest that we leave early. | I'd suggest that we start with a small test. | I'd suggest that we split the project into two phases.
+The main benefit is that… | Selling an idea | The main benefit is that you sleep better. | The main benefit is that we can release every day. | The main benefit is that clients get an answer in an hour.
+Would you be willing to…? | Asking for a concession | Would you be willing to swap seats? | Would you be willing to accept a slower first version? | Would you be willing to pay in advance?
+We could do that if you… | Offering a trade | I could drive if you pay for petrol. | We could do that if you give us two more weeks. | We could lower the price if you sign for two years.
+Could we meet in the middle? | Looking for a compromise | You want six and I want eight. Could we meet in the middle? | You want full tests and I want speed. Could we meet in the middle? | We're ten per cent apart. Could we meet in the middle?
+I'm afraid I can't…, but I can… | Saying no with an alternative | I'm afraid I can't come, but I can call you. | I'm afraid I can't fix it today, but I can show you a workaround. | I'm afraid we can't lower the price, but we can add training. | use: The most useful way to say no at work: refuse, then offer something.
+I don't have the capacity to… right now | Refusing extra work | I don't have the energy or capacity to host a party right now. | I don't have the capacity to take on another service right now. | My team doesn't have the capacity to start a new project right now.
+If I take this on, what should I drop? | Making your manager choose priorities | If I take this on, what should I drop? I only have two hands. | If I take this bug on, what should I drop from the sprint? | I'm happy to help. If I take this on, what should I drop?
+I need to escalate this because… | Raising a problem to a higher level | I need to escalate this because the airline won't reply. | I need to escalate this because customers can't log in. | I need to escalate this because we've missed two deadlines.
+I appreciate…, but… | Being polite before a difficult message | I appreciate the offer, but I'm fine. | I appreciate the quick fix, but it hides the real problem. | I appreciate your patience, but we need two more days.
+
+== Business: feedback, email and calls
+What you did well was… | Positive feedback | What you did well was staying calm. | What you did well was writing clear tests. | What you did well was listening to the client first.
+Next time, it would help if… | Feedback for improvement | Next time, it would help if you called first. | Next time, it would help if the change was smaller. | Next time, it would help if we saw the slides a day earlier.
+When you…, it… | Describing the effect of behaviour without blame | When you're late, it makes me worry. | When you skip the review, it puts the release at risk. | When you interrupt, it makes it hard for others to speak.
+I'm writing to… / I'm calling about… | Starting an email or a call | I'm calling about the flat you advertised. | I'm writing to report a problem with my account. | I'm writing to confirm our meeting on Monday.
+Please find attached… | Sending a file in a formal email | Please find attached the photos you asked for. | Please find attached the test report. | Please find attached the signed contract. | use: Formal. "I've attached the report" is more natural.
+Just following up on… | A polite reminder | Just following up on my message about Saturday. | Just following up on the pull request I sent on Monday. | Just following up on the quote. Do you have any questions?
+Could you let me know if…? | Asking for a reply | Could you let me know if you're coming? | Could you let me know if the fix works for you? | Could you let me know if the date suits you?
+Can everyone hear me? / You're on mute. | Online calls | Can everyone hear me? Granny, you're on mute. | Can everyone see my screen? | I think you're on mute.
+I have to drop off now. | Leaving a call early | I have to drop off now. My food is here. | I have to drop off now to join another call. | I have to drop off now, but please carry on.

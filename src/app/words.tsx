@@ -48,9 +48,15 @@ export default function Words() {
   const decks = useMemo(() => deckCounts(data.words), [data.words]);
   const [topic, setTopic] = useState<string | null>(null);
   const [particle, setParticle] = useState<string | null>(null);
-  const phrasal = deck === 'Phrasal verbs';
-  const topics = useMemo(() => countBy(data.words, 'category'), [data.words]);
-  const particles = useMemo(() => countBy(data.words, 'particle'), [data.words]);
+  // Topic and particle filters, for the decks that have them.
+  const inDeck = useMemo(() => (deck ? data.words.filter((w) => w.deck === deck) : []), [data.words, deck]);
+  const topics = useMemo(() => countBy(inDeck, 'category'), [inDeck]);
+  const particles = useMemo(() => countBy(inDeck, 'particle'), [inDeck]);
+  const chooseDeck = (d: string | null) => {
+    setDeck(d);
+    setTopic(null);
+    setParticle(null);
+  };
   const [editing, setEditing] = useState<Word | null>(null);
 
   const [now] = useNow();
@@ -59,14 +65,14 @@ export default function Words() {
     return data.words
       .filter((w) => {
         if (deck && w.deck !== deck) return false;
-        if (phrasal && topic && w.category !== topic) return false;
-        if (phrasal && particle && w.particle !== particle) return false;
+        if (topic && w.category !== topic) return false;
+        if (particle && w.particle !== particle) return false;
         if (filter === 'due' && !isDue(w, now)) return false;
         if (filter !== 'all' && filter !== 'due' && statusOf(w) !== filter) return false;
         return !q || w.term.toLowerCase().includes(q) || w.meaning.toLowerCase().includes(q);
       })
       .sort((a, b) => b.createdAt - a.createdAt);
-  }, [data.words, query, filter, deck, phrasal, topic, particle, now]);
+  }, [data.words, query, filter, deck, topic, particle, now]);
 
   return (
     <SafeAreaView style={styles.screen} edges={['top']}>
@@ -96,17 +102,13 @@ export default function Words() {
           ))}
         </ScrollView>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginVertical: 10, flexGrow: 0 }}>
-          <Chip label="All decks" active={!deck} onPress={() => setDeck(null)} />
+          <Chip label="All decks" active={!deck} onPress={() => chooseDeck(null)} />
           {decks.map(([d, n]) => (
-            <Chip key={d} label={`${d} · ${n}`} active={deck === d} onPress={() => setDeck(deck === d ? null : d)} />
+            <Chip key={d} label={`${d} · ${n}`} active={deck === d} onPress={() => chooseDeck(deck === d ? null : d)} />
           ))}
         </ScrollView>
-        {phrasal && (
-          <>
-            <ChipRow label="Topic" items={topics} value={topic} onChange={setTopic} />
-            <ChipRow label="Particle" items={particles} value={particle} onChange={setParticle} />
-          </>
-        )}
+        {topics.length > 0 && <ChipRow label="Topic" items={topics} value={topic} onChange={setTopic} />}
+        {particles.length > 0 && <ChipRow label="Particle" items={particles} value={particle} onChange={setParticle} />}
         <Text style={[styles.sub, { fontSize: 12, marginBottom: 8 }]}>
           {list.length} {list.length === 1 ? 'word' : 'words'}
         </Text>

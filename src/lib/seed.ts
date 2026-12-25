@@ -20,6 +20,11 @@ const db = raw as { version: string; words: SeedEntry[] };
 export const SEED_VERSION = db.version;
 export const SEED: SeedEntry[] = db.words;
 export const MY_DECK = 'My list';
+/** Expressions for explaining and presenting, from word-sources/signature-phrases.txt. */
+export const SIGNATURE_DECK = 'Signature phrases';
+/** Grammar and ready-made sentence frames, from word-sources/sentence-patterns.txt. */
+export const PATTERNS_DECK = 'Sentence patterns';
+export const DEMO_SECTION = 'Full demo';
 
 export const normalizeTerm = (t: string) => t.trim().toLowerCase().replace(/\s+/g, ' ');
 export const seedId = (term: string) => 's:' + normalizeTerm(term);

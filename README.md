@@ -15,6 +15,8 @@ An app for Android and iPhone to revise English words and phrases using spaced r
 - **Review** with flashcards. Tap to see the answer, then rate it: Again / Hard / Good / Easy. Words you forget come back soon. Words you know wait longer each time (1 day, 3 days, 8 days, about 3 weeks, and so on).
 - **New words per day** (5–100) so a big list doesn't swamp you.
 - **Show meaning first** mode: you recall the English word from its meaning.
+- **Signature phrases**: a separate deck of expressions for explaining, presenting and giving updates. On Review, pick a section and go through the list, test yourself (see a situation, say the phrase aloud), or read a script aloud.
+- **Sentence patterns**: a separate deck with every tense, the conditionals, modals, passives, questions, linking and ready-made frames for everyday, technical and business situations, including what to say when you get stuck.
 - **Pronunciation**: tap the speaker icon to hear the word.
 - **Words list** with search, filters (Due / New / Learning / Mastered, and by deck), edit, delete and reset.
 - **Backup / restore**: your progress and own words are stored on the phone. Export shares a backup text you can keep, and Restore loads it back.
@@ -23,11 +25,13 @@ An app for Android and iPhone to revise English words and phrases using spaced r
 
 The app ships with about 6,150 words, phrasal verbs, idioms and phrases taken from your `eng-skills` notes plus `word-sources/my-words.txt`, grouped into decks (My list, Vocabulary, Phrasal verbs, Idioms, Technical English, Business English, Architect lexicon, Communication, Project management, …).
 
-- Words from **My list** and anything you add in the app are introduced first. After that, new words come from a mix of all decks. On Home you can pick which decks new words come from.
+- Words from **My list** and anything you add in the app are introduced first, then the **Signature phrases** and **Sentence patterns**. After that, new words come from a mix of all decks. On Home you can pick which decks new words come from.
 - The phone stores only your progress, the words you add and your edits. The built-in words live inside the app.
 
 Each word shows a pronunciation (`uh-BAN-duhn`; capitals mark the stress) and at least 2 example sentences you can tap to hear. Phrasal verbs can be filtered by topic and by particle (up, out, off…) on the Words screen.
 
+- Signature phrases, by section, and the scripts to read aloud: `word-sources/signature-phrases.txt` (format at the top of the file).
+- Sentence patterns, by section: `word-sources/sentence-patterns.txt`.
 - Detailed entries (several meanings, examples for each, and how to use it): `word-sources/enriched/*.txt`. The format is described in `load_enriched` in `scripts/build_word_db.py`.
 - Pronunciation comes from your notes, otherwise from the CMU Pronouncing Dictionary.
 - Extra sentences: `word-sources/sentences.txt`

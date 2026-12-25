@@ -1,0 +1,232 @@
+# Signature phrases: the expressions I want to make my own when I explain, narrate and give updates.
+# They get their own deck ("Signature phrases") and their own practice card on the Review screen.
+#
+#   == Section
+#   phrase | when to use it | example | example
+#
+#   demo: title | what it is          a full script, shown step by step
+#   = Step | expression used | what to say
+
+== Opening an explanation
+Let's start with the bigger picture. | Introducing a topic | Let's start with the bigger picture. Why do we need this service at all? | Before the numbers, let's start with the bigger picture.
+Let me give you some context first. | Providing background | Let me give you some context first. This system was built for a much smaller team. | It's an odd decision, so let me give you some context first.
+Here's how I would approach this. | Introducing your approach | Here's how I would approach this. First we measure, then we optimise. | It's a big migration. Here's how I would approach this.
+Before we get into the details… | Preparing the listener | Before we get into the details, let me show you the end result. | Before we get into the details, does everyone know what this service does?
+The way I look at this is… | Introducing your perspective | The way I look at this is that we're paying now to save time later. | The way I look at this is simple: reliability comes before new features.
+Let's break this down. | Starting a structured explanation | Let's break this down into three parts. | It sounds complicated, so let's break this down.
+To put things into perspective… | Establishing context | To put things into perspective, last year we handled half this traffic. | To put things into perspective, one hour of downtime affects every customer.
+There are a couple of things worth highlighting. | Introducing important points | There are a couple of things worth highlighting before we vote. | The results look good, but there are a couple of things worth highlighting.
+Let me walk you through this. | Starting a demonstration | Let me walk you through this screen by screen. | The diagram looks busy, so let me walk you through this.
+At a high level… | Giving an overview without details | At a high level, the system has three parts. | At a high level, we collect the data, clean it and then report on it.
+
+== Architecture and technical concepts
+The way this works is… | Explaining functionality | The way this works is that every request goes through a gateway first. | The way this works is simple: you push the code and the pipeline does the rest.
+At the core of this architecture… | Explaining the central component | At the core of this architecture is a message queue. | At the core of this architecture, one service decides where each request goes.
+This is where things get interesting. | Introducing an important detail | The cache is full, and this is where things get interesting. | This is where things get interesting. The system scales down to zero when nobody is using it.
+If you look at the underlying mechanism… | Explaining internals | If you look at the underlying mechanism, it's just a retry with a delay. | If you look at the underlying mechanism, both tools work in the same way.
+What happens behind the scenes is… | Explaining invisible processes | What happens behind the scenes is that a new container starts for each job. | You click save once. What happens behind the scenes is a series of five checks.
+The idea here is to… | Explaining design intention | The idea here is to fail early, before the user notices. | The idea here is to keep the two teams independent.
+This essentially boils down to… | Simplifying a complex concept | This essentially boils down to speed versus cost. | The debate is long, but this essentially boils down to who owns the data.
+To put it simply… | Simplifying technical information | To put it simply, the server ran out of memory. | To put it simply, we store the answer so we don't have to work it out again.
+Let's trace the flow from beginning to end. | Explaining data or request flow | Let's trace the flow from beginning to end, starting with the user's click. | To find the delay, let's trace the flow from beginning to end.
+The important distinction here is… | Differentiating two concepts | The important distinction here is that one is a backup and the other is a copy. | The important distinction here is between training a model and serving it.
+
+== Connecting ideas
+Moving on to the next part… | Changing topics | Moving on to the next part, let's look at security. | Moving on to the next part, how do we test all of this?
+Building on that point… | Extending an earlier explanation | Building on that point, we could automate the second step too. | Building on that point, the same idea works for our other services.
+Having said that… | Introducing a qualification | The new design is faster. Having said that, it needs more memory. | I like the plan. Having said that, the deadline worries me.
+On a related note… | Introducing a connected subject | On a related note, the old dashboard will be switched off on Friday. | On a related note, has anyone reviewed the access rules?
+That brings us to the next question. | Transitioning logically | We know it's slow. That brings us to the next question. Why? | That brings us to the next question: who will maintain it?
+There's another aspect to consider. | Introducing another dimension | The cost is fine, but there's another aspect to consider. | There's another aspect to consider, and that's how the support team will use it.
+More importantly… | Highlighting a priority | The fix is quick. More importantly, it's safe to undo. | We saved money and, more importantly, we saved time.
+Along the same lines… | Introducing a similar idea | Along the same lines, we could reuse the login page. | Along the same lines, the second team wants a shorter daily meeting.
+Let's take that one step further. | Developing an argument | Good idea. Let's take that one step further and remove the manual check. | If one test helps, let's take that one step further and test every change.
+This leads us to… | Connecting cause and consequence | Traffic doubled overnight. This leads us to the main problem, which is capacity. | This leads us to a simple conclusion: we need a second server.
+
+== Problems and limitations
+Here's where the challenge lies. | Introducing a problem | Here's where the challenge lies. Both teams need the same machine. | Building it is easy. Keeping it running? Here's where the challenge lies.
+The catch here is… | Explaining a limitation | The catch here is that the free plan stops at ten users. | It's fast, but the catch here is the price.
+One thing we need to be mindful of is… | Highlighting a risk | One thing we need to be mindful of is the cost of storing all these logs. | One thing we need to be mindful of is that some users have slow connections.
+This becomes a bottleneck when… | Explaining performance limitations | This becomes a bottleneck when hundreds of users log in at once. | One person approves every change. This becomes a bottleneck when that person is away.
+The underlying issue is… | Identifying the root problem | The underlying issue is that nobody owns this service. | We keep restarting it, but the underlying issue is a memory leak.
+Where things can go wrong is… | Explaining failure scenarios | Where things can go wrong is during the handover between teams. | Where things can go wrong is when two jobs write to the same file.
+This introduces an additional layer of complexity. | Explaining complications | We now support two regions, and this introduces an additional layer of complexity. | This introduces an additional layer of complexity, so let's be sure we need it.
+We need to account for… | Identifying a requirement | We need to account for public holidays in the plan. | We need to account for the time it takes to load the model.
+The trade-off we're making here is… | Explaining competing priorities | The trade-off we're making here is higher cost for lower risk. | The trade-off we're making here is between speed and accuracy.
+That works well, provided that… | Explaining a condition | That works well, provided that the network is stable. | That works well, provided that everyone updates the ticket.
+
+== Briefings and status updates
+Here's where we stand. | Giving the current status | Here's where we stand. Testing is done and the release is on Thursday. | Two weeks in, here's where we stand.
+Let me give you a quick update. | Starting a status report | Let me give you a quick update on the migration. | Before we start, let me give you a quick update.
+The main focus today is… | Explaining today's priorities | The main focus today is fixing the login error. | The main focus today is to finish the review and send our comments.
+So far, we've managed to… | Reporting progress | So far, we've managed to move half of the services. | So far, we've managed to cut the build time to six minutes.
+We're currently in the process of… | Explaining ongoing work | We're currently in the process of testing the new version. | We're currently in the process of hiring two more engineers.
+The next step from here is… | Explaining what comes next | The next step from here is to test it with real users. | The next step from here is a short review with the security team.
+We've made good progress on… | Highlighting achievements | We've made good progress on the documentation this week. | We've made good progress on reducing the number of alerts.
+We're still working through… | Reporting unresolved work | We're still working through the list of failed tests. | We're still working through some access problems.
+One thing that's currently holding us back is… | Explaining a blocker | One thing that's currently holding us back is a missing approval. | One thing that's currently holding us back is the slow test environment.
+By the end of the day, I aim to… | Explaining expected outcomes | By the end of the day, I aim to have the fix ready for review. | By the end of the day, I aim to share a first draft.
+
+== Personal speaking style
+My initial assessment is… | Giving an early opinion | My initial assessment is that the problem is in the network, not the code. | My initial assessment is positive, but I need to see more data.
+If you ask me… | Expressing a personal view | If you ask me, we should wait another week. | If you ask me, the simpler design is the better one.
+What stands out to me is… | Highlighting an observation | What stands out to me is how quickly the errors started. | What stands out to me is that most users never open this page.
+There's a subtle difference here. | Explaining nuance | There's a subtle difference here. One is a delay and the other is a failure. | The two words look alike, but there's a subtle difference here.
+Let's not lose sight of the bigger picture. | Returning to the main objective | These details matter, but let's not lose sight of the bigger picture. | Let's not lose sight of the bigger picture. The customer needs this by June.
+The point I'm trying to make is… | Clarifying your argument | The point I'm trying to make is that we can't test this by hand forever. | The point I'm trying to make is simple: we need a clear owner.
+To put that into perspective… | Providing context | We process two million files a day. To put that into perspective, that's over twenty every second. | To put that into perspective, it's more than we spent in the whole of last year.
+I wouldn't necessarily look at it that way. | Respectfully disagreeing | I wouldn't necessarily look at it that way. The delay gave us time to test. | I see why it looks like a failure, but I wouldn't necessarily look at it that way.
+There's more to it than meets the eye. | Introducing hidden complexity | It looks like a small change, but there's more to it than meets the eye. | There's more to it than meets the eye, so let's not rush the estimate.
+Let's look at this from another angle. | Changing perspective | We're stuck, so let's look at this from another angle. | Let's look at this from another angle. What would the user expect?
+What we're essentially trying to achieve is… | Explaining the objective | What we're essentially trying to achieve is a release with no downtime. | What we're essentially trying to achieve is fewer steps for the user.
+The question we need to ask ourselves is… | Encouraging critical thinking | The question we need to ask ourselves is whether we need this feature at all. | The question we need to ask ourselves is what happens if this fails at night.
+I see two sides to this. | Presenting balanced reasoning | I see two sides to this. It saves money, but it adds risk. | On working from home, I see two sides to this.
+That's a fair point, but… | Acknowledging and qualifying | That's a fair point, but we don't have the budget this year. | That's a fair point, but let's check the data first.
+Ultimately, it comes down to… | Arriving at the central issue | Ultimately, it comes down to trust between the teams. | We have three good options. Ultimately, it comes down to cost.
+
+== Signalling the end
+To wrap up… | Telling people you are about to finish | To wrap up, the new process saves us two days a month. | To wrap up, let me repeat the one date that matters: the 15th.
+Let me close with this. | Introducing your very last point | Let me close with this. A simple system is easier to fix at night. | Let me close with this: we don't need more tools, we need fewer steps.
+So, to sum up… | Starting a short summary | So, to sum up, the design is ready and the tests are passing. | So, to sum up, we have two options and one clear favourite.
+If you take away one thing, let it be this. | Giving the single key message | If you take away one thing, let it be this: always test the restore, not just the backup. | If you take away one thing, let it be this. Small releases are safer.
+So the takeaway is… | Stating the conclusion | So the takeaway is that we should fix the data before we change the model. | So the takeaway is simple: start small and measure early.
+One last point before I finish. | Warning that only one point is left | One last point before I finish. The old link stops working on Monday. | One last point before I finish: please don't share the test password.
+Which brings me to my final point. | Moving to the last point | Speed matters, which brings me to my final point. | The team is growing, which brings me to my final point: we need better documentation.
+Let me quickly recap. | Repeating the main points before you stop | Let me quickly recap. We found the cause, fixed it and added an alert. | That was a lot of detail, so let me quickly recap.
+The bottom line is… | Giving the result in one sentence | The bottom line is that we can launch on time. | The bottom line is we need one more week.
+And that brings us back to where we started. | Closing the circle with your opening point | And that brings us back to where we started: why do we need this service? | We asked how to cut the cost, and that brings us back to where we started.
+
+== Finishing and handing over
+That's everything from my side. | Making it clear you have finished | The release is on Thursday. That's everything from my side. | That's everything from my side. Thank you for listening.
+And that's how the whole thing works. | Finishing an explanation of a process | The report lands in your inbox, and that's how the whole thing works. | The gateway sends back the answer. And that's how the whole thing works.
+I'll stop there. | Ending cleanly, even in the middle of a long topic | There's a lot more to say, but I'll stop there. | I'll stop there and let you react.
+I'll pause here for questions. | Stopping and inviting questions | That's the first half. I'll pause here for questions. | I'll pause here for questions before I show the numbers.
+With that, I'll hand it over to… | Passing the turn to the next speaker | With that, I'll hand it over to the testing team. | With that, I'll hand it over to my colleague for the live demo.
+Over to you. | Giving the turn to the listener, friendly and short | That's my update. Over to you. | Those are the two options. Over to you.
+That's all I wanted to cover today. | Closing a presentation or meeting topic | That's all I wanted to cover today. Thanks for your time. | That's all I wanted to cover today, so we can finish early.
+Does that answer your question? | Ending an answer | It restarts by itself after a failure. Does that answer your question? | We chose it because of the cost. Does that answer your question?
+I'd love to hear your thoughts. | Ending with an invitation to respond | That's my proposal. I'd love to hear your thoughts. | I'd love to hear your thoughts, especially on the timeline.
+So what I need from you is… | Ending with a clear request | So what I need from you is a decision by Friday. | So what I need from you is ten minutes to review the document.
+If there are no questions, we can leave it there. | Closing the discussion politely | If there are no questions, we can leave it there. Thank you, everyone. | I think we've covered it all. If there are no questions, we can leave it there.
+I'm happy to go deeper on any of this. | Finishing while offering more detail | That's the short version. I'm happy to go deeper on any of this. | I'm happy to go deeper on any of this after the meeting.
+
+== Keeping listeners with you
+Does that make sense so far? | Checking understanding in the middle | The gateway comes first, then the server. Does that make sense so far? | Does that make sense so far, or should I go back a step?
+Stop me if I'm going too fast. | Giving permission to interrupt | There are a few steps here, so stop me if I'm going too fast. | Stop me if I'm going too fast. I know this part is new.
+Let me give you a concrete example. | Making an abstract idea clear | Let me give you a concrete example. A customer pays twice by mistake. | That sounds abstract, so let me give you a concrete example.
+Think of it like… | Introducing a comparison | Think of it like a queue at a bank. | Think of it like a spare key: you hope you never need it.
+Here's why that matters. | Connecting a fact to its importance | The test takes an hour. Here's why that matters. | Here's why that matters: every delay reaches the customer.
+Let me put it another way. | Explaining again in different words | Let me put it another way. We're paying for something we don't use. | I can see that wasn't clear, so let me put it another way.
+Keep this in mind, because we'll come back to it. | Preparing a later link | The limit is ten users. Keep this in mind, because we'll come back to it. | Keep this in mind, because we'll come back to it when we discuss cost.
+Now, here's the key part. | Making people listen to the main point | Now, here's the key part. Nothing is deleted until you confirm. | We have the data. Now, here's the key part: who is allowed to see it?
+
+== Thinking time and questions
+That's a good question. Let me think for a second. | Getting time before you answer | That's a good question. Let me think for a second. Yes, I believe it would still work. | Why not use both? That's a good question. Let me think for a second.
+Let me make sure I've understood you correctly. | Checking the question before you answer | Let me make sure I've understood you correctly. You want both reports in one place? | Before I answer, let me make sure I've understood you correctly.
+The short answer is… | Answering first and explaining after | The short answer is yes, but it takes some setup. | The short answer is no. Let me explain why.
+I don't have that number to hand, but I'll follow up. | Being honest when you don't know | I don't have that number to hand, but I'll follow up this afternoon. | How much did it cost? I don't have that number to hand, but I'll follow up.
+Off the top of my head… | Giving an answer you haven't checked | Off the top of my head, I'd say about three weeks. | Off the top of my head, there are five services, but let me confirm.
+Let me come back to that in a moment. | Delaying a question without ignoring it | Security is important. Let me come back to that in a moment. | Let me come back to that in a moment, because the next slide covers it.
+Sorry, let me rephrase that. | Correcting yourself calmly | Sorry, let me rephrase that. The data is safe, but the report is late. | It's broken. Sorry, let me rephrase that: one part of it is slow.
+Where was I? Ah yes… | Recovering after an interruption | Where was I? Ah yes, the second step. | Thanks for the question. Where was I? Ah yes, the test results.
+Could we take that offline? | Moving a long side topic out of the meeting | It's a detailed topic. Could we take that offline? | Could we take that offline so that everyone else can carry on?
+Let me finish this thought, and then I'll come to you. | Keeping your turn politely | Let me finish this thought, and then I'll come to you. The cost is only half the story. | I can see your hand. Let me finish this thought, and then I'll come to you.
+
+== Architect: framing the problem
+The problem we're really solving is… | Naming the real problem before any solution | The problem we're really solving is slow checkout, not old servers. | The problem we're really solving is trust: people don't believe the report.
+Let's separate the symptoms from the cause. | Stopping people from fixing the wrong thing | We see errors and slow pages, but let's separate the symptoms from the cause. | Let's separate the symptoms from the cause before we choose a tool.
+There are three forces pulling against each other here. | Showing why a problem is hard | There are three forces pulling against each other here: cost, speed and safety. | It isn't a simple choice. There are three forces pulling against each other here.
+The constraint that shapes everything is… | Naming the limit that drives the design | The constraint that shapes everything is the two-second response time. | The constraint that shapes everything is that we can't stop the old system.
+Let's be clear about what's in scope and what isn't. | Setting boundaries | Let's be clear about what's in scope and what isn't. Payments are in, refunds are not. | Before we estimate, let's be clear about what's in scope and what isn't.
+We're working on the assumption that… | Making a hidden assumption visible | We're working on the assumption that traffic will double in a year. | We're working on the assumption that both teams can release on their own.
+What does good look like here? | Agreeing on success before designing | Before we compare tools, what does good look like here? | What does good look like here? For me, it's a page that loads in one second.
+Today we're here, and we need to get there. | Describing the current and target state | Today we're here, and we need to get there without stopping the business. | Look at the two diagrams. Today we're here, and we need to get there.
+
+== Architect: making complexity simple
+Let’s zoom out for a moment. | Moving from detail back to the whole system | Let's zoom out for a moment. Which users does this affect? | We're deep in the settings, so let's zoom out for a moment.
+Let's zoom in on this one piece. | Moving from the whole system to one part | The rest is standard. Let's zoom in on this one piece. | Let's zoom in on this one piece, because this is where the delay happens.
+Ignore the boxes for a second and follow the request. | Guiding people through a busy diagram | Ignore the boxes for a second and follow the request. It starts with a click. | I know the diagram is crowded. Ignore the boxes for a second and follow the request.
+You can think of it in three layers. | Giving people a structure to remember | You can think of it in three layers: what users see, what decides and what stores. | It looks complicated, but you can think of it in three layers.
+Each part has exactly one job. | Explaining clear responsibilities | Each part has exactly one job. This one checks, that one stores. | The design is easy to change because each part has exactly one job.
+For now, treat this as a black box. | Hiding detail that isn't needed yet | For now, treat this as a black box that says yes or no. | For now, treat this as a black box. I'll open it up in five minutes.
+If you strip away the jargon… | Explaining technical words in plain language | If you strip away the jargon, it's a shared to-do list for servers. | If you strip away the jargon, we're keeping a second copy in another city.
+In business terms, this means… | Translating technology for leaders | In business terms, this means fewer lost orders. | In business terms, this means we can open in a new country in weeks, not months.
+There are only two things you need to remember. | Reducing a big topic to its essentials | There are only two things you need to remember: where it starts and who owns it. | It's a long document, but there are only two things you need to remember.
+The simple version is this, and then I'll add the detail. | Explaining in two passes | The simple version is this, and then I'll add the detail. One system writes and many systems read. | The simple version is this, and then I'll add the detail: we split one big job into small ones.
+
+== Architect: walking through scenarios
+Let's take a real scenario. | Moving from theory to a real case | Let's take a real scenario. A customer pays, and then the network drops. | The rules are clear, so let's take a real scenario.
+Let's start with the happy path. | Explaining the normal case first | Let's start with the happy path, where every service is available. | Let's start with the happy path and leave the errors for later.
+Now, what happens if this part fails? | Introducing a failure case | That's the normal flow. Now, what happens if this part fails? | Now, what happens if this part fails? The queue keeps the orders safe.
+In the worst case… | Describing the biggest possible impact | In the worst case, we lose five minutes of data. | In the worst case, users see an old price for a few seconds.
+The blast radius is limited to… | Explaining how far a failure can spread | The blast radius is limited to one region. | If this service crashes, the blast radius is limited to the search page.
+This is what the user would see. | Connecting internals to user experience | The server restarts, and this is what the user would see: a short delay. | This is what the user would see if we did nothing.
+Let's play this forward six months. | Thinking about future consequences | Let's play this forward six months. Who will maintain the script? | It works today, but let's play this forward six months.
+Multiply that by a thousand users… | Showing the effect of scale | Multiply that by a thousand users and the small delay becomes a real outage. | One extra call is nothing. Multiply that by a thousand users, and it matters.
+The order of events matters here. | Explaining timing problems | The order of events matters here. The payment must come before the email. | The order of events matters here, so let me go through it slowly.
+Here's how we recover. | Finishing a failure story with the solution | Here's how we recover: we replay the messages from the last hour. | The database is gone. Here's how we recover.
+
+== Architect: decisions and trade-offs
+We looked at three options. | Showing that you compared alternatives | We looked at three options: build, buy or wait. | We looked at three options, and two of them were too slow.
+We chose this because… | Giving the reason for a decision | We chose this because the team already knows it. | We chose this because it's the easiest option to undo.
+What we gain is… and what we give up is… | Presenting both sides of a choice | What we gain is speed, and what we give up is some control. | What we gain is a simpler system, and what we give up is instant updates.
+This is a one-way door. | Warning that a decision is hard to reverse | This is a one-way door, so let's take another week to decide. | Changing the database is a one-way door.
+We can easily reverse this later. | Encouraging a quick decision | Let's just try it. We can easily reverse this later. | We can easily reverse this later, so we don't need a long debate.
+It's good enough for now, and here's when we'd revisit it. | Defending a simple design with a clear limit | It's good enough for now, and here's when we'd revisit it: at ten thousand users. | One server is enough. It's good enough for now, and here's when we'd revisit it.
+The cost of doing nothing is… | Explaining the risk of waiting | The cost of doing nothing is two outages a month. | The cost of doing nothing is higher than the cost of the project.
+We're optimising for… | Naming the main priority | We're optimising for reliability, not for the lowest price. | We're optimising for a fast first release.
+I'd rather keep it boring and reliable. | Choosing proven technology over exciting technology | The new tool is impressive, but I'd rather keep it boring and reliable. | It's the payment system, so I'd rather keep it boring and reliable.
+My recommendation is… | Giving clear advice after the comparison | My recommendation is to start with one team and learn from it. | We have two good options. My recommendation is the second one.
+
+== Architect: influence and pushback
+Help me understand the concern. | Responding to disagreement with curiosity | Help me understand the concern. Is it the cost or the timing? | You don't look convinced. Help me understand the concern.
+What would have to be true for this to work? | Turning a "no" into conditions | What would have to be true for this to work by March? | I know it sounds risky. What would have to be true for this to work?
+I think we agree on the goal and differ on the approach. | Lowering the tension in a debate | I think we agree on the goal and differ on the approach. We both want fewer outages. | Let's slow down. I think we agree on the goal and differ on the approach.
+Let's test that assumption. | Challenging an idea without attacking the person | You may be right that users won't notice. Let's test that assumption. | Let's test that assumption with one week of real data.
+What does the data tell us? | Moving from opinions to evidence | We all have opinions about the cause. What does the data tell us? | What does the data tell us about the busiest hour?
+We can do that, and here's what it would cost us. | Saying yes with the consequences | We can do that, and here's what it would cost us: two more weeks. | Add a third region? We can do that, and here's what it would cost us.
+I'd push back on that slightly. | Disagreeing politely but firmly | I'd push back on that slightly. The test was too small to prove it. | I'd push back on that slightly, because the risk isn't only technical.
+You've changed my mind on this. | Showing that you listen to good arguments | You've changed my mind on this. Let's use the simpler version. | That's a strong argument. You've changed my mind on this.
+Let's agree on the principle first, then the details. | Getting alignment step by step | Let's agree on the principle first, then the details. Should each team own its data? | We're arguing about names. Let's agree on the principle first, then the details.
+Who else needs to be in this conversation? | Finding missing stakeholders | This affects billing too. Who else needs to be in this conversation? | Before we decide, who else needs to be in this conversation?
+
+== Full demo
+demo: A technical demo from start to finish | Read each part aloud to practise linking the expressions in one explanation. The topic is a Kubernetes-based ML serving architecture.
+= Opening | Let's start with the bigger picture. | Let's start with the bigger picture. We're building an architecture that allows us to serve machine learning models at scale.
+= Architecture | At a high level… The way this works is… | At a high level, we have three major components. The way this works is that incoming requests are routed through an inference gateway.
+= Technical details | If you look at the underlying mechanism… | If you look at the underlying mechanism, the gateway handles request routing, while the inference servers are responsible for model execution.
+= Challenges | Here's where the challenge lies. | Here's where the challenge lies. As traffic increases, memory consumption can become a bottleneck.
+= Trade-offs | The trade-off we're making here is… | The trade-off we're making here is between resource utilisation and scalability.
+= Conclusion | So the takeaway is… | So the takeaway is that we're separating request management from model execution to make the architecture more scalable.
+
+demo: How to end an explanation | Say it in three steps: signal, message, handover. Let your voice fall on the last word, then stop and stay silent. Don't add "so…" or "yeah…", because it sounds as if more is coming.
+= Signal | To wrap up… | To wrap up, we've looked at the problem, the design and the cost.
+= Message | So the takeaway is… | So the takeaway is that a small change now saves us a lot of work later.
+= Handover | That's everything from my side. | That's everything from my side. I'd love to hear your thoughts.
+
+demo: How to end a status update | Three short sentences are enough. Finish with the handover so the next person knows it's their turn.
+= Signal | Let me quickly recap. | Let me quickly recap. Testing is finished and the release is on Thursday.
+= Request | So what I need from you is… | So what I need from you is approval by Wednesday.
+= Handover | Over to you. | That's my update. Over to you.
+
+demo: Architect script: explain a complex system | Go from big to small and back to big: problem, whole picture, one request, one failure, takeaway. Pause after each step. The example is an online shop.
+= Problem | The problem we're really solving is… | The problem we're really solving is lost orders. When the shop is busy, some payments go through but the order never appears.
+= Whole picture | You can think of it in three layers. | You can think of it in three layers. The website takes the order, a queue keeps it safe, and the order service processes it.
+= One request | Ignore the boxes for a second and follow the request. | Ignore the boxes for a second and follow the request. A customer clicks "buy", the order goes into the queue, and the customer gets a confirmation straight away.
+= One failure | Now, what happens if this part fails? | Now, what happens if this part fails? If the order service stops, new orders wait in the queue. Nothing is lost, and we process them when it comes back.
+= Close | So the takeaway is… | So the takeaway is that a busy day can make us slower, but it can't make us lose an order. I'll pause here for questions.
+
+demo: Architect script: defend a decision | Give the options and the price of your choice before anyone asks. It shows you've thought about both sides.
+= Context | The constraint that shapes everything is… | The constraint that shapes everything is time. We have three months and a team of four.
+= Options | We looked at three options. | We looked at three options: build our own search, buy a service, or improve what we have.
+= Decision | My recommendation is… | My recommendation is to buy the service. We chose this because search isn't what makes our product special.
+= Trade-off | What we gain is… and what we give up is… | What we gain is time, and what we give up is some control over how the results are ranked.
+= Way back | We can easily reverse this later. | We can easily reverse this later, because the rest of the system only talks to one small connector.
+= Close | So what I need from you is… | So what I need from you is a yes or no by Friday. Over to you.
+
+demo: Architect script: explain an incident to leaders | Start with the impact and the current status. Leaders want to know if it's over before they want to know why it happened.
+= Status | Here's where we stand. | Here's where we stand. The payment page was down for forty minutes this morning, and it's now working normally.
+= Impact | In business terms, this means… | In business terms, this means about two hundred customers had to try again later. No payment data was lost.
+= Cause | Let's separate the symptoms from the cause. | Let's separate the symptoms from the cause. People saw a slow page, but the cause was a full disk that nobody was watching.
+= Recovery | Here's how we recover. | Here's how we recover next time: an alert warns us a day earlier, and the disk is cleaned automatically.
+= Close | The bottom line is… | The bottom line is that the problem is fixed, and the same failure can't surprise us again. I'm happy to go deeper on any of this.

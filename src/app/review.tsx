@@ -3,17 +3,20 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { DeckPractice } from '@/components/DeckPractice';
 import { Senses } from '@/components/Senses';
 import { Sentences } from '@/components/Sentences';
 import { Btn, Card, Text } from '@/components/ui';
 import { F, useTheme, type Palette } from '@/lib/theme';
 import { buildQueue, formatInterval, isDue, isNew, newAllowance, newPool, nextState, randomSample } from '@/lib/srs';
+import { PATTERNS_DECK, SIGNATURE_DECK } from '@/lib/seed';
 import { speak } from '@/lib/speak';
 import { useStore } from '@/lib/store';
 import { useNow } from '@/lib/useNow';
 import type { Grade, Word } from '@/lib/types';
 
-type Session = { queue: string[]; mode: 'study' | 'practice'; done: number; total: number };
+/** 'phrases' is practice that shows the situation and asks you to say the phrase. */
+type Session = { queue: string[]; mode: 'study' | 'practice' | 'phrases'; done: number; total: number };
 
 const GRADES: { grade: Grade; label: string; color: keyof Palette }[] = [
   { grade: 0, label: 'Again', color: 'again' },
@@ -22,7 +25,7 @@ const GRADES: { grade: Grade; label: string; color: keyof Palette }[] = [
   { grade: 3, label: 'Easy', color: 'easy' },
 ];
 
-function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; revealed: boolean; meaningFirst: boolean; onReveal: () => void }) {
+function Flashcard({ word, revealed, meaningFirst, phrases, onReveal }: { word: Word; revealed: boolean; meaningFirst: boolean; phrases: boolean; onReveal: () => void }) {
   const front = meaningFirst ? word.senses[0]?.meaning || word.meaning || '(no meaning yet)' : word.term;
   const back = meaningFirst ? word.term : word.meaning;
   const showTermSpeaker = !meaningFirst || revealed;
@@ -33,7 +36,7 @@ function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; rev
       <Card style={{ flexGrow: 1, justifyContent: 'center', alignItems: 'center', padding: 20, paddingTop: 44, minHeight: 320 }}>
         <Text style={{ position: 'absolute', top: 16, left: 18, right: 56, color: C.faint, fontWeight: '800', fontSize: 11, letterSpacing: 1 }}>
           {isNew(word) ? <Text style={{ color: C.new }}>NEW · </Text> : null}
-          {word.deck.toUpperCase()}
+          {(phrases ? word.category || word.deck : word.deck).toUpperCase()}
           {word.reviews > 0 ? ` · ${word.reviews}× REVIEWED` : ''}
         </Text>
         {showTermSpeaker && (
@@ -69,7 +72,7 @@ function Flashcard({ word, revealed, meaningFirst, onReveal }: { word: Word; rev
             )}
           </View>
         ) : (
-          <Text style={{ color: C.faint, marginTop: 28, fontWeight: '500' }}>Think of the {meaningFirst ? 'word' : 'meaning'}, then tap to check</Text>
+          <Text style={{ color: C.faint, marginTop: 28, fontWeight: '500' }}>{phrases ? 'Say something for this aloud, then tap to check' : `Think of the ${meaningFirst ? 'word' : 'meaning'}, then tap to check`}</Text>
         )}
       </Card>
     </Pressable>
@@ -95,6 +98,8 @@ export default function Review() {
     refreshNow();
     setSession({ mode, queue, done: 0, total: queue.length });
   };
+
+  const testPhrases = (list: Word[]) => start('phrases', randomSample(list, list.length));
 
   // Ignore ids of words deleted mid-session.
   const queue = session ? session.queue.filter((id) => byId.has(id)) : [];
@@ -128,7 +133,7 @@ export default function Review() {
             <Text style={{ color: C.sub, fontWeight: '600' }}>{queue.length} left</Text>
           </View>
 
-          <Flashcard word={current} revealed={revealed} meaningFirst={settings.meaningFirst} onReveal={() => setRevealed(true)} />
+          <Flashcard word={current} revealed={revealed} meaningFirst={settings.meaningFirst || session.mode === 'phrases'} phrases={session.mode === 'phrases'} onReveal={() => setRevealed(true)} />
 
           {!revealed ? (
             <Btn title="Show answer" onPress={() => setRevealed(true)} />
@@ -194,6 +199,19 @@ export default function Review() {
             <Text style={styles.sub}>Come back tomorrow, or keep going below.</Text>
           </Card>
         )}
+
+        <DeckPractice
+          deck={SIGNATURE_DECK}
+          about="Read and repeat the list, then test yourself: see a situation and say the phrase."
+          words={words}
+          onTest={testPhrases}
+        />
+        <DeckPractice
+          deck={PATTERNS_DECK}
+          about="Every tense, conditional and sentence type, with an everyday, a technical and a business example of each."
+          words={words}
+          onTest={testPhrases}
+        />
 
         {words.length > 0 && (
           <Card>

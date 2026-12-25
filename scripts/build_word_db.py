@@ -3,7 +3,9 @@
 
 Sources:
   1. word-sources/my-words.txt         ("term: meaning | example", one per line)
-  2. an eng-skills notes folder (markdown):
+  2. word-sources/signature-phrases.txt (the "Signature phrases" deck)
+  3. word-sources/sentence-patterns.txt (the "Sentence patterns" deck)
+  4. an eng-skills notes folder (markdown):
        - heading entries:  "# Word" followed by meaning + quoted examples
        - glossary tables:  | Term / Phrase | Meaning | Example |
 
@@ -32,6 +34,10 @@ TIPS = ROOT / 'word-sources/tips'
 EXTRAS = ROOT / 'word-sources/extras'
 DECK_MOVES = ROOT / 'word-sources/deck-moves.txt'
 PHRASES_DECK = 'Phrases and expressions'
+SIGNATURE = ROOT / 'word-sources/signature-phrases.txt'
+SIGNATURE_DECK = 'Signature phrases'
+PATTERNS = ROOT / 'word-sources/sentence-patterns.txt'
+PATTERNS_DECK = 'Sentence patterns'
 OUT = ROOT / 'src/data/words.json'
 
 MAX_MEANING = 600
@@ -597,6 +603,39 @@ def split_phrasal_deck(words: list[dict]) -> None:
             w['deck'], w['category'], w['particle'] = PHRASES_DECK, '', ''
 
 
+def load_phrase_deck(path: Path, deck: str) -> list[dict]:
+    """signature-phrases.txt and sentence-patterns.txt: a deck each, with the section as the category (format in the files)."""
+    out: list[dict] = []
+    if not path.exists():
+        return out
+    section = ''
+
+    def entry(term: str, senses: list[dict]) -> dict:
+        return {'term': term, 'meaning': '', 'example': '', 'pron': '', 'category': section,  # whole sentences: listening beats a respelling
+                'deck': deck, 'particle': '', 'senses': senses, 'usage': ''}
+
+    for raw in path.read_text(encoding='utf-8').splitlines():
+        line = raw.strip()
+        if not line or line.startswith('#'):
+            continue
+        if line.startswith('== '):
+            section = line[3:].strip()
+        elif line.startswith('demo:'):
+            term, usage = [p.strip() for p in line[5:].split(' | ')]
+            out.append(entry(term, []) | {'usage': usage})
+        elif line.startswith('= '):
+            label, expression, script = [p.strip() for p in line[2:].split(' | ')]
+            out[-1]['senses'].append({'label': label, 'meaning': expression, 'examples': [script]})
+        else:
+            term, when, *examples = [p.strip() for p in line.split(' | ')]
+            usage = examples.pop()[4:].strip() if examples[-1].startswith('use:') else ''
+            out.append(entry(term, [{'label': '', 'meaning': when, 'examples': examples}]) | {'usage': usage})
+    for w in out:
+        w['meaning'] = ' • '.join(s['meaning'] for s in w['senses'])
+        w['example'] = '\n'.join(x for s in w['senses'] for x in s['examples'])
+    return out
+
+
 def describe_section(meaning: str) -> str:
     """Phrase banks use the section title as the "meaning"; say what the phrase is for."""
     m = re.match(r'^(?:[A-Z]\.\s*)?(.+?)\s+—\s+Connecting Phrases\b.*$', meaning)
@@ -692,7 +731,15 @@ def main() -> None:
     rest = [w for w in final if w['deck'] != 'My list']
     random.Random(42).shuffle(rest)
     rest.sort(key=lambda w: not w['senses'])
-    final = mine + rest
+    # Signature phrases, then sentence patterns, come straight after my list, and replace the same phrase in any other deck.
+    phrase_decks = load_phrase_deck(SIGNATURE, SIGNATURE_DECK)
+    known = {norm(w['term']) for w in phrase_decks}
+    phrase_decks += [w for w in load_phrase_deck(PATTERNS, PATTERNS_DECK) if norm(w['term']) not in known]
+    keys = {norm(w['term']) for w in phrase_decks}
+    tips = {norm(w['term']): w['usage'] for w in mine + rest if norm(w['term']) in keys}
+    for w in phrase_decks:
+        w['usage'] = w['usage'] or tips.get(norm(w['term']), '')
+    final = [w for w in mine if norm(w['term']) not in keys] + phrase_decks + [w for w in rest if norm(w['term']) not in keys]
     digest = hashlib.sha1(json.dumps(final, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'version': digest, 'words': final}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
@@ -700,7 +747,7 @@ def main() -> None:
     counts: dict[str, int] = {}
     for w in final:
         counts[w['deck']] = counts.get(w['deck'], 0) + 1
-    print(f'{len(final)} unique words ({len(collected) - len(final)} duplicates merged) -> {OUT.relative_to(ROOT)}')
+    print(f'{len(final)} unique words ({len(collected) + len(phrase_decks) - len(final)} duplicates merged) -> {OUT.relative_to(ROOT)}')
     for deck, n in sorted(counts.items(), key=lambda x: -x[1]):
         print(f'  {deck:<20} {n}')
     print(f'  enriched entries: {sum(1 for w in final if w["senses"])}')
